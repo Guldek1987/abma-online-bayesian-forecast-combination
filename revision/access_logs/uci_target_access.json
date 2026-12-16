@@ -108,5 +108,16 @@
       "utc": "2026-12-10T09:24:38.706596+00:00",
       "reason": "robustness analyses of the frozen model on the already read test weeks (NB06 Part D); no setting changed"
     }
+  ],
+  "clean_copy_replays": [
+    {
+      "run_id": "NB06_UCI_20261216T204501926538Z",
+      "utc": "2026-12-16T20:44:57+00:00",
+      "ended_utc": "2026-12-16T20:47:10+00:00",
+      "reason": "unchanged replay of the frozen evaluation in a clean copy of the public repository (commit 882905e, tag revision-2026-12-16): weeks 40-51 of the core and external products scored again with the published code; no setting changed; the results are compared with the published ones in NB06 Part H; not a new test",
+      "executed_as": "jupyter nbconvert --execute of the public notebook 06 in the clean copy",
+      "record": "Artifacts/CleanCopy_20261216/run_record.json",
+      "entry_added_utc": "2026-12-16T22:49:48.981165+00:00"
+    }
   ]
 }

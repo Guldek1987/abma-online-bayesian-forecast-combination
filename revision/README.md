@@ -55,5 +55,6 @@ The notebook was executed in the project layout and refers to it by relative pat
 - The notebook is identical to the executed one except for one warning message that contained a local file path, which was removed from the outputs.
 - The hash of the arm B code recomputed from the notebook equals the hash recorded when arm B was frozen and the hash in the M5 access log (Table 6.80 of the notebook). The text file of the arm B amendment was last modified on 2 November 2026 at 14:18 UTC, after the sealed read of M5 (13:51 UTC), so its present hash differs from the hash recorded at the freeze.
 - The executed notebook parts in `clean_copy/executed_parts.zip` are as written by the run, with the warning streams removed; they contained local file paths and are not results.
-- `MANIFEST.csv` lists the 509 files of the first deposit (commit 882905e), with the row of the notebook updated to the present version, and the 17 files added with the clean-copy record.
+- `MANIFEST.csv` lists the 509 files of the first deposit (commit 882905e), with the rows of the notebook and of the three access logs updated to their present versions, and the 17 files added with the clean-copy record.
+- The clean-copy run scored the test periods of the three panels again with unchanged settings. These replays are recorded in the access logs of Rossmann, UCI and M5 under `clean_copy_replays`; they are not new tests.
 - All times in the access logs and manifests are in UTC.

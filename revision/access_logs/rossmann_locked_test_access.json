@@ -138,5 +138,16 @@
       "engine_sha256": "a773fbac4b520e2023664fe49b9301cc93619768bf141a8695372bffbf728b62",
       "reason": "post-evaluation robustness and sensitivity analyses of the frozen model (NB06 Part D); no setting changed"
     }
+  ],
+  "clean_copy_replays": [
+    {
+      "run_id": "NB06_20261216T204343965543Z",
+      "utc": "2026-12-16T20:43:40+00:00",
+      "ended_utc": "2026-12-16T21:44:32+00:00",
+      "reason": "unchanged replay of the frozen evaluation in a clean copy of the public repository (commit 882905e, tag revision-2026-12-16): final period May-Jul 2015 and the 112 external stores scored again with the published code and the regenerated agents; no setting changed; the results are compared with the published ones in NB06 Part H; not a new test",
+      "executed_as": "jupyter nbconvert --execute of the public notebook 06 in the clean copy",
+      "record": "Artifacts/CleanCopy_20261216/run_record.json",
+      "entry_added_utc": "2026-12-16T22:49:48.981165+00:00"
+    }
   ]
 }

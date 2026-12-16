@@ -77,5 +77,16 @@
       "utc": "2026-12-16T10:53:39.190525+00:00",
       "reason": "specification and reproduction of the arm B weight update from the stored forecasts and outcomes of the already read test weeks (NB06 Part G); no setting changed"
     }
+  ],
+  "clean_copy_replays": [
+    {
+      "run_id": "NB06_M5_20261216T212312021789Z",
+      "utc": "2026-12-16T21:23:07+00:00",
+      "ended_utc": "2026-12-16T22:19:48+00:00",
+      "reason": "unchanged replay of the frozen evaluation in a clean copy of the public repository (commit 882905e, tag revision-2026-12-16): weeks 265-276 of the core and external series scored again for both arms with the published code; no setting changed; the results are compared with the published ones in NB06 Part H; not a new test",
+      "executed_as": "jupyter nbconvert --execute of the public notebook 06 in the clean copy",
+      "record": "Artifacts/CleanCopy_20261216/run_record.json",
+      "entry_added_utc": "2026-12-16T22:49:48.981165+00:00"
+    }
   ]
 }
