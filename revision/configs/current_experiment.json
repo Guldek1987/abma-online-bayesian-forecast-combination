@@ -1,0 +1,19 @@
+{
+  "experiment_id": "EXP_20261031T223018159390Z",
+  "preprocessing_run": "NB02_20261031T223018159390Z",
+  "primary_source": "rossmann",
+  "fit_label_cutoff": "2014-12-25",
+  "selection_label_cutoff": "2015-04-24",
+  "preprocessing_sha256": "fe960f68c5624417a53076abae4c741314b8f33d3713e71ca2285f915f8a9b3e",
+  "processed_sha256": "826431f0b71e763e4d1f6c2f1268083574c01ee1e5d1d2890647b212d7a3bb79",
+  "selection_trials_per_family": 8,
+  "seeds": [
+    2026,
+    2027,
+    2028,
+    2029,
+    2030
+  ],
+  "test_access": "May-Jul 2015 outcomes were opened on 2026-10-29 for an earlier, rejected architecture; see Manifests/locked_test_access.json",
+  "status": "development"
+}

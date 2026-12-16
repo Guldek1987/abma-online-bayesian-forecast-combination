@@ -1,0 +1,12 @@
+Quantity,Value
+Series-weeks of the stream (weeks 245–276 without weeks 252 and 264),"823,230"
+Weeks whose counts entered the update (published two weeks later),28 (weeks 245–274; weeks 252 and 264 are not in the stream)
+Series-weeks that entered the update,"768,348"
+"Of these, zero-demand observations","161,727 (21.0%)"
+Sum of the losses of the zero-demand observations over all agents,0.0
+"Share of positive counts per week, smallest and largest",74.2% and 86.2%
+Largest difference between the two forms of Equation (G2),1.1 × 10^−16
+Largest change of the weights when zero counts receive the loss 1 for every agent instead of 0,3.6 × 10^−15
+Losses of positive counts at the cap c = 4 (share of agent-observations),2.40%
+Largest deviation from uniform weights over the active agents in the first two weeks (no published count),0
+"Effective memory of the criterion, 1/(1 − δw)",20 weeks

@@ -1,0 +1,28 @@
+\begin{table}
+\caption{Table 6.17. Development criterion (mean RMSPE over blocks F2, F3 and V, Rossmann) of every comparator of Table 4 and of the ABMA weights with the median action, under five causal decision rules; the rule with the lowest criterion is selected before the final period is scored. ABMA with its Bayes action has criterion 0.11588.}
+\label{tab:tab6_17_decision_rule_development}
+\begin{tabular}{lrrrrrl}
+\toprule
+Model & Reported forecast & Context multiplier & Empirical store multiplier & Lognormal action, residual variance & Lognormal action, ensemble spread & Selected rule \\
+\midrule
+Fixed share & 0.11830 & 0.12261 & 0.11923 & 0.11577 & 0.11719 & Lognormal action, residual variance \\
+Drift-reset NNLS & 0.11701 & 0.12091 & 0.11870 & 0.11700 & 0.11646 & Lognormal action, ensemble spread \\
+Rolling NNLS & 0.11782 & 0.12111 & 0.11912 & 0.11824 & 0.11722 & Lognormal action, ensemble spread \\
+Dynamic model averaging & 0.11883 & 0.12331 & 0.11955 & 0.11607 & 0.11763 & Lognormal action, residual variance \\
+Dynamic weighted majority & 0.11870 & 0.12300 & 0.11960 & 0.11614 & 0.11751 & Lognormal action, residual variance \\
+Mean of three boosters & 0.11970 & 0.12337 & 0.12028 & 0.11688 & 0.11832 & Lognormal action, residual variance \\
+Mean of three best agents & 0.11781 & 0.12288 & 0.11951 & 0.11578 & 0.11676 & Lognormal action, residual variance \\
+Mean of all agents & 0.12133 & 0.12529 & 0.12178 & 0.11836 & 0.11988 & Lognormal action, residual variance \\
+Nonlinear stacking & 0.13072 & 0.13843 & 0.12894 & 0.12544 & 0.12936 & Lognormal action, residual variance \\
+LightGBM & 0.12226 & 0.12652 & 0.12313 & 0.11955 & 0.12067 & Lognormal action, residual variance \\
+Best single agent & 0.12023 & 0.12543 & 0.12260 & 0.11917 & 0.11950 & Lognormal action, residual variance \\
+XGBoost & 0.12196 & 0.12569 & 0.12299 & 0.11938 & 0.12031 & Lognormal action, residual variance \\
+CatBoost & 0.12323 & 0.12602 & 0.12275 & 0.11980 & 0.12215 & Lognormal action, residual variance \\
+ResNet & 0.15731 & 0.16213 & 0.15479 & 0.15240 & 0.15471 & Lognormal action, residual variance \\
+Random forest & 0.13334 & 0.13646 & 0.13392 & 0.12980 & 0.13080 & Lognormal action, residual variance \\
+MLP & 0.16054 & 0.16287 & 0.15277 & 0.15464 & 0.15737 & Empirical store multiplier \\
+Ridge & 0.16079 & 0.16487 & 0.15908 & 0.15549 & 0.15886 & Lognormal action, residual variance \\
+ABMA weights, median action & 0.11857 & 0.12282 & 0.11931 & 0.11588 & 0.11739 & Lognormal action, residual variance \\
+\bottomrule
+\end{tabular}
+\end{table}

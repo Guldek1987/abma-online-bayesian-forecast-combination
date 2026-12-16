@@ -1,0 +1,14 @@
+\begin{table}
+\caption{Table 6.32. Final-period RMSPE (Rossmann, 75,997 rows) when the publication delay $\tau$ applies to the features, the agent refits and the combiners (12 tree and linear agents, online state from 1 January 2015). The row $\tau$ = 7 uses the stored agent forecasts under the same reduced protocol.}
+\label{tab:tab6_32_delay_pipeline}
+\begin{tabular}{rrrrrrrrrr}
+\toprule
+Delay $\tau$ (days) & ABMA & Fixed share & Drift-reset NNLS & Rolling NNLS & Dynamic model averaging & Dynamic weighted majority & Mean of all agents & Best single agent & LightGBM \\
+\midrule
+1 & 0.09744 & 0.09837 & 0.09879 & 0.09812 & 0.09819 & 0.09851 & 0.09942 & 0.09881 & 0.09905 \\
+7 & 0.10017 & 0.10121 & 0.10074 & 0.10076 & 0.10106 & 0.10137 & 0.10209 & 0.10227 & 0.10225 \\
+14 & 0.10252 & 0.10299 & 0.10255 & 0.10343 & 0.10320 & 0.10302 & 0.10371 & 0.10337 & 0.10391 \\
+28 & 0.10603 & 0.10556 & 0.10526 & 0.10539 & 0.10530 & 0.10565 & 0.10606 & 0.10628 & 0.10625 \\
+\bottomrule
+\end{tabular}
+\end{table}

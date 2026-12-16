@@ -1,0 +1,112 @@
+{
+  "run_id": "NB01_UCI_20261030T065039991956Z",
+  "first_numeric_access_utc": "2026-10-30T06:51:07.301408+00:00",
+  "core_outcome_weeks": [
+    0,
+    38
+  ],
+  "external_outcomes_accessed": true,
+  "week39_accessed": "feature input only (lag-2 outcome at origin 41); never scored",
+  "locked_weeks40_51_accessed": true,
+  "full_archive_extracted_to_disk": false,
+  "normalized_or_MIN_MAX_values_used": false,
+  "source_bytes_include_uninspected_fields": true,
+  "sealed_evaluations": [
+    {
+      "run_id": "NB06_UCI_20261101T182553211443Z",
+      "utc": "2026-11-01T18:29:56.871381+00:00",
+      "reason": "single pre-registered sealed evaluation of the frozen ABMA (Docs/abma_preregistration.md, UCI addendum)",
+      "engine_sha256": "7486d0da374466ce73afaf8d0041b80e9510a86b42a0879457808e13d52f9c57",
+      "frozen_sha256": "d6fe7ce7822685a02b017d4ecf2e6a4890dacd566582c86304ce44aff6da30f6",
+      "main_chain_nb05_run": "NB05_20261101T143007332031Z",
+      "uci_nb05_run": "NB05_UCI_20261101T182401866412Z",
+      "model_sha256": "db1db555a2028eeb4d49cc7012c0b1905049f034debea1729ab68e9c476e782b",
+      "core_weeks_scored": [
+        40,
+        51
+      ],
+      "external_weeks_warmup": [
+        28,
+        38
+      ],
+      "external_weeks_scored": [
+        40,
+        51
+      ],
+      "week39_scored": false,
+      "agents_refitted_before_read": true
+    },
+    {
+      "run_id": "NB06_UCI_20261101T220206694812Z",
+      "utc": "2026-11-01T22:07:55.600779+00:00",
+      "reason": "disclosed second scoring with the count law pre-registered on 2026-11-02 after the first read; not independent evidence",
+      "engine_sha256": "a773fbac4b520e2023664fe49b9301cc93619768bf141a8695372bffbf728b62",
+      "frozen_sha256": "0394503756f080aa7602efd88cf11f80eb5adb60e78312055d676a5bcfcfcdeb",
+      "main_chain_nb05_run": "NB05_20261101T205714299158Z",
+      "uci_nb05_run": "NB05_UCI_20261101T215912058758Z",
+      "model_sha256": "f5adf0f5518f823ef181317ceb8e2d88539517424e350c52fa4a6021c1ed6444",
+      "core_weeks_scored": [
+        40,
+        51
+      ],
+      "external_weeks_warmup": [
+        28,
+        38
+      ],
+      "external_weeks_scored": [
+        40,
+        51
+      ],
+      "week39_scored": false,
+      "agents_refitted_before_read": true,
+      "replay_of_exposed_panel": true
+    },
+    {
+      "run_id": "NB06_UCI_20261102T135929551270Z",
+      "utc": "2026-11-02T14:00:55.869290+00:00",
+      "reason": "disclosed third scoring with the count law after restricting the network agents to MLP and ResNet (2026-11-02); not independent evidence",
+      "engine_sha256": "a773fbac4b520e2023664fe49b9301cc93619768bf141a8695372bffbf728b62",
+      "frozen_sha256": "bebfcd17feb5fc5d626afc3e234e2a7e6f32f0e87be9639a0b9880de59943fdd",
+      "main_chain_nb05_run": "NB05_20261102T110827106009Z",
+      "uci_nb05_run": "NB05_UCI_20261102T135834548133Z",
+      "model_sha256": "e88ad5b7e31addc0354916d49a071b35bb8d95139535edf1ebf954dd41fd6e6e",
+      "core_weeks_scored": [
+        40,
+        51
+      ],
+      "external_weeks_warmup": [
+        28,
+        38
+      ],
+      "external_weeks_scored": [
+        40,
+        51
+      ],
+      "week39_scored": false,
+      "agents_refitted_before_read": true,
+      "replay_of_exposed_panel": true
+    }
+  ],
+  "post_evaluation_analyses": [
+    {
+      "run_id": "NB06_ROB_20261203T175558Z",
+      "utc": "2026-12-03T18:26:56.050057+00:00",
+      "reason": "robustness analyses of the frozen model on the already read test weeks (NB06 Part D); no setting changed"
+    },
+    {
+      "run_id": "NB06_ROB_20261203T185743Z",
+      "utc": "2026-12-03T19:12:12.311490+00:00",
+      "reason": "robustness analyses of the frozen model on the already read test weeks (NB06 Part D); no setting changed"
+    },
+    {
+      "run_id": "NB06_ROB_20261210T072633Z",
+      "utc": "2026-12-10T07:40:58.455672+00:00",
+      "reason": "robustness analyses of the frozen model on the already read test weeks (NB06 Part D); no setting changed"
+    },
+    {
+      "run_id": "NB06_ROB_20261210T091013Z",
+      "utc": "2026-12-10T09:24:38.706596+00:00",
+      "reason": "robustness analyses of the frozen model on the already read test weeks (NB06 Part D); no setting changed"
+    }
+  ]
+}

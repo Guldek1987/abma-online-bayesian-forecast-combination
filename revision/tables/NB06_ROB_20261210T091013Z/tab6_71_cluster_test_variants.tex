@@ -1,0 +1,27 @@
+\begin{table}
+\caption{Table 6.71. Final period (Rossmann): the mean squared-percentage-loss differential between ABMA and each comparator under three tests that allow for dependence across stores and dates: the two-way cluster-robust z-test as reported in Table 6.21; the same test with the small-sample factors G/(G $-$ 1) and Student's t with 91 degrees of freedom; the exact randomisation test over 14 blocks of seven dates (smallest attainable p 2⁻¹³). Holm adjustment over the 17 comparators. Significant at 0.05: 8, 8 and 4 comparators.}
+\label{tab:tab6_71_cluster_test_variants}
+\begin{tabular}{lrrr}
+\toprule
+Model & Holm p cluster & Holm p cluster, corrected & Holm p randomisation \\
+\midrule
+Fixed share & 0.767 & 0.783 & 0.586 \\
+Drift-reset NNLS & 0.767 & 0.783 & 0.586 \\
+Rolling NNLS & 0.767 & 0.783 & 0.586 \\
+Dynamic model averaging & 0.383 & 0.414 & 0.483 \\
+Dynamic weighted majority & 0.383 & 0.414 & 0.553 \\
+Mean of three boosters & 0.383 & 0.414 & 0.483 \\
+Mean of three best agents & 0.383 & 0.414 & 0.553 \\
+Mean of all agents & 0.309 & 0.342 & 0.365 \\
+Nonlinear stacking & 0.309 & 0.342 & 0.235 \\
+LightGBM & 0.025 & 0.034 & 0.116 \\
+Best single agent & 0.019 & 0.028 & 0.063 \\
+XGBoost & 0.002 & 0.003 & 0.070 \\
+CatBoost & 0.023 & 0.032 & 0.070 \\
+ResNet & < 0.001 & 0.002 & 0.010 \\
+Random forest & < 0.001 & < 0.001 & 0.002 \\
+MLP & < 0.001 & < 0.001 & 0.002 \\
+Ridge & < 0.001 & < 0.001 & 0.002 \\
+\bottomrule
+\end{tabular}
+\end{table}

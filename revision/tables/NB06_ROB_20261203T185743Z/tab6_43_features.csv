@@ -1,0 +1,55 @@
+Feature,Group,Definition,Available at the forecast origin
+dow,Calendar,Day of the week (1 = Monday to 7 = Sunday),known in advance
+day,Calendar,Day of the month,known in advance
+week,Calendar,ISO week of the year,known in advance
+month,Calendar,Month,known in advance
+year,Calendar,Year,known in advance
+doy,Calendar,Day of the year,known in advance
+month_pos,Calendar,"Part of the month (days 1–10, 11–20, 21–31)",known in advance
+promo,"Promotion, holiday and competition schedule",Daily promotion of the store,known in advance (planned)
+state_holiday,"Promotion, holiday and competition schedule","State holiday type (none, public, Easter, Christmas)",known in advance (planned)
+school_holiday,"Promotion, holiday and competition schedule",School holiday in the store's state,known in advance (planned)
+promo2_active,"Promotion, holiday and competition schedule",Store takes part in the continuing promotion and the month is in its interval,known in advance (planned)
+promo2_days,"Promotion, holiday and competition schedule",Days since the store joined the continuing promotion,known in advance (planned)
+comp_months,"Promotion, holiday and competition schedule",Months since the nearest competitor opened,known in advance (planned)
+comp_recent,"Promotion, holiday and competition schedule",Nearest competitor opened within the last 12 months,known in advance (planned)
+days_to_holiday,"Promotion, holiday and competition schedule",Days to the next state holiday (capped at 60),known in advance (planned)
+days_since_holiday,"Promotion, holiday and competition schedule",Days since the last state holiday (capped at 60),known in advance (planned)
+store_type,Store attributes,Store type (a–d),static
+assortment,Store attributes,Assortment level (a–c),static
+log_comp_dist,Store attributes,log(1 + distance to the nearest competitor),static
+lag_7,Revenue history,Log revenue at the first weekly lag not shorter than τ (7 days for τ = 7),labels published by t − τ
+lag_14,Revenue history,Log revenue at the second weekly lag (14 days),labels published by t − τ
+lag_21,Revenue history,Log revenue at the third weekly lag (21 days),labels published by t − τ
+lag_28,Revenue history,Log revenue at the fourth weekly lag (28 days),labels published by t − τ
+lag_364,Revenue history,Log revenue 364 days earlier (same weekday one year before),labels published by t − τ
+rmean_7,Revenue history,Mean log revenue over the 7 days ending at t − τ,labels published by t − τ
+rstd_7,Revenue history,SD of log revenue over the 7 days ending at t − τ,labels published by t − τ
+rmean_28,Revenue history,Mean log revenue over the 28 days ending at t − τ,labels published by t − τ
+rstd_28,Revenue history,SD of log revenue over the 28 days ending at t − τ,labels published by t − τ
+rmin_28,Revenue history,Minimum log revenue over the 28 days ending at t − τ,labels published by t − τ
+rmax_28,Revenue history,Maximum log revenue over the 28 days ending at t − τ,labels published by t − τ
+rmean_91,Revenue history,Mean log revenue over the 91 days ending at t − τ,labels published by t − τ
+rstd_91,Revenue history,SD of log revenue over the 91 days ending at t − τ,labels published by t − τ
+rmin_91,Revenue history,Minimum log revenue over the 91 days ending at t − τ,labels published by t − τ
+rmax_91,Revenue history,Maximum log revenue over the 91 days ending at t − τ,labels published by t − τ
+expanding_mean,Revenue history,Mean log revenue of all days up to t − τ,labels published by t − τ
+same_dow_mean_8w,Revenue history,Mean log revenue of the same weekday over the last eight weekly lags,labels published by t − τ
+rmean_28_promo,Revenue history,Mean log revenue of promotion days in the 28 days ending at t − τ,labels published by t − τ
+rmean_28_nopromo,Revenue history,Mean log revenue of non-promotion days in the 28 days ending at t − τ,labels published by t − τ
+yoy_level,Revenue history,Mean log revenue over days t − 378 to t − 350,labels published by t − τ
+yoy_ratio,Revenue history,Log revenue at t − 364 minus yoy_level,labels published by t − τ
+sdp_mean_12w,Revenue history,Mean log revenue of the same weekday with the same promotion status over the last twelve weekly lags,labels published by t − τ
+cust_rmean_7,Customer history,Mean customer count over the 7 days ending at t − τ,labels published by t − τ
+cust_rmean_28,Customer history,Mean customer count over the 28 days ending at t − τ,labels published by t − τ
+sales_per_cust_28,Customer history,Mean revenue per customer over the 28 days ending at t − τ,labels published by t − τ
+carn_code,Movable carnival calendar,"Carnival day (Thursday, Friday, Saturday before, Rose Monday, Shrove Tuesday)",known in advance; effect from earlier years
+carn_eff,Movable carnival calendar,"Store's carnival effect estimated from earlier years only, shrunk towards the chain mean",known in advance; effect from earlier years
+open_run,Opening and promotion runs,Consecutive open days up to t (capped at 30),known in advance (planned schedule)
+open_until,Opening and promotion runs,Consecutive open days from t to the next closure (capped at 14),known in advance (planned schedule)
+closed_yesterday,Opening and promotion runs,Store closed on the previous day,known in advance (planned schedule)
+closed_tomorrow,Opening and promotion runs,Store closed on the next day,known in advance (planned schedule)
+last_closure_len,Opening and promotion runs,Length of the most recent closure in days (capped at 60),known in advance (planned schedule)
+promo_run,Opening and promotion runs,Consecutive promotion days up to t (capped at 10),known in advance (planned schedule)
+promo_yesterday,Opening and promotion runs,Promotion on the previous day,known in advance (planned schedule)
+promo_tomorrow,Opening and promotion runs,Promotion on the next day,known in advance (planned schedule)

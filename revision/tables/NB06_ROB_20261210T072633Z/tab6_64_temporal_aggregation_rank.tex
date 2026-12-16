@@ -1,0 +1,14 @@
+\begin{table}
+\caption{Table 6.64. Matched temporal aggregation: ABMA among the same 15 methods on the same stores and the same 13 weeks at daily and at weekly frequency (12 tree and linear agents, frozen settings). $\Delta$RMSPE against the comparator with the lowest RMSPE, with 95% two-way bootstrap intervals (stores and dates; circular blocks of seven days or two weeks) and unadjusted p; negative values favour ABMA.}
+\label{tab:tab6_64_temporal_aggregation_rank}
+\begin{tabular}{llrrrlrrrrr}
+\toprule
+Panel & Frequency & Scored store-periods & RMSPE of ABMA & Rank of ABMA (of 15) & Strongest comparator & Its RMSPE & $\Delta$RMSPE (ABMA $-$ comparator) & CI low & CI high & p \\
+\midrule
+Rossmann & daily & 75,978 & 0.09991 & 1 & Drift-reset NNLS & 0.10045 & $-$0.00054 & $-$0.00214 & +0.00078 & 0.486 \\
+Rossmann & weekly & 13,032 & 0.05720 & 7 & Drift-reset NNLS & 0.05644 & +0.00076 & $-$0.00098 & +0.00259 & 0.415 \\
+Favorita & daily & 4,641 & 0.11356 & 5 & Dynamic model averaging & 0.11278 & +0.00078 & $-$0.00431 & +0.00516 & 0.737 \\
+Favorita & weekly & 663 & 0.08072 & 1 & Dynamic weighted majority & 0.08074 & $-$0.00002 & $-$0.00490 & +0.00420 & 0.962 \\
+\bottomrule
+\end{tabular}
+\end{table}

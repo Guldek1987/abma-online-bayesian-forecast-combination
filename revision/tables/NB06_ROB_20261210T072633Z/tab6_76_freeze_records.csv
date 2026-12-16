@@ -1,0 +1,6 @@
+Record,Time (UTC),Check,Result
+Frozen configuration file: time written by the selection run,2026-11-02 12:43,SHA-256 beginning bebfcd17feb5; selection run NB05_20261102T110827106009Z,reference
+"M5 access ledger, sealed read: engine hash recorded",2026-11-02 13:51,equals the engine hash of this session,yes
+"UCI access ledger, third scoring: hash of the frozen configuration recorded",2026-11-02 14:00,equals the hash of the present configuration file,yes
+"Public repository, first commit 8636886: selected settings of ABMA",2026-11-02 18:06,equal to the frozen settings used in Part E,yes
+Favorita access record: first numeric use of the test window,2026-12-03 18:33,engine hash and selection run equal to those of the freeze,yes

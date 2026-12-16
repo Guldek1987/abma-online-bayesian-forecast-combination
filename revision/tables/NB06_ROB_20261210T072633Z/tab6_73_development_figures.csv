@@ -1,0 +1,4 @@
+Quantity,Value,Definition,Reported in
+Lowest criterion among the 40 configurations of the search (not admissible),0.1156809889136143,"mean of the RMSPE of blocks F2, F3 and V","Table S10, column 'Best mean RMSPE'"
+"Criterion of the selected configuration (fourth in order, first admissible)",0.11587927621934861,"mean of the RMSPE of blocks F2, F3 and V","Tables S31, S42 and S52"
+Pooled RMSPE of the selected configuration,0.11847192012589117,"RMSPE over all rows of F2, F3 and V together",Table 3

@@ -1,0 +1,11 @@
+Statistic,Value,Where used
+"Mean of daily shares, last fault week (5–11 Nov 2014)",0.020770010131712258,Section 4.4 (0.021)
+"Mean over store-days, last fault week (5–11 Nov 2014)",0.024160282852091926,admissibility condition of NB05 (< 0.5)
+"Mean of daily shares, 1–25 Dec 2014",0.8964539007092199,Section 4.4 (0.896)
+"Mean over store-days, 1–31 Dec 2014",0.8771664142688878,not used
+"Mean over store-days, 1 Dec 2014 – 30 Apr 2015",0.9603450564034506,admissibility condition of NB05 (> 0.9)
+"Mean of daily shares, 1–7 Dec 2014",0.8672745694022289,not used
+"Mean of daily shares, 8–14 Dec 2014",0.9224924012158054,not used
+"Mean of daily shares, 15–21 Dec 2014",0.9012158054711248,not used
+"Mean of daily shares, 22–28 Dec 2014",0.8936170212765957,not used
+"Mean of daily shares, January 2015",0.9676132943589463,not used

@@ -1,0 +1,2 @@
+source_url,file,retrieved_utc,size_bytes,sha256
+https://huggingface.co/datasets/autogluon/fev_datasets/resolve/main/favorita_stores/1D/train-00000-of-00001.parquet,Data/External/favorita_stores/favorita_stores_1D.parquet,2026-12-03T16:58:10+00:00,7374782,67cb55451afdec909198a04a529f2d153db23e1dfcdee92d9423628ce5e4cf6b

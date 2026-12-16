@@ -1,0 +1,24 @@
+\begin{table}
+\caption{Table 6.28. Failure criterion of the reliability gate in the final period (Rossmann, 75,997 store-days $\times$ 14 agents). A failure is a squared relative error above the pool median of the same store-day (Eq. 14). Overall 50.0% of agent-store-days are failures; 25.4% of all failures have an absolute percentage error below 5%, and on the half of store-days with the most tightly clustered agents 50.0% of agent-store-days still count as failures. A deactivation spell is a run of consecutive scored days of one store on which the agent is inactive.}
+\label{tab:tab6_28_gate_failures}
+\begin{tabular}{lrrrrrrr}
+\toprule
+Agent & Failures (\%) & Failures with error < 5\% (\%) & Mean absolute percentage error (\%) & Active share & Mean weight & Deactivation spells & Median spell length (days) \\
+\midrule
+CatBoost & 49.5 & 26.9 & 7.63 & 0.969 & 0.185 & 938 & 2.0 \\
+XGBoost & 47.5 & 28.2 & 7.51 & 0.980 & 0.129 & 657 & 1.0 \\
+LightGBM & 45.7 & 28.9 & 7.44 & 0.982 & 0.107 & 563 & 2.0 \\
+LGB deep & 47.8 & 28.4 & 7.54 & 0.980 & 0.101 & 602 & 2.0 \\
+LGB recency & 46.0 & 28.4 & 7.47 & 0.980 & 0.091 & 605 & 2.0 \\
+LGB ratio to profile & 48.8 & 27.2 & 7.60 & 0.960 & 0.086 & 1,116 & 2.0 \\
+LGB ratio to level & 48.6 & 26.9 & 7.59 & 0.974 & 0.083 & 810 & 2.0 \\
+LGB relative & 48.1 & 28.2 & 7.53 & 0.970 & 0.076 & 880 & 2.0 \\
+LGB 1-year & 49.5 & 26.1 & 7.65 & 0.963 & 0.069 & 1,012 & 2.0 \\
+LGB L1 & 47.0 & 28.2 & 7.54 & 0.980 & 0.037 & 674 & 2.0 \\
+Random forest & 52.2 & 24.8 & 7.91 & 0.942 & 0.022 & 1,416 & 2.0 \\
+ResNet & 53.4 & 21.3 & 8.15 & 0.924 & 0.010 & 1,927 & 2.0 \\
+MLP & 58.1 & 17.9 & 8.66 & 0.820 & 0.003 & 2,945 & 2.0 \\
+Ridge & 57.9 & 18.4 & 9.00 & 0.865 & 0.002 & 2,779 & 2.0 \\
+\bottomrule
+\end{tabular}
+\end{table}

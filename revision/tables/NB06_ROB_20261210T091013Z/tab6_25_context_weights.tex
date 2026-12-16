@@ -1,0 +1,13 @@
+\begin{table}
+\caption{Table 6.25. ABMA with three definitions of the agent score in the tempered weights (Rossmann). $\Delta$ final = RMSPE(variant) $-$ RMSPE(frozen), positive values favour the frozen macro-average; store-cluster bootstrap (10,000 replicates), unadjusted p.}
+\label{tab:tab6_25_context_weights}
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+Weights & RMSPE F2 & RMSPE F3 & RMSPE V & RMSPE development & RMSPE final & $\Delta$ final & CI low & CI high & p \\
+\midrule
+Macro-average over contexts (frozen) & 0.10750 & 0.10959 & 0.13055 & 0.11847 & 0.09998 & 0.00000 & 0.00000 & 0.00000 & > 0.999 \\
+Context-matched score L(k, c(s,t)) & 0.10810 & 0.10994 & 0.13080 & 0.11884 & 0.10050 & +0.00052 & +0.00028 & +0.00082 & < 0.001 \\
+Hierarchical store-by-context score & 0.10802 & 0.11032 & 0.13026 & 0.11866 & 0.09997 & $-$0.00001 & $-$0.00025 & +0.00031 & 0.897 \\
+\bottomrule
+\end{tabular}
+\end{table}

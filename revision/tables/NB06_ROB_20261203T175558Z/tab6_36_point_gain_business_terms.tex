@@ -1,0 +1,14 @@
+\begin{table}
+\caption{Table 6.36. The final-period point-forecast gain of ABMA (Rossmann) in business terms: differences ABMA minus comparator in RMSPE and in the mean absolute percentage error (percentage points), the share of store-days and of stores on which ABMA has the smaller percentage error, and the differences in absolute errors (EUR). Negative differences favour ABMA.}
+\label{tab:tab6_36_point_gain_business_terms}
+\begin{tabular}{lrrrrrr}
+\toprule
+Comparator & $\Delta$RMSPE (percentage points) & $\Delta$MAPE (percentage points) & Store-days with smaller error for ABMA (\%) & Stores won by ABMA (\%) & $\Delta$MAE (EUR per store-day) & $\Delta$RMSE (EUR) \\
+\midrule
+Fixed share & $-$0.085 & +0.046 & 46.0 & 55.5 & +12.6 & +24.1 \\
+Drift-reset NNLS & $-$0.087 & +0.030 & 47.2 & 48.0 & +5.6 & +9.6 \\
+Rolling NNLS & $-$0.120 & $-$0.041 & 47.7 & 65.9 & +4.6 & +14.7 \\
+LightGBM & $-$0.227 & $-$0.050 & 48.2 & 71.8 & +6.1 & +15.8 \\
+\bottomrule
+\end{tabular}
+\end{table}

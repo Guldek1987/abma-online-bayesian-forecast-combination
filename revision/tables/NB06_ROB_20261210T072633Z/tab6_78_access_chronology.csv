@@ -1,0 +1,19 @@
+Panel,Time (UTC),Local date (UTC+5),Purpose recorded in the ledger,Engine hash
+Rossmann,2026-10-29 00:34,2026-10-29,first recorded opening of the final period (earlier architecture),n/a
+Rossmann,2026-10-29 18:52,2026-10-29,same frozen evaluation recovery/reproduction,n/a
+Rossmann,2026-10-31 16:03,2026-10-31,single evaluation of frozen ABMA,f633c0e5
+Rossmann,2026-10-31 17:11,2026-10-31,single evaluation of frozen ABMA,f633c0e5
+Rossmann,2026-10-31 17:48,2026-10-31,single evaluation of frozen ABMA,f633c0e5
+Rossmann,2026-11-01 02:41,2026-11-01,disclosed evaluation of frozen ABMA on the exposed period,7486d0da
+Rossmann,2026-11-01 13:44,2026-11-01,disclosed evaluation of frozen ABMA on the exposed period,7486d0da
+Rossmann,2026-11-01 15:55,2026-11-01,disclosed evaluation of frozen ABMA on the exposed period,7486d0da
+UCI,2026-11-01 18:29,2026-11-01,"single pre-registered sealed evaluation of the frozen ABMA (Docs/abma_preregistration.md, UCI addendum)",7486d0da
+UCI,2026-11-01 22:07,2026-11-02,disclosed second scoring with the count law pre-registered on 2026-11-02 after the first read,a773fbac
+Rossmann,2026-11-01 22:45,2026-11-02,disclosed evaluation of frozen ABMA on the exposed period,a773fbac
+Rossmann,2026-11-02 00:28,2026-11-02,disclosed evaluation of frozen ABMA on the exposed period,a773fbac
+Rossmann,2026-11-02 13:49,2026-11-02,disclosed evaluation of frozen ABMA on the exposed period,a773fbac
+M5,2026-11-02 13:51,2026-11-02,single sealed evaluation of arms A and B,a773fbac
+UCI,2026-11-02 14:00,2026-11-02,disclosed third scoring with the count law after restricting the network agents to MLP and ResNet (2026-11-02),a773fbac
+Favorita,2026-12-03 18:33,2026-12-03,single read of the test window by the frozen method,a773fbac
+Favorita,2026-12-03 19:18,2026-12-04,technical re-execution of the unchanged evaluation (not a new test),a773fbac
+Favorita,2026-12-10 07:47,2026-12-10,technical re-execution of the unchanged evaluation (not a new test),a773fbac

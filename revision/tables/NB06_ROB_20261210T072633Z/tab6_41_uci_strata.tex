@@ -1,0 +1,17 @@
+\begin{table}
+\caption{Table 6.41 (UCI). Test-week RMSPE on positive targets by demand class (Syntetos--Boylan, from the permitted history of each series) and by tercile of the mean weekly quantity. Rank of ABMA among ABMA and the 22 comparators (1 = lowest RMSPE).}
+\label{tab:tab6_41_uci_strata}
+\begin{tabular}{lrrrrrrrlrr}
+\toprule
+Stratum & Series & Positive test weeks & Zero share of test weeks (\%) & ABMA & ABMA without gate & Rolling NNLS & Positive-history action & Strongest comparator & RMSPE of strongest & Rank of ABMA \\
+\midrule
+Smooth & 462 & 5,398 & 2.6 & 0.4804 & 0.4840 & 0.4803 & 0.4563 & Positive-history action & 0.4563 & 6 \\
+Erratic & 1 & 12 & 0.0 & 0.6113 & 0.6112 & 0.6586 & 0.6220 & ResNet & 0.6072 & 2 \\
+Intermittent & 264 & 1,157 & 63.5 & 0.3422 & 0.3424 & 0.4279 & 0.3398 & Positive-history action & 0.3398 & 2 \\
+Lumpy & 2 & 14 & 41.7 & 0.4967 & 0.4966 & 0.5788 & 0.5110 & Positive-history action & 0.5110 & 1 \\
+Low volume & 243 & 895 & 69.3 & 0.3032 & 0.3040 & 0.4120 & 0.3133 & Positive-history action & 0.3133 & 1 \\
+Medium volume & 244 & 2,782 & 5.0 & 0.5498 & 0.5527 & 0.5656 & 0.5403 & Positive-history action & 0.5403 & 2 \\
+High volume & 242 & 2,904 & 0.0 & 0.4006 & 0.4048 & 0.3827 & 0.3549 & Ridge & 0.3542 & 12 \\
+\bottomrule
+\end{tabular}
+\end{table}

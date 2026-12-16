@@ -1,0 +1,224 @@
+{
+  "run_id": "NB06_M5_20261102T132030008751Z",
+  "status": "complete",
+  "ledger_sha256_before": "9299203ec8728ca1668f936633110a694a84dbbacfb9817b34c5ce3f086a2cfb",
+  "ledger_sha256_after": "9f9222325d987eafa15cfb1963a73d9805a64e8f3ea347f9deb0cc05154c9ae2",
+  "model_sha256": "09c34cd561205fec3d08afc7c4ee501b029d34d5d6d81b85e1b799381ea3a073",
+  "engine_sha256": "a773fbac4b520e2023664fe49b9301cc93619768bf141a8695372bffbf728b62",
+  "core_scored_rows": 329292,
+  "core_positive_rows": 273856,
+  "external_scored_rows": 36588,
+  "abma_rmspe_core": 0.7146361135431399,
+  "best_model_core": "A: No persistent gate",
+  "best_rmspe_core": 0.6141881158101021,
+  "best_competitor": "B: Positive-history action",
+  "best_control": "C: Rolling NNLS",
+  "abma_rmspe_external": 1.2488671969572982,
+  "best_model_external": "A: No persistent gate",
+  "requirements_met": 16,
+  "requirements_total": 32,
+  "superiority_on_sealed_panel": false,
+  "abma_b_rmspe_core": 0.697703017810174,
+  "abma_b_rmspe_external": 1.1243881708731711,
+  "superiority_on_sealed_panel_b": false,
+  "arm_b_better_than_a": false,
+  "online_layer_seconds_full_stream_b": 47.19191791600315,
+  "model_b_sha256": "9f26fa10afa64ca7b79412ff625d4ced08b9a0067241104232f9f556cc0f4f75",
+  "online_layer_seconds_full_stream": 54.18010425000102,
+  "sealed_outcomes_read_once": true,
+  "frozen_configuration_changed": false,
+  "input_hashes": {
+    "Research/Replication_M5_20261102/Manifests/baseline_manifest.json": "0426ea975d841151392fdd28dbc7b1e6f21271c79e0dc33f8abf704e535ba7f2",
+    "Research/Replication_M5_20261102/Manifests/network_manifest.json": "e4e5a1fab706c739610c8efbe9ae11730befc05a94cce90eb4390d54ec6ff3b1",
+    "Research/Replication_M5_20261102/Manifests/development_manifest.json": "72fd390f9916d4a34b299b284e9fafb02c007ff2e64cf3127be070a58d65e7f1",
+    "Research/Replication_M5_20261102/Manifests/feature_manifest.json": "11faf3a797704d04ddefbbdde4028a053c8c50a57f33a31174e709a6e0575473",
+    "Research/Replication_M5_20261102/Manifests/data_manifest.json": "ad4cfb8b854dcf33c5510631da5e3d1406244ebf56c31146aca91fe3f14ff041",
+    "Research/Replication_M5_20261102/Manifests/development_b_manifest.json": "81b979601c934f520910f0700b69b814b3b4353be868c60f7e0d3df1683e666f",
+    "Research/Replication_M5_20261102/Configs/m5_frozen_controls.json": "80621429c55a2d87c1d8a5da230c5cf6c7162735aaef01f0347b5535d574f611",
+    "Research/Replication_M5_20261102/Configs/m5_frozen_b.json": "19160ee205e2b750bc792e6976151cae1d1289ec6ccd25859937efdb31f0b752",
+    "Research/Replication_M5_20261102/Configs/study_design.json": "2a92ecc90df259e516f6a9ea3ac2dcc5cd7edaf34fff4cc186cb36e16334f0d1",
+    "Research/Replication_M5_20261102/Configs/baseline_search.json": "39068fffcd09be6d50e66338a09066d4228ed453575e5cd5e5ad41d91146329a",
+    "Research/Replication_M5_20261102/Configs/feature_contract.json": "c070a51ec6b63af584f5e1af21e1fce096fc777f0596f3eef0690278c9ae04ed",
+    "Research/Replication_M5_20261102/Configs/series_allocation.csv": "f23c546c6a946a07e93d22c65a8218b544525ed1154f1f78c079502a595f2c34",
+    "Research/Replication_M5_20261102/Configs/week_index.csv": "fbc060565752c278d38559d46695eaa64deebd7450fbbcd328f11b3463944156",
+    "Research/Replication_M5_20261102/Docs/baseline_protocol.md": "62152222754d4c66b1cdecfa9d482eac1e0b5aef939fbd375bec77f3f1de9cd9",
+    "Research/Replication_M5_20261102/Docs/audit_protocol.md": "54f40ed849a2ec34342ed3761f7341b4cb211d3168ce654bd52a7c272fe9e9ef",
+    "Research/Replication_M5_20261102/Data/causal_features_core.parquet": "8a7a9da518cc48ea752907dc481a2d9c53b2a44e43db372345dee18dfc34b95c",
+    "Research/Replication_M5_20261102/Data/core_permitted_wide.parquet": "f328622ca5c67e017379c54727c202e4cfcdea8dac8fc53b9d8a8b49b806b281",
+    "Research/Replication_M5_20261102/Data/calendar_weeks.parquet": "626ddaba071ce1d1f4123370bb5a6733d0e0516b4832287fadf1e055735bf0c5",
+    "Configs/abma_frozen.json": "bebfcd17feb5fc5d626afc3e234e2a7e6f32f0e87be9639a0b9880de59943fdd",
+    "Docs/abma_preregistration.md": "c66e30f4c163c3bc35e76c280aa0a57dada07a07fe33507ae52577b78824f671",
+    "Docs/abma_preregistration_amendment_m5_arm_b.md": "fc90999a4a058dbf84f3ff63ae42a19d236db67ba80a2bda2f547c3394d5b1f9",
+    "Tools/rebuild_20261031/engine.py": "6871a694fa64d239e623fd0f86653b9d63c0c0c36b67280d24191c969117995b",
+    "Tools/rebuild_20261031/engine_b.py": "48f57cc42f5fc167f768f35da727ddf141b1b6dbbcbad740cd1f109bb714a9aa",
+    "Data/Raw/m5/m5-forecasting-accuracy.zip": "0349ba38a2efd30d0f5acc6394c1110e140e1a990c650d7b5ca44c5b25dd12f5"
+  },
+  "files": {
+    "agent_forecasts_external.parquet": "48bf8f2dd2c004943816e5293919cfe92eb0c3f7a2f7420c2e4b4c0b8f020464",
+    "sealed_forecasts_external.parquet": "1b13c551d99100cccaadf4ae64b051d86accca142d66a02cb464647863d5a843",
+    "agent_forecasts_core_sealed.parquet": "2e87c3052ee643c6356a3c051100665613bc67aee92811729e6a5b231348b62b",
+    "sealed_forecasts_core.parquet": "542ec5bdd7a37ea0d1eb4ee9ae9ecc31b99c8a9c82fffd0ab8559bbf90a83a98"
+  },
+  "requirements": [
+    {
+      "Requirement": "M1a: lowest sealed RMSPE among all compared models",
+      "Met": false,
+      "Evidence": "best is A: No persistent gate at 0.61419, ABMA 0.71464"
+    },
+    {
+      "Requirement": "M1b: lower RMSPE than every competitor and control, Holm p < 0.05",
+      "Met": false,
+      "Evidence": "8 of 22 beaten after Holm; nominally better than 9"
+    },
+    {
+      "Requirement": "M1c: all controls beaten, Holm p < 0.05",
+      "Met": false,
+      "Evidence": "0 of 10"
+    },
+    {
+      "Requirement": "M2: mechanism significant on the sealed weeks: No Bayes action (posterior mean of log forecast)",
+      "Met": true,
+      "Evidence": "difference -0.41038, Holm p 0.0120"
+    },
+    {
+      "Requirement": "M2: mechanism significant on the sealed weeks: Uniform weights over active agents",
+      "Met": false,
+      "Evidence": "difference -0.03144, Holm p 1.0000"
+    },
+    {
+      "Requirement": "M2: mechanism significant on the sealed weeks: No persistent gate",
+      "Met": false,
+      "Evidence": "difference 0.10045, Holm p 0.0240"
+    },
+    {
+      "Requirement": "M2: mechanism significant on the sealed weeks: No reactivation",
+      "Met": true,
+      "Evidence": "difference -0.01105, Holm p 0.0120"
+    },
+    {
+      "Requirement": "M3: all-row RMSE at most 5% worse than the best-primary competitor (Positive-history action)",
+      "Met": true,
+      "Evidence": "ratio 0.607"
+    },
+    {
+      "Requirement": "M3: all-row MAE at most 5% worse than the best-primary competitor",
+      "Met": true,
+      "Evidence": "ratio 0.667"
+    },
+    {
+      "Requirement": "M3: zero-target MAE at most 0.1 worse than the best-primary competitor",
+      "Met": true,
+      "Evidence": "ABMA 1.6603, competitor 1.6846"
+    },
+    {
+      "Requirement": "M3: 90% interval coverage error at most 0.03",
+      "Met": false,
+      "Evidence": "PICP 0.9389"
+    },
+    {
+      "Requirement": "M3: interval width ratio at most 1.2 (when both meet coverage)",
+      "Met": true,
+      "Evidence": "ratio 0.611; both meet coverage: False"
+    },
+    {
+      "Requirement": "M4: external series, lowest RMSPE",
+      "Met": false,
+      "Evidence": "best is A: No persistent gate at 0.61451, ABMA 1.24887"
+    },
+    {
+      "Requirement": "M5: online-layer time at most linear in series (1,000 to all) and sub-linear in agents (3 to 12)",
+      "Met": false,
+      "Evidence": "time x46.8 for x27.4 series-weeks; x3.9 for x4.0 agents"
+    },
+    {
+      "Requirement": "Agents deactivated and reactivated in the sealed weeks",
+      "Met": true,
+      "Evidence": "84472 off, 87710 on"
+    },
+    {
+      "Requirement": "M1a-B: arm B lowest sealed RMSPE among all compared models",
+      "Met": false,
+      "Evidence": "best is A: No persistent gate at 0.61419, arm B 0.69770"
+    },
+    {
+      "Requirement": "M1b-B: arm B lower RMSPE than every competitor, control and arm A, Holm p < 0.05",
+      "Met": false,
+      "Evidence": "8 of 23 beaten after Holm; nominally better than 13"
+    },
+    {
+      "Requirement": "M1c-B: all controls beaten by arm B, Holm p < 0.05",
+      "Met": false,
+      "Evidence": "0 of 10"
+    },
+    {
+      "Requirement": "M2-B: mechanism significant for arm B on the sealed weeks: No Bayes action (posterior mean of log forecast)",
+      "Met": true,
+      "Evidence": "difference -0.22914, Holm p 0.0116"
+    },
+    {
+      "Requirement": "M2-B: mechanism significant for arm B on the sealed weeks: Uniform weights over active agents",
+      "Met": false,
+      "Evidence": "difference -0.04837, Holm p 1.0000"
+    },
+    {
+      "Requirement": "M2-B: mechanism significant for arm B on the sealed weeks: No persistent gate",
+      "Met": false,
+      "Evidence": "difference 0.08214, Holm p 0.0116"
+    },
+    {
+      "Requirement": "M2-B: mechanism significant for arm B on the sealed weeks: No reactivation",
+      "Met": true,
+      "Evidence": "difference -0.01619, Holm p 0.0116"
+    },
+    {
+      "Requirement": "M2-B: mechanism significant for arm B on the sealed weeks: Log-mass weights instead of the decision-loss criterion",
+      "Met": false,
+      "Evidence": "difference -0.02072, Holm p 1.0000"
+    },
+    {
+      "Requirement": "M2-B: mechanism significant for arm B on the sealed weeks: Weight discount of arm A (0.99)",
+      "Met": true,
+      "Evidence": "difference -0.01085, Holm p 0.0216"
+    },
+    {
+      "Requirement": "M3-B: arm B all-row RMSE at most 5% worse than the best-primary competitor (Positive-history action)",
+      "Met": true,
+      "Evidence": "ratio 0.585"
+    },
+    {
+      "Requirement": "M3-B: arm B all-row MAE at most 5% worse than the best-primary competitor",
+      "Met": true,
+      "Evidence": "ratio 0.648"
+    },
+    {
+      "Requirement": "M3-B: arm B zero-target MAE at most 0.1 worse than the best-primary competitor",
+      "Met": true,
+      "Evidence": "arm B 1.6872, competitor 1.6846"
+    },
+    {
+      "Requirement": "M3-B: arm B 90% interval coverage error at most 0.03",
+      "Met": true,
+      "Evidence": "PICP 0.9297, width ratio 0.576"
+    },
+    {
+      "Requirement": "M4-B: external series, arm B lowest RMSPE",
+      "Met": false,
+      "Evidence": "best is A: No persistent gate at 0.61451, arm B 1.12439"
+    },
+    {
+      "Requirement": "M6-B: arm B significantly better than arm A on the sealed core weeks, Holm p < 0.05",
+      "Met": false,
+      "Evidence": "difference -0.01693, Holm p 1.0000; guard share 0.000"
+    },
+    {
+      "Requirement": "Development stream of NB05 reproduced before the sealed weeks",
+      "Met": true,
+      "Evidence": "maximum difference 0.00e+00"
+    },
+    {
+      "Requirement": "Single read of the sealed outcomes recorded in the ledger",
+      "Met": true,
+      "Evidence": "2026-11-02T13:51:17.626452+00:00"
+    }
+  ]
+}

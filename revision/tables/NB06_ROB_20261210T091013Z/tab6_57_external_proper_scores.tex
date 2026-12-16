@@ -1,0 +1,14 @@
+\begin{tabular}{lllllllll}
+\toprule
+Model & Variance scale & Coverage 50\% & Coverage 80\% & Coverage 90\% & Width 90\% (units) & Interval score 90\% (units) & WIS (units) & CRPS (units) \\
+\midrule
+ABMA mixture & 0.95 & 59.2 & 86.3 & 92.8 & 5890.7 & 7557.0 & 727.1 & 882.2 \\
+ABMA mixture without the reliability gate & 0.95 & 59.3 & 86.4 & 92.9 & 5916.6 & 7578.6 & 728.5 & 883.8 \\
+Dynamic model averaging mixture & 1.00 & 65.3 & 90.2 & 95.1 & 6752.8 & 8023.0 & 753.0 & 904.0 \\
+Dynamic model averaging mixture, recalibrated & 0.90 & 60.8 & 87.4 & 93.4 & 6107.8 & 7660.0 & 734.0 & 888.9 \\
+Equal-weight linear pool, recalibrated & 0.90 & 58.8 & 85.7 & 92.6 & 5817.6 & 7546.3 & 725.8 & 881.0 \\
+Fixed share with empirical residual quantiles & n/a & 55.9 & 86.1 & 93.6 & 6307.7 & 7636.1 & 730.4 & 888.0 \\
+Quantile LightGBM & n/a & 38.8 & 67.2 & 79.2 & 3998.1 & 7870.5 & 735.3 & n/a \\
+Quantile LightGBM, conformalised & n/a & 49.6 & 79.2 & 88.9 & 5291.4 & 7579.0 & 725.1 & n/a \\
+\bottomrule
+\end{tabular}

@@ -303,6 +303,10 @@ jupyter nbconvert --to notebook --execute --inplace 01_dataset_analysis_and_rese
 | `S9`–`S10` | UCI: RMSPE differences, weekly RMSPE and active agents |
 | `S11`–`S13` | M5: RMSPE differences, quantile reliability, scalability |
 
+## External validation and revision materials
+
+The folder `revision/` holds the materials of the external validation on the Corporación Favorita store panel and of the three revision rounds of the study: notebook 06 as executed (robustness analyses, external validation, second-round analyses, and the specification and reproduction of the weight update of M5 arm B), the script that downloads the external panel, the dated configuration files, the pre-registration text with its amendment, the access logs of all four panels with every recorded read of test outcomes, and the result tables and figures of every revision run. `revision/MANIFEST.csv` lists every file with its SHA-256 hash; see `revision/README.md`.
+
 ## Data sources
 
 Rossmann Store Sales (Kaggle competition), UCI Sales Transactions Weekly (Tan, 2014, UCI Machine Learning Repository,

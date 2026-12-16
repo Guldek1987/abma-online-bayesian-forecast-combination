@@ -1,0 +1,16 @@
+Model,Reported forecast,Context multiplier,Empirical store multiplier,"Lognormal action, residual variance","Lognormal action, ensemble spread",Rule selected on Rossmann,Lowest on this panel (not used)
+Fixed share,0.11272565206245554,0.14676436662148734,0.1435213477693529,0.11382995072553422,0.11241046861729627,"Lognormal action, residual variance","Lognormal action, ensemble spread"
+Drift-reset NNLS,0.11719962540506208,0.15126513421859697,0.1483418626449967,0.12516083137960238,0.11742315358527723,"Lognormal action, ensemble spread",Reported forecast
+Rolling NNLS,0.12685106418793837,0.15535341050127904,0.15364163216615193,0.1378807523191157,0.12731498619089704,"Lognormal action, ensemble spread",Reported forecast
+Dynamic model averaging,0.11262812882582852,0.1480818991935851,0.14512171090270495,0.11387455287110124,0.1123352428448585,"Lognormal action, residual variance","Lognormal action, ensemble spread"
+Dynamic weighted majority,0.11397210286156136,0.14769452811403644,0.1444023004999574,0.11448928404058989,0.11356500765088105,"Lognormal action, residual variance","Lognormal action, ensemble spread"
+Mean of three boosters,0.11322904468734908,0.15043568995935228,0.1473715056937766,0.11481916737746149,0.11298523219228736,"Lognormal action, residual variance","Lognormal action, ensemble spread"
+Mean of three best agents,0.11548548608604524,0.1477230262439991,0.14641300949324673,0.11717607666589207,0.11537468271613752,"Lognormal action, residual variance","Lognormal action, ensemble spread"
+Mean of all agents,0.11279369702649746,0.14781457352408273,0.14452798534429737,0.11349625547943207,0.11239676344295581,"Lognormal action, residual variance","Lognormal action, ensemble spread"
+Best single agent,0.12057177151941922,0.15231805998925732,0.15135302796382782,0.12499869800250388,0.12074097989445397,"Lognormal action, residual variance",Reported forecast
+LightGBM,0.11767649914101669,0.14681140027285314,0.1477762759023578,0.11849041909003966,0.11736760520995894,"Lognormal action, residual variance","Lognormal action, ensemble spread"
+XGBoost,0.116553635810115,0.15255043621912065,0.14890156901723367,0.11737505682750604,0.11613533482124477,"Lognormal action, residual variance","Lognormal action, ensemble spread"
+CatBoost,0.11652798334906919,0.16212514070112366,0.154730477446484,0.12006776316667808,0.11643743001265719,"Lognormal action, residual variance","Lognormal action, ensemble spread"
+Random forest,0.12990717554532014,0.1559863767589177,0.15158493225140807,0.12554409113654058,0.12858853121556502,"Lognormal action, residual variance","Lognormal action, residual variance"
+Ridge,0.13937950022750858,0.15930039715414251,0.15616010180914416,0.13585045805269624,0.13811838648090513,"Lognormal action, residual variance","Lognormal action, residual variance"
+"ABMA weights, median action",0.11235543854063525,0.1478513606763191,0.1445970778915355,0.11345131012832664,0.11202520946423071,"Lognormal action, residual variance","Lognormal action, ensemble spread"

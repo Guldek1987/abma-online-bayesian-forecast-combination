@@ -1,0 +1,7 @@
+Record,Recorded at the freeze,Present value,Equal
+"Engine of arm A (functions abma_run and mixture_quantile), SHA-256",a773fbac4b52,a773fbac4b52,yes
+"Engine of arm B (functions abma_run_b and mixture_quantile), SHA-256",8159a6932a4c,8159a6932a4c,yes
+Engine of arm B in the access ledger entry of the sealed read (2026-11-02 13:51 UTC),8159a6932a4c,8159a6932a4c,yes
+"Settings of arm B that differ from arm A, frozen file against ledger entry","{""disc_w"": 0.95, ""score"": ""gibbs"", ""eta_g"": 10.0}","{""disc_w"": 0.95, ""score"": ""gibbs"", ""eta_g"": 10.0}",yes
+Frozen configuration of arm B written before the sealed read (UTC),2026-11-02 13:20,read at 2026-11-02 13:51,yes
+"Text of the amendment that announced arm B, SHA-256",fc90999a4a05,7b4b49c73c4a,no

@@ -1,0 +1,81 @@
+{
+  "run_id": "NB01_M5_20261101T211633658008Z",
+  "first_numeric_access_utc": "2026-11-01T21:16:35.638943+00:00",
+  "core_outcome_weeks": [
+    0,
+    263
+  ],
+  "external_outcomes_accessed": true,
+  "week264_accessed": "feature input only (lag-2 outcome at origin 266); never scored",
+  "locked_weeks265_276_accessed": true,
+  "full_daily_table_extracted_to_disk": false,
+  "source_bytes_include_uninspected_fields": true,
+  "sealed_evaluations": [
+    {
+      "run_id": "NB06_M5_20261102T132030008751Z",
+      "utc": "2026-11-02T13:51:17.626452+00:00",
+      "reason": "single pre-registered sealed evaluation of the frozen ABMA with the count law (arm A, Docs/abma_preregistration.md, 2026-11-02) and of its panel-adapted arm B (Docs/abma_preregistration_amendment_m5_arm_b.md), both frozen before this read",
+      "engine_sha256": "a773fbac4b520e2023664fe49b9301cc93619768bf141a8695372bffbf728b62",
+      "frozen_sha256": "bebfcd17feb5fc5d626afc3e234e2a7e6f32f0e87be9639a0b9880de59943fdd",
+      "main_chain_nb05_run": "NB05_20261102T110827106009Z",
+      "m5_nb05_run": "NB05_M5_20261102T124317735607Z",
+      "model_sha256": "09c34cd561205fec3d08afc7c4ee501b029d34d5d6d81b85e1b799381ea3a073",
+      "arm_b": {
+        "nb05b_run": "NB05_M5_20261102T124317735607Z",
+        "engine_b_sha256": "8159a6932a4c2aa569fd9d78c96b6957b1bc18e1d4e9691a7da4c168e802f377",
+        "model_b_sha256": "9f26fa10afa64ca7b79412ff625d4ced08b9a0067241104232f9f556cc0f4f75",
+        "changes_against_arm_a": {
+          "disc_w": 0.95,
+          "score": "gibbs",
+          "eta_g": 10.0
+        }
+      },
+      "core_weeks_scored": [
+        265,
+        276
+      ],
+      "external_weeks_warmup": [
+        253,
+        263
+      ],
+      "external_weeks_scored": [
+        265,
+        276
+      ],
+      "week264_scored": false,
+      "agents_refitted_before_read": true
+    }
+  ],
+  "post_evaluation_analyses": [
+    {
+      "run_id": "NB06_ROB_20261203T175558Z",
+      "utc": "2026-12-03T18:26:56.052198+00:00",
+      "reason": "robustness analyses of the frozen model on the already read test weeks (NB06 Part D); no setting changed"
+    },
+    {
+      "run_id": "NB06_ROB_20261203T185743Z",
+      "utc": "2026-12-03T19:12:12.313890+00:00",
+      "reason": "robustness analyses of the frozen model on the already read test weeks (NB06 Part D); no setting changed"
+    },
+    {
+      "run_id": "NB06_ROB_20261210T072633Z",
+      "utc": "2026-12-10T07:40:58.457528+00:00",
+      "reason": "robustness analyses of the frozen model on the already read test weeks (NB06 Part D); no setting changed"
+    },
+    {
+      "run_id": "NB06_ROB_20261210T091013Z",
+      "utc": "2026-12-10T09:24:38.707551+00:00",
+      "reason": "robustness analyses of the frozen model on the already read test weeks (NB06 Part D); no setting changed"
+    },
+    {
+      "run_id": "NB06_ROB_20261216T104521Z",
+      "utc": "2026-12-16T10:45:39.036830+00:00",
+      "reason": "specification and reproduction of the arm B weight update from the stored forecasts and outcomes of the already read test weeks (NB06 Part G); no setting changed"
+    },
+    {
+      "run_id": "NB06_ROB_20261216T105337Z",
+      "utc": "2026-12-16T10:53:39.190525+00:00",
+      "reason": "specification and reproduction of the arm B weight update from the stored forecasts and outcomes of the already read test weeks (NB06 Part G); no setting changed"
+    }
+  ]
+}

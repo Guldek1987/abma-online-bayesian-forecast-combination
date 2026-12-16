@@ -1,0 +1,7 @@
+Comparison,Values compared,Difference,Largest difference,"RMSPE on the sealed weeks, first","RMSPE on the sealed weeks, second"
+Weights of arm B: Equations (G1)–(G4) against the engine (kept in single precision),9878760,absolute,2.9792124878191828e-08,,
+Weights of arm B from the equations: deviation of the row sums from one,823230,absolute,4.440892098500626e-16,,
+Weights of arm B from the equations: largest weight of an inactive agent,1616184,absolute,0.0,,
+"Point forecasts of arm B: Equations (G1)–(G5) against the engine, all weeks",823230,absolute,0.0,0.697703017810174,0.697703017810174
+"Point forecasts of arm B: engine against the forecasts stored by the sealed read (single precision), all weeks",823230,relative,5.9538419607747984e-08,0.697703017810174,0.6977030137872785
+"Point forecasts of arm A: engine against the forecasts stored by the sealed read (single precision), all weeks",823230,relative,5.958560196231845e-08,0.7146361135431399,0.714636116171006

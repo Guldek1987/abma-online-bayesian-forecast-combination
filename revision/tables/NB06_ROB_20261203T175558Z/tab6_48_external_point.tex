@@ -1,0 +1,25 @@
+\begin{table}
+\caption{Table 6.48. External test window (Corporación Favorita, 16 May -- 15 August 2017, 4,692 open store-days of 51 stores): accuracy of ABMA and of every comparator with its reported decision rule; nothing was tuned on this panel.}
+\label{tab:tab6_48_external_point}
+\begin{tabular}{lrrr}
+\toprule
+Model & RMSPE & RMSE (units) & MAE (units) \\
+\midrule
+Dynamic model averaging & 0.11263 & 1832.8 & 1187.3 \\
+Fixed share & 0.11273 & 1837.8 & 1194.0 \\
+Mean of all agents & 0.11279 & 1828.9 & 1187.0 \\
+Mean of three boosters & 0.11323 & 1826.1 & 1183.2 \\
+ABMA & 0.11361 & 1978.6 & 1242.4 \\
+Dynamic weighted majority & 0.11397 & 1858.0 & 1198.9 \\
+Mean of three best agents & 0.11549 & 1921.1 & 1235.0 \\
+CatBoost & 0.11653 & 1907.2 & 1228.6 \\
+XGBoost & 0.11655 & 1910.9 & 1237.9 \\
+Drift-reset NNLS & 0.11720 & 2067.3 & 1310.1 \\
+LightGBM & 0.11768 & 1886.4 & 1240.1 \\
+Best single agent & 0.12057 & 2069.6 & 1313.5 \\
+Rolling NNLS & 0.12685 & 2360.2 & 1478.5 \\
+Random forest & 0.12991 & 2092.4 & 1345.7 \\
+Ridge & 0.13938 & 2293.7 & 1525.9 \\
+\bottomrule
+\end{tabular}
+\end{table}

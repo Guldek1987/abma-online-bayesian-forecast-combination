@@ -1,0 +1,3 @@
+Panel,Core test rows,Core rows scored by RMSPE,External test rows,External rows scored by RMSPE,"Weeks of online state before the test, core","Weeks of online state before the test, external",Zero-count rows in the core stream,Zero-count rows with a finite gate criterion (%)
+UCI,8748,6581,984,823,18,11,5974,100.0
+M5,329292,273856,36588,30646,18,11,169176,100.0

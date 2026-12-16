@@ -1,0 +1,22 @@
+\begin{table}
+\caption{Table 6.83. Agents of the M5 core panel in the sealed weeks 265--276: RMSPE on positive counts, the criterion of Equation (G3) after week 274, and the mean weights of arm B (Equation (G4)) and of arm A (tempered log predictive mass). RMSPE of the arms: 0.6977 (arm B) and 0.7146 (arm A).}
+\label{tab:tab6_83_arm_b_weights}
+\begin{tabular}{lrrrrr}
+\toprule
+Agent & RMSPE of the agent, sealed weeks & Criterion G after the last published week & Mean weight, arm B, sealed weeks & Mean weight, arm A, sealed weeks & Active share, sealed weeks \\
+\midrule
+Random forest & 0.9257 & 4.3926 & 0.633 & 0.242 & 0.966 \\
+ResNet & 0.9953 & 4.7299 & 0.159 & 0.194 & 0.942 \\
+MLP & 0.9340 & 4.6459 & 0.127 & 0.095 & 0.968 \\
+Croston-SBA & 1.0538 & 4.6737 & 0.040 & 0.019 & 0.853 \\
+Ridge & 1.2962 & 4.7200 & 0.037 & 0.199 & 0.963 \\
+Positive-history action & 0.6462 & 4.9574 & 0.004 & 0.000 & 0.581 \\
+Poisson GLM & 1.7139 & 6.0290 & 0.000 & 0.146 & 0.892 \\
+Historical mean & 1.6351 & 6.1506 & 0.000 & 0.063 & 0.982 \\
+LightGBM & 0.7010 & 6.1141 & 0.000 & 0.001 & 0.534 \\
+XGBoost & 0.7046 & 6.1622 & 0.000 & 0.001 & 0.538 \\
+CatBoost & 0.7192 & 6.4108 & 0.000 & 0.001 & 0.519 \\
+Lag 2 & 1.6269 & 8.0090 & 0.000 & 0.038 & 0.938 \\
+\bottomrule
+\end{tabular}
+\end{table}

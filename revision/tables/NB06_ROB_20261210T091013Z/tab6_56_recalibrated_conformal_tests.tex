@@ -1,0 +1,21 @@
+\begin{table}
+\caption{Table 6.56. Final period (Rossmann): differences in mean score between the ABMA mixture and its ablation without the gate, the recalibrated pools and the conformal comparator ($\Delta$ = ABMA $-$ competitor in EUR, negative values favour ABMA); intervals and tests as in Table 6.52, Holm adjustment over the 11 comparisons.}
+\label{tab:tab6_56_recalibrated_conformal_tests}
+\begin{tabular}{llrrrrrrrrr}
+\toprule
+Competitor & Score & $\Delta$ & CI low, stores & CI high, stores & Holm p stores & CI low, two-way & CI high, two-way & Holm p two-way & Holm p cluster test & Holm p block randomisation \\
+\midrule
+ABMA mixture without the reliability gate & WIS & 0.0 & 0.0 & +0.1 & > 0.999 & $-$0.1 & +0.1 & > 0.999 & > 0.999 & > 0.999 \\
+ABMA mixture without the reliability gate & Interval score 90\% & +0.1 & $-$0.9 & +1.1 & > 0.999 & $-$1.6 & +2.0 & > 0.999 & > 0.999 & > 0.999 \\
+ABMA mixture without the reliability gate & CRPS & 0.0 & 0.0 & +0.1 & > 0.999 & $-$0.1 & +0.1 & > 0.999 & > 0.999 & > 0.999 \\
+Dynamic model averaging mixture, recalibrated & WIS & $-$1.8 & $-$2.0 & $-$1.6 & 0.002 & $-$3.3 & $-$0.2 & 0.268 & 0.147 & 0.457 \\
+Dynamic model averaging mixture, recalibrated & Interval score 90\% & $-$24.3 & $-$28.5 & $-$20.1 & 0.002 & $-$43.6 & $-$3.0 & 0.268 & 0.147 & 0.415 \\
+Dynamic model averaging mixture, recalibrated & CRPS & $-$1.9 & $-$2.2 & $-$1.7 & 0.002 & $-$3.8 & $-$0.1 & 0.336 & 0.273 & 0.667 \\
+Equal-weight linear pool, recalibrated & WIS & $-$1.2 & $-$1.7 & $-$0.7 & 0.002 & $-$3.2 & +0.7 & > 0.999 & > 0.999 & > 0.999 \\
+Equal-weight linear pool, recalibrated & Interval score 90\% & $-$50.9 & $-$62.2 & $-$40.2 & 0.002 & $-$75.4 & $-$27.3 & 0.004 & < 0.001 & 0.004 \\
+Equal-weight linear pool, recalibrated & CRPS & $-$0.4 & $-$0.9 & +0.1 & 0.562 & $-$2.8 & +1.9 & > 0.999 & > 0.999 & > 0.999 \\
+Quantile LightGBM, conformalised & WIS & $-$4.0 & $-$5.0 & $-$2.8 & 0.002 & $-$8.3 & $-$0.1 & 0.336 & 0.392 & 0.667 \\
+Quantile LightGBM, conformalised & Interval score 90\% & +7.7 & $-$14.7 & +32.5 & > 0.999 & $-$52.5 & +65.8 & > 0.999 & > 0.999 & > 0.999 \\
+\bottomrule
+\end{tabular}
+\end{table}

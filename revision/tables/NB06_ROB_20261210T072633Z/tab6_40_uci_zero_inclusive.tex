@@ -1,0 +1,34 @@
+\begin{table}
+\caption{Table 6.40 (UCI). Test weeks of the UCI core panel (8,748 series-weeks, of which 24.8% are zero): RMSPE on positive weeks and error measures that include the zero weeks. RMSSE and MASE average the per-series ratios over the 721 series with a non-zero history scale. Sorted by RMSSE.}
+\label{tab:tab6_40_uci_zero_inclusive}
+\begin{tabular}{lrrrrrrr}
+\toprule
+Model & RMSPE (positive weeks) & RMSE & MAE & MAE on zero weeks & Zero weeks forecast $\ge$ 0.5 (\%) & RMSSE & MASE \\
+\midrule
+Historical mean & 0.6791 & 3.666 & 2.244 & 0.294 & 12.2 & 0.861 & 1.026 \\
+Ridge & 0.5635 & 3.736 & 2.274 & 0.253 & 11.4 & 0.900 & 1.052 \\
+Random forest & 0.5594 & 4.000 & 2.395 & 0.271 & 12.6 & 0.915 & 1.079 \\
+Poisson GLM & 0.5789 & 4.086 & 2.449 & 0.542 & 45.9 & 0.933 & 1.237 \\
+LightGBM & 0.5404 & 4.693 & 2.873 & 0.214 & 7.3 & 1.048 & 1.240 \\
+Lag 2 & 0.8592 & 4.449 & 2.727 & 0.379 & 25.5 & 1.069 & 1.232 \\
+Croston-SBA & 0.5680 & 5.867 & 3.434 & 0.278 & 14.5 & 1.090 & 1.281 \\
+XGBoost & 0.5555 & 5.037 & 3.123 & 0.199 & 6.9 & 1.100 & 1.292 \\
+CatBoost & 0.5532 & 5.100 & 3.186 & 0.211 & 6.1 & 1.110 & 1.333 \\
+Mean of three best agents & 0.5096 & 5.160 & 3.213 & 0.424 & 16.2 & 1.123 & 1.571 \\
+ResNet & 0.5694 & 5.432 & 3.280 & 0.137 & 6.6 & 1.128 & 1.232 \\
+Mean of three boosters & 0.5707 & 5.558 & 3.443 & 0.187 & 5.3 & 1.148 & 1.355 \\
+Nonlinear stacking & 0.5649 & 5.818 & 3.591 & 0.213 & 5.4 & 1.161 & 1.401 \\
+Fixed share & 0.5596 & 6.314 & 3.818 & 0.204 & 6.5 & 1.172 & 1.387 \\
+Dynamic model averaging & 0.5555 & 6.399 & 3.861 & 0.231 & 7.5 & 1.174 & 1.418 \\
+MLP & 0.5571 & 7.157 & 4.149 & 0.350 & 21.1 & 1.193 & 1.481 \\
+Dynamic weighted majority & 0.5716 & 6.839 & 4.130 & 0.218 & 8.8 & 1.214 & 1.442 \\
+Positive-history action & 0.4386 & 3.921 & 2.554 & 1.045 & 98.4 & 1.216 & 2.137 \\
+Best single agent & 0.4537 & 4.774 & 3.027 & 0.866 & 98.4 & 1.233 & 2.042 \\
+Drift-reset NNLS & 0.4722 & 5.324 & 3.340 & 0.761 & 98.4 & 1.237 & 1.980 \\
+Rolling NNLS & 0.4722 & 5.324 & 3.340 & 0.761 & 98.4 & 1.237 & 1.980 \\
+Mean of all agents & 0.6071 & 7.682 & 4.647 & 0.206 & 5.7 & 1.289 & 1.564 \\
+ABMA, arm A & 0.4595 & 5.082 & 3.330 & 1.158 & 100.0 & 1.411 & 2.469 \\
+ABMA without gate & 0.4626 & 5.195 & 3.399 & 1.164 & 100.0 & 1.426 & 2.501 \\
+\bottomrule
+\end{tabular}
+\end{table}

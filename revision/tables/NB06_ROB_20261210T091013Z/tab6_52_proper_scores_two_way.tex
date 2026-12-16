@@ -1,0 +1,18 @@
+\begin{table}
+\caption{Table 6.52. Final period (Rossmann, 75,997 rows): differences in mean score between the ABMA mixture and each competitor of Table 6.34 ($\Delta$ = ABMA $-$ competitor in EUR, negative values favour ABMA) with 95% intervals from the store-cluster bootstrap (10,000 replicates) and from the two-way bootstrap over stores and dates (5,000 replicates, circular blocks of seven dates), the two-way cluster-robust test and the exact block randomisation test. Holm adjustment over the 8 comparisons of the table; the CRPS is not available for quantile LightGBM.}
+\label{tab:tab6_52_proper_scores_two_way}
+\begin{tabular}{llrrrrrrrrr}
+\toprule
+Competitor & Score & $\Delta$ & CI low, stores & CI high, stores & Holm p stores & CI low, two-way & CI high, two-way & Holm p two-way & Holm p cluster test & Holm p block randomisation \\
+\midrule
+Dynamic model averaging mixture & WIS & $-$6.4 & $-$6.8 & $-$6.0 & 0.002 & $-$8.6 & $-$3.9 & 0.003 & < 0.001 & 0.002 \\
+Dynamic model averaging mixture & Interval score 90\% & $-$121.5 & $-$130.1 & $-$112.8 & 0.002 & $-$170.9 & $-$66.1 & 0.003 & < 0.001 & 0.006 \\
+Dynamic model averaging mixture & CRPS & $-$5.5 & $-$5.8 & $-$5.1 & 0.002 & $-$7.6 & $-$3.2 & 0.003 & < 0.001 & 0.007 \\
+Fixed share with empirical residual quantiles & WIS & $-$5.1 & $-$6.0 & $-$4.2 & 0.002 & $-$8.2 & $-$2.3 & 0.003 & < 0.001 & 0.026 \\
+Fixed share with empirical residual quantiles & Interval score 90\% & $-$91.7 & $-$111.0 & $-$75.1 & 0.002 & $-$142.7 & $-$40.1 & 0.003 & < 0.001 & 0.026 \\
+Fixed share with empirical residual quantiles & CRPS & $-$5.5 & $-$6.6 & $-$4.4 & 0.002 & $-$9.1 & $-$2.1 & 0.003 & 0.002 & 0.026 \\
+Quantile LightGBM & WIS & $-$12.2 & $-$13.6 & $-$10.8 & 0.002 & $-$19.5 & $-$6.0 & 0.003 & < 0.001 & 0.007 \\
+Quantile LightGBM & Interval score 90\% & $-$221.3 & $-$254.3 & $-$188.1 & 0.002 & $-$372.4 & $-$88.2 & 0.003 & 0.002 & 0.021 \\
+\bottomrule
+\end{tabular}
+\end{table}

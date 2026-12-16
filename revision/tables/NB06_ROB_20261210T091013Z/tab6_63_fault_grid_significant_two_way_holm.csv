@@ -1,0 +1,3 @@
+Direction,Faulty agents,Fault kind,Scenarios,Durations (days),Smallest Δ,Largest Δ
+gate lowers RMSPE,CatBoost,noise,1,56,-0.007647193199200833,-0.007647193199200833
+gate lowers RMSPE,Three boosters,noise,1,56,-0.016342509773241642,-0.016342509773241642

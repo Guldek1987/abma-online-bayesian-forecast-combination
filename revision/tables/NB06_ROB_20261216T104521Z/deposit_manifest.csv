@@ -1,0 +1,495 @@
+Category,File,Bytes,Modified (UTC),SHA-256
+Source code,Notebooks/06_frozen_evaluation_statistics_and_publication_results.ipynb,11659021,2026-12-16 10:50:56,recorded after the final save of this notebook
+Source code,Scripts/fetch_external_favorita.py,2425,2026-12-03 16:57:55,0dcc5388c049a0a25aeec1a542c326aca1d05c7da0c0ad13b45c7b79470f666f
+Dated configuration files,Configs/abma_frozen.json,5342,2026-11-02 12:43:10,bebfcd17feb5fc5d626afc3e234e2a7e6f32f0e87be9639a0b9880de59943fdd
+Dated configuration files,Configs/current_experiment.json,674,2026-10-31 22:33:23,f851b01850e2afcfcde103a6e30394a9681af36f8a9fd8db9d41d184254da7a7
+Dated configuration files,Configs/preprocessing.json,9836,2026-10-31 22:33:21,fe960f68c5624417a53076abae4c741314b8f33d3713e71ca2285f915f8a9b3e
+Dated configuration files,Configs/study_design.json,2301,2026-10-31 18:40:13,268b05e4c218817d090159aff2af781e67903d2adb2e07365d326b186041429b
+Dated configuration files,Artifacts/Replication_M5_20261102/Configs/m5_frozen_b.json,3610,2026-11-02 13:20:22,19160ee205e2b750bc792e6976151cae1d1289ec6ccd25859937efdb31f0b752
+Dated configuration files,Artifacts/Replication_M5_20261102/Configs/m5_frozen_controls.json,3997,2026-11-02 13:05:28,80621429c55a2d87c1d8a5da230c5cf6c7162735aaef01f0347b5535d574f611
+Dated configuration files,Artifacts/Replication_UCI_20261030/Configs/uci_frozen_controls.json,4011,2026-11-02 13:59:23,6d91976acd99f6aae546d3b9b288931fa7cfca0c30ab70d453775393cf97e48d
+Dated configuration files,environment.yml,7096,2026-10-27 20:33:53,ec7e5a73f5ad738ecec85802f16ca7b270544b1c3c1d245a86bd3a4046b571ca
+Dated configuration files,requirements-lock.txt,4773,2026-10-28 00:00:23,f1735d6e6b2466d36f84a542c9073be8971a2ebf31214c374c6c8ddc19b6c15e
+Experimental records,Documentations/abma_preregistration.md,42958,2026-11-02 14:20:55,23855a4427e95de3ba16093ec938ad6015e5a2253cf16c13a117bbe181ba791d
+Experimental records,Documentations/abma_preregistration_amendment_m5_arm_b.md,7885,2026-11-02 14:18:56,7b4b49c73c4a358d29e809549f2d167d5a822aae00717db2450ad997416799fc
+Experimental records,Manifests/dataset_manifest.csv,645,2026-12-03 16:58:10,dc34b5404e36fa059f19044f22353aa430d63ff2d9fe07bd80b12e1a3c2e67c9
+Experimental records,Manifests/download_log.csv,322,2026-12-03 16:58:10,9f8834ff05beaadf21f0d7ee3ac2a915528a435d210e70319c4dd84e17b279f9
+Experimental records,Artifacts/Replication_M5_20261102/Manifests/development_b_manifest.json,7072,2026-11-02 13:20:23,81b979601c934f520910f0700b69b814b3b4353be868c60f7e0d3df1683e666f
+Experimental records,Artifacts/Replication_M5_20261102/Manifests/sealed_evaluation_manifest.json,10832,2026-11-02 14:17:21,bfead89f67febd7c70a03ddb4d6f43ee98423e9936a9047116123f4fc254905b
+Test-access logs,Manifests/locked_test_access.json,8145,2026-12-10 09:10:21,c0430e9761b6bebf5f937ee25ac64437f0f60b719c32fbe891f590e9de69dbdb
+Test-access logs,Manifests/external_favorita_access.json,1484,2026-12-10 09:52:54,f2393d448cba0209c4518944ae5c75857a5129b2aedea4584c8f23284aaca7d0
+Test-access logs,Artifacts/Replication_UCI_20261030/Manifests/target_access.json,4239,2026-12-10 09:24:38,6406836a7991ca7f3a1896021e14cdeba084501188e2c65734ebc1d9be40cd69
+Test-access logs,Artifacts/Replication_M5_20261102/Manifests/target_access.json,3117,2026-12-16 10:45:39,e2beb6a1ab38a234d18cf19acd4683c7ce5086b27dfe467641eca47ff4095c49
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/nb06_partD_findings.csv,3051,2026-12-03 18:33:08,c2359e24e6fa8e9fcfb75ffc28a6e305e06d75dfa6346c6dcde28df668e8707e
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_16_reproduction.csv,1104,2026-12-03 17:56:07,e718e7540dd470c568019b6d900c022df2dd6e0b9b8e1ab37cc1243673e4a93c
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_16_reproduction_numeric.csv,1172,2026-12-03 17:56:07,953a446e40f4c152eefe3a21782e8998ddf2e60345b5c033564d84a928085354
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_17_decision_rule_development.csv,2885,2026-12-03 17:56:12,2b9bb78fd2a4597228f4e75a5bc78147eba5e8774c523c65ddf7ec1e004d97fd
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_17_decision_rule_development.tex,2554,2026-12-03 17:56:12,0a7a3d265c7ae60fbbfea4ea94b9d572ffd03e0721f9e25f3693c5d7320e6bce
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_18_decision_rule_final.csv,2211,2026-12-03 17:56:12,fe8c38ea0d66aea8530809fc34f7b791208e8082203823e6cb1ebd5aca404488
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_18_decision_rule_final.tex,1720,2026-12-03 17:56:12,d8fcd8a36df6a5ad7adad773ed9aa6857fcd2bb08b1e391dea6b42ce6160d399
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_19_decision_rule_matched.csv,3181,2026-12-03 17:56:13,7e5dd60fa7f14f9840ead71fced36ce2a090b94455b22d129727598115250541
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_19_decision_rule_matched.tex,2670,2026-12-03 17:56:13,7e9611cded032928ecf4e1261d111aee939872c35e925e54ab6dad77221cff03
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_20_same_decision_rule.csv,2714,2026-12-03 17:56:14,105de426966d393e73bda8e6db0501a3dfda26fbed7729eba5545125cb4005e7
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_20_same_decision_rule.tex,2667,2026-12-03 17:56:14,245a92f0ca0371664743dd40ead95abb675b0858a990b64eb09964150afe7a6b
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_21_two_way_dependence.csv,3299,2026-12-03 17:56:15,e0368e9d4ac1d5aa968418841be62461c188128c8d35da6681f45c2cba1992f8
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_21_two_way_dependence.tex,2838,2026-12-03 17:56:15,c15309111e4f4ddd1c412fd9ef236d0dd1e745f9ea2bbf969239b8163d910e09
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_22_two_way_dependence_matched_rule.csv,2398,2026-12-03 17:56:15,42e808da4ee7122fc93be3a56732d844785468c6ce0af91112ba4115b7437433
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_22_two_way_dependence_matched_rule.tex,1998,2026-12-03 17:56:15,2e1607a06bb227170e556df58fc4a2acd0e72aa7e79f6061af0cd9236d9e278e
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_23_factorial_ablation.csv,1681,2026-12-03 17:56:44,24419de73d54e4a8ef781ec7c89a38dce9be04806e0faa895ec3c67383d19a72
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_23_factorial_ablation.tex,1414,2026-12-03 17:56:44,cffdf4b23805db97eadf7fbf853f6973252de0c106bfd5a72728b5fce043e7a7
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_24_factorial_interactions.csv,866,2026-12-03 17:56:44,8a95c23945a951176eb101205f0b39ee6ec83bb18e3d0a10b840f2e361bcebfc
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_24_factorial_interactions.tex,1083,2026-12-03 17:56:44,417010fc2ba9038e92f9c1f03628996bab52c8c27dfbfe22f9edecb968846a66
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_25_context_weights.csv,675,2026-12-03 17:56:50,ce6cb929c5743a53814a4e3cc77be9b7bff3201b431f277cfa1bcc3798f831b7
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_25_context_weights.tex,910,2026-12-03 17:56:50,209dfbf539108f13bb5e6f1da4b2d21c3acf86865c0d372d63618700961b4ee1
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_26_context_breakdown.csv,1138,2026-12-03 17:56:50,61a662b913892f8c990b5d5009899e6bbf368c8b29d53866c9e352e91d70dc52
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_26_context_breakdown.tex,1332,2026-12-03 17:56:50,3b76ee8e0c486cd908352ee3e401025039b7fea60adbcd915081f9e8c41d759d
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_27_admissibility.csv,840,2026-12-03 17:56:54,1b9b8e22c3b50c8677c5cbfec9d3dc60323b37d56b52ef90a69cc365fe4e5fe4
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_27_admissibility.tex,1288,2026-12-03 17:56:54,4197c181d8358b6d3582b767e51ff0c22aa07e567364c603e22f2ea347b97ed2
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_27b_admissibility_readings.csv,525,2026-12-03 18:01:16,a2d2db7c3bdaabbc20b46d0dfc0c6957027186607fefd923d9f2a605c11f4e7e
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_27b_admissibility_trials.csv,6454,2026-12-03 18:01:16,cf7129048367524df5a5d67c3ff63e579896acfd388cba7d8a745a6f967bf51d
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_28_gate_failures.csv,1615,2026-12-03 18:01:16,06a1874e52f5d9048fcb41264f47b8034cac3153e2019143c6459881299b4147
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_28_gate_failures.tex,1757,2026-12-03 18:01:16,37b59b80ba017938cf95a95fde947c99c38099084148995f91e94fb1fff688a8
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_29_fault_grid.csv,13690,2026-12-03 18:06:10,7d3ea95a67eb923a6f447194a0ef61b05815e015d32b912fe1db89755ad13fb3
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_29_fault_grid.tex,8305,2026-12-03 18:06:10,877259e658a8e4988be9d31409c4ea038e041ad683b9dc277299a4bc0008f7f8
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_30_delay_combination_layer.csv,1286,2026-12-03 18:07:06,6ab9979d37cad652df4dbacbee26813dbf4b85b7a1cb6aa8362c8a983a528a99
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_30_delay_combination_layer.tex,1213,2026-12-03 18:07:06,95b045cd07d902a9629cf3a5c1a585d55913040b92851a157ab4745a7c0ece43
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_31_delay_combination_layer_tests.csv,980,2026-12-03 18:07:06,e412771f11ba94b3b777fa4553f7cb80a5ece8cc0d63310379c83c854f20eb3b
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_31_delay_combination_layer_tests.tex,1112,2026-12-03 18:07:06,436b6e01f3cd34a1603be4b6b91fb4382466416673e7630f60bc240757cbfef6
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_32_delay_pipeline.csv,883,2026-12-03 18:07:54,2670e5d98f73e280b6561ca2eab07cb7a5d3d7f179f27f47eb68c5e8d63697c0
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_32_delay_pipeline.tex,1005,2026-12-03 18:07:54,145daaba4fc3a73e2fbc9aab935b3c8957d3008d153c05e8fb17c5e6b214315c
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_33_delay_pipeline_tests.csv,495,2026-12-03 18:07:54,2416dda99a69d9405cd529088e2080ee92cb6b8ad445ac348f1d81741a8b5fba
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_33_delay_pipeline_tests.tex,703,2026-12-03 18:07:54,2563866dcf140a39680518a58f561e9e50a93a19ca54345c72ecfbca61165b95
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_34_proper_scores.csv,707,2026-12-03 18:26:02,f40a16ed59169420f653aab8a0e70130d8345d0adf92a7d6c7a7b9ba57d1cbb5
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_34_proper_scores.tex,538,2026-12-03 18:26:02,f31554c15643f5b0c1017832f7d467a2dee2e57c9111f5c4a86489b899dfa8e0
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_35_proper_score_tests.csv,804,2026-12-03 18:26:03,2a7d395b6af8bda956dd07fc52e3c65d78908f275dc429cfe8846d7864700822
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_35_proper_score_tests.tex,967,2026-12-03 18:26:03,170885b44050809e8d0709e0e74812098e6471159c5b325a6f72011430aa8173
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_36_point_gain_business_terms.csv,682,2026-12-03 18:26:03,2cfa2c6c842d0692e1af7e6d341c45b5d5d9e7c464d310351fd16bffcd12cf15
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_36_point_gain_business_terms.tex,985,2026-12-03 18:26:03,c082f4dc831ab2c58928a9abd28af6691d8f5b6120bea66f57e6014595018ee8
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_37_drift_nnls_grid.csv,9720,2026-12-03 18:26:08,134e0ee64de993ea0cc582c0ec424d04dde4bbff4b38676351fdb2ad0ae15fe8
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_38_drift_nnls_budget.csv,422,2026-12-03 18:26:08,567a5ab6302137ee745fea01ede15e2b54ac78a3be87ba8cbe64ca6f65a0e405
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_38_drift_nnls_budget.tex,739,2026-12-03 18:26:08,9bd14c2ae4b02c156a3177d036a3f66b08b6a00f2fd20fc3ab579d167054074f
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_39_weekly_update_rule.csv,700,2026-12-03 18:28:50,a97557616553940e28bf88b0e1f18a60b50e90622cdc7aabd4ece20ca4b0df61
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_39_weekly_update_rule.tex,1041,2026-12-03 18:28:50,de1c2825eab5bc50306998749e013d3ecc89e483b2d8a3de7dee4feacc0ce5a5
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_40_m5_zero_inclusive.csv,3627,2026-12-03 18:28:54,c067c36f1d6758a8b39bdcd910178338b3366c707df6882e8330c1f04c64f5a9
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_40_m5_zero_inclusive.tex,2417,2026-12-03 18:28:54,b1b7d15c4c578ddf2dae8453d15ff2b9f17f189547364d633019f736f1731bce
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_40_uci_zero_inclusive.csv,3567,2026-12-03 18:28:50,55d86bd59e6cdaebea3a66c72e7fe240d2a42c8f2d09e13aafb4430238fdebe6
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_40_uci_zero_inclusive.tex,2309,2026-12-03 18:28:50,96b734442841d7e726e23f36fa3e77785b3c6d1a6fecfe9e0d917ff148c29321
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_41_m5_strata.csv,1228,2026-12-03 18:33:07,56e2f2d4345648057294a680bb6c72328320843f57bc9e498e14ec19c0262507
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_41_m5_strata.tex,1299,2026-12-03 18:33:07,79e9d3f19ed2f1e212cabf41bc7b3f8397a308ebde7d7caaa71bed207cb853b2
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_41_uci_strata.csv,1225,2026-12-03 18:28:54,c9a495b7ca785085650121e0fe9c492ab9d34552a2cedcaaf54e387fc68dc21d
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_41_uci_strata.tex,1298,2026-12-03 18:28:54,c9b9c80de8152882c79f5b201f93aa4a9e79b17d8255cc6bb652e2d190ea737d
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_42_full_path_cost.csv,1376,2026-12-03 18:33:07,8a1fceac78da8e6b30795775da5bccfb3c31763b23477f349de484b2d24c0c00
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_42_full_path_cost.tex,1514,2026-12-03 18:33:07,26c61196c853dbff7f997f970776130e5ab92f1780ee41232c65e81280840a7f
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_43_features.csv,5956,2026-12-03 18:33:07,07082bc9f79f4eb6c479dcfecf3d83582d97cdc463af488285f546173eb7514e
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_43_features.tex,6718,2026-12-03 18:33:07,485d2587eb9b92be75aa746f38f7eb066a42dc83d09853568c21bfca01d991fb
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_44_row_filter.csv,394,2026-12-03 18:33:08,1e8cec026f316d7371090fbd18965a52e0e8afb6c0320cdd8db0897cd2887f4e
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_44_row_filter.tex,784,2026-12-03 18:33:08,9f898a1e3e167a44bb22b3d2d3b4143ef2d599d13db0a4c489dd4f42f4266502
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_45_rolling_mean.csv,214,2026-12-03 18:33:08,870e1f8269df1ff83115dfba48359d0b3a7c170f91d62fbdc3105fbb3f5e49d1
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_47_external_panel.csv,310,2026-12-03 18:33:11,7fa3fde9f60b568dd7dba9cb3d19722d7a64b1fcac3d1da9b8823760d13fb983
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_47_external_panel.tex,672,2026-12-03 18:33:11,1f0707090714a0cd6df06b64414ab07165d692a5851987cf87b6d55de9692435
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_48_external_point.csv,1127,2026-12-03 18:53:45,c6cec2440a90647032d600fbc4f81867f903cc9a86bc9b38a161102b5b1eb3ea
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_48_external_point.tex,1104,2026-12-03 18:53:45,950454625c59b7d93e12497a25dd74a2505a1618702835f9de1ff49e5948f2a4
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_49_external_comparison.csv,5244,2026-12-03 18:53:45,df6e50769b4f88e70d2942b0372d47a9808328f3d23aa7cc7d5868b13552a3e1
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_50_external_intervals.csv,156,2026-12-03 18:53:45,d5c2f401a6310e7ce9964db2038d9336c1aa7e384dcefcbe06b5bea4f87c7cc8
+Result tables of the revision runs,Tables/NB06_ROB_20261203T175558Z/tab6_50_external_intervals.tex,415,2026-12-03 18:53:45,ff1f08dfca2450ed348f9b6b54e5928ba2a728b70d47cb7a066ffc92a9acdfdd
+Figures of the revision runs,Figures/PNG/NB06_ROB_20261203T175558Z/fig6_5_fault_response_difference.png,464967,2026-12-03 18:01:17,182fbb4c8bc97327de4d70c79d862f950d570642e8fe12be4619e07420ab1d2e
+Figures of the revision runs,Figures/PNG/NB06_ROB_20261203T175558Z/fig6_6_fault_grid.png,303974,2026-12-03 18:06:10,130f0916c3bb882201611d9cd0a69a7f7ed64ec75988997b1757114fb009f4b0
+Figures of the revision runs,Figures/PNG/NB06_ROB_20261203T175558Z/fig6_7_label_delay.png,482511,2026-12-03 18:07:55,71d25b281262b4cbfcf4646d623461d9bcb626fa7e8e81b2304f2c8765ee9bc4
+Figures of the revision runs,Figures/PNG/NB06_ROB_20261203T175558Z/fig6_8_quantile_scores.png,283823,2026-12-03 18:26:03,d2b7fc2cbb5d5aff7d1572c641bdee5a921c8b5b8cc050f678c0fd7f37156875
+Figures of the revision runs,Figures/PNG/NB06_ROB_20261203T175558Z/fig6_9_external_forest.png,301360,2026-12-03 18:53:46,430e88a5d95ecc1ab43293a355515d47a29d025920e99b4c67386c3a10e7efff
+Figures of the revision runs,Figures/PDF/NB06_ROB_20261203T175558Z/fig6_5_fault_response_difference.pdf,35576,2026-12-03 18:01:17,cdc919bdad45ac3768bfb7a26e393b4215fbcbf1d854f8f03e58deefafa36b37
+Figures of the revision runs,Figures/PDF/NB06_ROB_20261203T175558Z/fig6_6_fault_grid.pdf,36462,2026-12-03 18:06:10,e0497d69bd56e097f9285f0ecaec0aae554d60036564ec6248e61083b251d33b
+Figures of the revision runs,Figures/PDF/NB06_ROB_20261203T175558Z/fig6_7_label_delay.pdf,37858,2026-12-03 18:07:55,25b55a087c87f377504401f60c96475fca29a36a362d5ae09d5ef66461b0f525
+Figures of the revision runs,Figures/PDF/NB06_ROB_20261203T175558Z/fig6_8_quantile_scores.pdf,33158,2026-12-03 18:26:03,562a6b11d95e1e5d7d29476ff9e2430c3e178e44afc0326308dc7ad4deaac38d
+Figures of the revision runs,Figures/PDF/NB06_ROB_20261203T175558Z/fig6_9_external_forest.pdf,36863,2026-12-03 18:53:46,f9f0b492457adb30b01b4a820c88264e455c200780b5b2d03175ee6f526b881b
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/nb06_partD_findings.csv,3051,2026-12-03 19:18:26,0ffa8c8786d583e155a4cb8f3fd6d9ef32ff8eee70fd3f0aa7332aa4cf516eaa
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_16_reproduction.csv,1104,2026-12-03 18:57:52,e718e7540dd470c568019b6d900c022df2dd6e0b9b8e1ab37cc1243673e4a93c
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_16_reproduction_numeric.csv,1172,2026-12-03 18:57:52,953a446e40f4c152eefe3a21782e8998ddf2e60345b5c033564d84a928085354
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_17_decision_rule_development.csv,2885,2026-12-03 18:57:56,2b9bb78fd2a4597228f4e75a5bc78147eba5e8774c523c65ddf7ec1e004d97fd
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_17_decision_rule_development.tex,2554,2026-12-03 18:57:56,0a7a3d265c7ae60fbbfea4ea94b9d572ffd03e0721f9e25f3693c5d7320e6bce
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_18_decision_rule_final.csv,2211,2026-12-03 18:57:56,fe8c38ea0d66aea8530809fc34f7b791208e8082203823e6cb1ebd5aca404488
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_18_decision_rule_final.tex,1720,2026-12-03 18:57:56,d8fcd8a36df6a5ad7adad773ed9aa6857fcd2bb08b1e391dea6b42ce6160d399
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_19_decision_rule_matched.csv,3181,2026-12-03 18:57:57,7e5dd60fa7f14f9840ead71fced36ce2a090b94455b22d129727598115250541
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_19_decision_rule_matched.tex,2670,2026-12-03 18:57:57,7e9611cded032928ecf4e1261d111aee939872c35e925e54ab6dad77221cff03
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_20_same_decision_rule.csv,2714,2026-12-03 18:57:58,105de426966d393e73bda8e6db0501a3dfda26fbed7729eba5545125cb4005e7
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_20_same_decision_rule.tex,2667,2026-12-03 18:57:58,245a92f0ca0371664743dd40ead95abb675b0858a990b64eb09964150afe7a6b
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_21_two_way_dependence.csv,3299,2026-12-03 18:57:59,e0368e9d4ac1d5aa968418841be62461c188128c8d35da6681f45c2cba1992f8
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_21_two_way_dependence.tex,2838,2026-12-03 18:57:59,c15309111e4f4ddd1c412fd9ef236d0dd1e745f9ea2bbf969239b8163d910e09
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_22_two_way_dependence_matched_rule.csv,2398,2026-12-03 18:57:59,42e808da4ee7122fc93be3a56732d844785468c6ce0af91112ba4115b7437433
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_22_two_way_dependence_matched_rule.tex,1998,2026-12-03 18:57:59,2e1607a06bb227170e556df58fc4a2acd0e72aa7e79f6061af0cd9236d9e278e
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_23_factorial_ablation.csv,1681,2026-12-03 18:58:28,24419de73d54e4a8ef781ec7c89a38dce9be04806e0faa895ec3c67383d19a72
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_23_factorial_ablation.tex,1414,2026-12-03 18:58:28,cffdf4b23805db97eadf7fbf853f6973252de0c106bfd5a72728b5fce043e7a7
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_24_factorial_interactions.csv,866,2026-12-03 18:58:28,8a95c23945a951176eb101205f0b39ee6ec83bb18e3d0a10b840f2e361bcebfc
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_24_factorial_interactions.tex,1083,2026-12-03 18:58:28,417010fc2ba9038e92f9c1f03628996bab52c8c27dfbfe22f9edecb968846a66
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_25_context_weights.csv,675,2026-12-03 18:58:34,ce6cb929c5743a53814a4e3cc77be9b7bff3201b431f277cfa1bcc3798f831b7
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_25_context_weights.tex,910,2026-12-03 18:58:34,209dfbf539108f13bb5e6f1da4b2d21c3acf86865c0d372d63618700961b4ee1
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_26_context_breakdown.csv,1138,2026-12-03 18:58:34,61a662b913892f8c990b5d5009899e6bbf368c8b29d53866c9e352e91d70dc52
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_26_context_breakdown.tex,1332,2026-12-03 18:58:34,3b76ee8e0c486cd908352ee3e401025039b7fea60adbcd915081f9e8c41d759d
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_27_admissibility.csv,840,2026-12-03 18:58:38,1b9b8e22c3b50c8677c5cbfec9d3dc60323b37d56b52ef90a69cc365fe4e5fe4
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_27_admissibility.tex,1288,2026-12-03 18:58:38,4197c181d8358b6d3582b767e51ff0c22aa07e567364c603e22f2ea347b97ed2
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_27b_admissibility_readings.csv,525,2026-12-03 19:03:00,a2d2db7c3bdaabbc20b46d0dfc0c6957027186607fefd923d9f2a605c11f4e7e
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_27b_admissibility_trials.csv,6454,2026-12-03 19:03:00,cf7129048367524df5a5d67c3ff63e579896acfd388cba7d8a745a6f967bf51d
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_28_gate_failures.csv,1615,2026-12-03 19:03:00,06a1874e52f5d9048fcb41264f47b8034cac3153e2019143c6459881299b4147
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_28_gate_failures.tex,1757,2026-12-03 19:03:00,37b59b80ba017938cf95a95fde947c99c38099084148995f91e94fb1fff688a8
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_29_fault_grid.csv,13690,2026-12-03 19:07:50,7d3ea95a67eb923a6f447194a0ef61b05815e015d32b912fe1db89755ad13fb3
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_29_fault_grid.tex,8305,2026-12-03 19:07:50,877259e658a8e4988be9d31409c4ea038e041ad683b9dc277299a4bc0008f7f8
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_30_delay_combination_layer.csv,1286,2026-12-03 19:08:46,6ab9979d37cad652df4dbacbee26813dbf4b85b7a1cb6aa8362c8a983a528a99
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_30_delay_combination_layer.tex,1213,2026-12-03 19:08:46,95b045cd07d902a9629cf3a5c1a585d55913040b92851a157ab4745a7c0ece43
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_31_delay_combination_layer_tests.csv,980,2026-12-03 19:08:46,e412771f11ba94b3b777fa4553f7cb80a5ece8cc0d63310379c83c854f20eb3b
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_31_delay_combination_layer_tests.tex,1112,2026-12-03 19:08:46,436b6e01f3cd34a1603be4b6b91fb4382466416673e7630f60bc240757cbfef6
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_32_delay_pipeline.csv,883,2026-12-03 19:09:33,2670e5d98f73e280b6561ca2eab07cb7a5d3d7f179f27f47eb68c5e8d63697c0
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_32_delay_pipeline.tex,1005,2026-12-03 19:09:33,145daaba4fc3a73e2fbc9aab935b3c8957d3008d153c05e8fb17c5e6b214315c
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_33_delay_pipeline_tests.csv,495,2026-12-03 19:09:33,2416dda99a69d9405cd529088e2080ee92cb6b8ad445ac348f1d81741a8b5fba
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_33_delay_pipeline_tests.tex,703,2026-12-03 19:09:33,2563866dcf140a39680518a58f561e9e50a93a19ca54345c72ecfbca61165b95
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_34_proper_scores.csv,707,2026-12-03 19:11:19,f40a16ed59169420f653aab8a0e70130d8345d0adf92a7d6c7a7b9ba57d1cbb5
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_34_proper_scores.tex,538,2026-12-03 19:11:19,f31554c15643f5b0c1017832f7d467a2dee2e57c9111f5c4a86489b899dfa8e0
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_34b_quantile_scores_by_level.csv,669,2026-12-03 19:11:19,3fb1181851df4538bf88e0c88ed99d11ce320e4255854f3275089a33bb0ec002
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_35_proper_score_tests.csv,804,2026-12-03 19:11:19,2a7d395b6af8bda956dd07fc52e3c65d78908f275dc429cfe8846d7864700822
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_35_proper_score_tests.tex,967,2026-12-03 19:11:19,170885b44050809e8d0709e0e74812098e6471159c5b325a6f72011430aa8173
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_36_point_gain_business_terms.csv,682,2026-12-03 19:11:19,2cfa2c6c842d0692e1af7e6d341c45b5d5d9e7c464d310351fd16bffcd12cf15
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_36_point_gain_business_terms.tex,985,2026-12-03 19:11:19,c082f4dc831ab2c58928a9abd28af6691d8f5b6120bea66f57e6014595018ee8
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_37_drift_nnls_grid.csv,9720,2026-12-03 19:11:24,134e0ee64de993ea0cc582c0ec424d04dde4bbff4b38676351fdb2ad0ae15fe8
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_38_drift_nnls_budget.csv,422,2026-12-03 19:11:24,567a5ab6302137ee745fea01ede15e2b54ac78a3be87ba8cbe64ca6f65a0e405
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_38_drift_nnls_budget.tex,739,2026-12-03 19:11:24,9bd14c2ae4b02c156a3177d036a3f66b08b6a00f2fd20fc3ab579d167054074f
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_39_weekly_update_rule.csv,700,2026-12-03 19:14:06,a97557616553940e28bf88b0e1f18a60b50e90622cdc7aabd4ece20ca4b0df61
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_39_weekly_update_rule.tex,1041,2026-12-03 19:14:06,de1c2825eab5bc50306998749e013d3ecc89e483b2d8a3de7dee4feacc0ce5a5
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_40_m5_zero_inclusive.csv,3627,2026-12-03 19:14:10,c067c36f1d6758a8b39bdcd910178338b3366c707df6882e8330c1f04c64f5a9
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_40_m5_zero_inclusive.tex,2417,2026-12-03 19:14:10,b1b7d15c4c578ddf2dae8453d15ff2b9f17f189547364d633019f736f1731bce
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_40_uci_zero_inclusive.csv,3567,2026-12-03 19:14:06,55d86bd59e6cdaebea3a66c72e7fe240d2a42c8f2d09e13aafb4430238fdebe6
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_40_uci_zero_inclusive.tex,2309,2026-12-03 19:14:06,96b734442841d7e726e23f36fa3e77785b3c6d1a6fecfe9e0d917ff148c29321
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_41_m5_strata.csv,1228,2026-12-03 19:18:25,56e2f2d4345648057294a680bb6c72328320843f57bc9e498e14ec19c0262507
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_41_m5_strata.tex,1299,2026-12-03 19:18:25,79e9d3f19ed2f1e212cabf41bc7b3f8397a308ebde7d7caaa71bed207cb853b2
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_41_uci_strata.csv,1225,2026-12-03 19:14:10,c9a495b7ca785085650121e0fe9c492ab9d34552a2cedcaaf54e387fc68dc21d
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_41_uci_strata.tex,1298,2026-12-03 19:14:10,c9b9c80de8152882c79f5b201f93aa4a9e79b17d8255cc6bb652e2d190ea737d
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_42_full_path_cost.csv,1375,2026-12-03 19:18:25,339731471a18bb8f2feec50a7e6ea93be8024abe3a245c68e40724b417d15f2c
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_42_full_path_cost.tex,1514,2026-12-03 19:18:25,e8bdf2c5d47a988dbd1c0567f0ba6843c35c8ebf0729ab6fc847d772e1701eaf
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_43_features.csv,5956,2026-12-03 19:18:25,07082bc9f79f4eb6c479dcfecf3d83582d97cdc463af488285f546173eb7514e
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_43_features.tex,6718,2026-12-03 19:18:25,485d2587eb9b92be75aa746f38f7eb066a42dc83d09853568c21bfca01d991fb
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_44_row_filter.csv,394,2026-12-03 19:18:25,1e8cec026f316d7371090fbd18965a52e0e8afb6c0320cdd8db0897cd2887f4e
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_44_row_filter.tex,784,2026-12-03 19:18:25,9f898a1e3e167a44bb22b3d2d3b4143ef2d599d13db0a4c489dd4f42f4266502
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_45_rolling_mean.csv,214,2026-12-03 19:18:26,870e1f8269df1ff83115dfba48359d0b3a7c170f91d62fbdc3105fbb3f5e49d1
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_47_external_panel.csv,310,2026-12-03 19:18:29,7fa3fde9f60b568dd7dba9cb3d19722d7a64b1fcac3d1da9b8823760d13fb983
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_47_external_panel.tex,672,2026-12-03 19:18:29,1f0707090714a0cd6df06b64414ab07165d692a5851987cf87b6d55de9692435
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_48_external_point.csv,1130,2026-12-03 19:39:02,6a7704e3bb17373afd891a8bd95d3dc72ccda80d040f27023fb003bcdc893989
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_48_external_point.tex,1104,2026-12-03 19:39:02,950454625c59b7d93e12497a25dd74a2505a1618702835f9de1ff49e5948f2a4
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_49_external_comparison.csv,5246,2026-12-03 19:39:02,cd9d9f18421fdd17592c2bd852cfb66a3b0e2a15fb7eba6bcd3430def411aaa0
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_50_external_intervals.csv,157,2026-12-03 19:39:02,2070110885ee343b3cae181cf8fe8e62eff2575608009aa6013e0cb3016fd77c
+Result tables of the revision runs,Tables/NB06_ROB_20261203T185743Z/tab6_50_external_intervals.tex,415,2026-12-03 19:39:02,ff1f08dfca2450ed348f9b6b54e5928ba2a728b70d47cb7a066ffc92a9acdfdd
+Figures of the revision runs,Figures/PNG/NB06_ROB_20261203T185743Z/fig6_5_fault_response_difference.png,464967,2026-12-03 19:03:00,182fbb4c8bc97327de4d70c79d862f950d570642e8fe12be4619e07420ab1d2e
+Figures of the revision runs,Figures/PNG/NB06_ROB_20261203T185743Z/fig6_6_fault_grid.png,303974,2026-12-03 19:07:51,130f0916c3bb882201611d9cd0a69a7f7ed64ec75988997b1757114fb009f4b0
+Figures of the revision runs,Figures/PNG/NB06_ROB_20261203T185743Z/fig6_7_label_delay.png,482511,2026-12-03 19:09:33,71d25b281262b4cbfcf4646d623461d9bcb626fa7e8e81b2304f2c8765ee9bc4
+Figures of the revision runs,Figures/PNG/NB06_ROB_20261203T185743Z/fig6_8_quantile_scores.png,240336,2026-12-03 19:11:19,4fe2c4093ad28ab7a03b209a534cb195afff52d06cc291bc630c9b81b9ea52ec
+Figures of the revision runs,Figures/PNG/NB06_ROB_20261203T185743Z/fig6_9_external_forest.png,301360,2026-12-03 19:39:02,430e88a5d95ecc1ab43293a355515d47a29d025920e99b4c67386c3a10e7efff
+Figures of the revision runs,Figures/PDF/NB06_ROB_20261203T185743Z/fig6_5_fault_response_difference.pdf,35576,2026-12-03 19:03:00,0e2f964930e7db9fc66beb9ad3633873898c161c7c7bdf6eff44153ffbbda6f9
+Figures of the revision runs,Figures/PDF/NB06_ROB_20261203T185743Z/fig6_6_fault_grid.pdf,36462,2026-12-03 19:07:51,780b55a57bf4a00b9c983e52cffc52923f6ea2810f696e71f306766c4b60b28e
+Figures of the revision runs,Figures/PDF/NB06_ROB_20261203T185743Z/fig6_7_label_delay.pdf,37858,2026-12-03 19:09:34,18b9a5a187b33aabae7e2baf20c603b6b43f15cae08ae0c8ae68b11541e50ea6
+Figures of the revision runs,Figures/PDF/NB06_ROB_20261203T185743Z/fig6_8_quantile_scores.pdf,33957,2026-12-03 19:11:19,8f71d3845976894b05e10e5612733eb81746beb6c7c46a21f780ab54ba673bfa
+Figures of the revision runs,Figures/PDF/NB06_ROB_20261203T185743Z/fig6_9_external_forest.pdf,36863,2026-12-03 19:39:03,927d910368da718ed9aea939e8103156b77e1413633d5a8e641838d3ccc5088b
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/fig6_10_quantile_scores_two_way_source.csv,4857,2026-12-10 08:31:56,aa1d4b5cd5339df13a85012a8b4b6d4747d25061ce366b02f948c6cdad7a4d85
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/nb06_partD_findings.csv,3051,2026-12-10 07:47:18,0ffa8c8786d583e155a4cb8f3fd6d9ef32ff8eee70fd3f0aa7332aa4cf516eaa
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_16_reproduction.csv,1104,2026-12-10 07:26:42,e718e7540dd470c568019b6d900c022df2dd6e0b9b8e1ab37cc1243673e4a93c
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_16_reproduction_numeric.csv,1172,2026-12-10 07:26:42,953a446e40f4c152eefe3a21782e8998ddf2e60345b5c033564d84a928085354
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_17_decision_rule_development.csv,2885,2026-12-10 07:26:46,2b9bb78fd2a4597228f4e75a5bc78147eba5e8774c523c65ddf7ec1e004d97fd
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_17_decision_rule_development.tex,2554,2026-12-10 07:26:46,0a7a3d265c7ae60fbbfea4ea94b9d572ffd03e0721f9e25f3693c5d7320e6bce
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_18_decision_rule_final.csv,2211,2026-12-10 07:26:46,fe8c38ea0d66aea8530809fc34f7b791208e8082203823e6cb1ebd5aca404488
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_18_decision_rule_final.tex,1720,2026-12-10 07:26:46,d8fcd8a36df6a5ad7adad773ed9aa6857fcd2bb08b1e391dea6b42ce6160d399
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_19_decision_rule_matched.csv,3181,2026-12-10 07:26:47,7e5dd60fa7f14f9840ead71fced36ce2a090b94455b22d129727598115250541
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_19_decision_rule_matched.tex,2670,2026-12-10 07:26:47,7e9611cded032928ecf4e1261d111aee939872c35e925e54ab6dad77221cff03
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_20_same_decision_rule.csv,2714,2026-12-10 07:26:49,105de426966d393e73bda8e6db0501a3dfda26fbed7729eba5545125cb4005e7
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_20_same_decision_rule.tex,2667,2026-12-10 07:26:49,245a92f0ca0371664743dd40ead95abb675b0858a990b64eb09964150afe7a6b
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_21_two_way_dependence.csv,3299,2026-12-10 07:26:49,e0368e9d4ac1d5aa968418841be62461c188128c8d35da6681f45c2cba1992f8
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_21_two_way_dependence.tex,2838,2026-12-10 07:26:49,c15309111e4f4ddd1c412fd9ef236d0dd1e745f9ea2bbf969239b8163d910e09
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_22_two_way_dependence_matched_rule.csv,2398,2026-12-10 07:26:50,42e808da4ee7122fc93be3a56732d844785468c6ce0af91112ba4115b7437433
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_22_two_way_dependence_matched_rule.tex,1998,2026-12-10 07:26:50,2e1607a06bb227170e556df58fc4a2acd0e72aa7e79f6061af0cd9236d9e278e
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_23_factorial_ablation.csv,1681,2026-12-10 07:27:19,24419de73d54e4a8ef781ec7c89a38dce9be04806e0faa895ec3c67383d19a72
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_23_factorial_ablation.tex,1414,2026-12-10 07:27:19,cffdf4b23805db97eadf7fbf853f6973252de0c106bfd5a72728b5fce043e7a7
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_24_factorial_interactions.csv,866,2026-12-10 07:27:19,8a95c23945a951176eb101205f0b39ee6ec83bb18e3d0a10b840f2e361bcebfc
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_24_factorial_interactions.tex,1083,2026-12-10 07:27:19,417010fc2ba9038e92f9c1f03628996bab52c8c27dfbfe22f9edecb968846a66
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_25_context_weights.csv,675,2026-12-10 07:27:26,ce6cb929c5743a53814a4e3cc77be9b7bff3201b431f277cfa1bcc3798f831b7
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_25_context_weights.tex,910,2026-12-10 07:27:26,209dfbf539108f13bb5e6f1da4b2d21c3acf86865c0d372d63618700961b4ee1
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_26_context_breakdown.csv,1138,2026-12-10 07:27:26,61a662b913892f8c990b5d5009899e6bbf368c8b29d53866c9e352e91d70dc52
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_26_context_breakdown.tex,1332,2026-12-10 07:27:26,3b76ee8e0c486cd908352ee3e401025039b7fea60adbcd915081f9e8c41d759d
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_27_admissibility.csv,840,2026-12-10 07:27:30,1b9b8e22c3b50c8677c5cbfec9d3dc60323b37d56b52ef90a69cc365fe4e5fe4
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_27_admissibility.tex,1288,2026-12-10 07:27:30,4197c181d8358b6d3582b767e51ff0c22aa07e567364c603e22f2ea347b97ed2
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_27b_admissibility_readings.csv,525,2026-12-10 07:31:50,a2d2db7c3bdaabbc20b46d0dfc0c6957027186607fefd923d9f2a605c11f4e7e
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_27b_admissibility_trials.csv,6454,2026-12-10 07:31:50,cf7129048367524df5a5d67c3ff63e579896acfd388cba7d8a745a6f967bf51d
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_28_gate_failures.csv,1615,2026-12-10 07:31:50,06a1874e52f5d9048fcb41264f47b8034cac3153e2019143c6459881299b4147
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_28_gate_failures.tex,1757,2026-12-10 07:31:50,37b59b80ba017938cf95a95fde947c99c38099084148995f91e94fb1fff688a8
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_29_fault_grid.csv,13690,2026-12-10 07:36:37,7d3ea95a67eb923a6f447194a0ef61b05815e015d32b912fe1db89755ad13fb3
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_29_fault_grid.tex,8305,2026-12-10 07:36:37,877259e658a8e4988be9d31409c4ea038e041ad683b9dc277299a4bc0008f7f8
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_30_delay_combination_layer.csv,1286,2026-12-10 07:37:32,6ab9979d37cad652df4dbacbee26813dbf4b85b7a1cb6aa8362c8a983a528a99
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_30_delay_combination_layer.tex,1213,2026-12-10 07:37:32,95b045cd07d902a9629cf3a5c1a585d55913040b92851a157ab4745a7c0ece43
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_31_delay_combination_layer_tests.csv,980,2026-12-10 07:37:32,e412771f11ba94b3b777fa4553f7cb80a5ece8cc0d63310379c83c854f20eb3b
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_31_delay_combination_layer_tests.tex,1112,2026-12-10 07:37:32,436b6e01f3cd34a1603be4b6b91fb4382466416673e7630f60bc240757cbfef6
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_32_delay_pipeline.csv,883,2026-12-10 07:38:20,2670e5d98f73e280b6561ca2eab07cb7a5d3d7f179f27f47eb68c5e8d63697c0
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_32_delay_pipeline.tex,1005,2026-12-10 07:38:20,145daaba4fc3a73e2fbc9aab935b3c8957d3008d153c05e8fb17c5e6b214315c
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_33_delay_pipeline_tests.csv,495,2026-12-10 07:38:20,2416dda99a69d9405cd529088e2080ee92cb6b8ad445ac348f1d81741a8b5fba
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_33_delay_pipeline_tests.tex,703,2026-12-10 07:38:20,2563866dcf140a39680518a58f561e9e50a93a19ca54345c72ecfbca61165b95
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_34_proper_scores.csv,707,2026-12-10 07:40:05,f40a16ed59169420f653aab8a0e70130d8345d0adf92a7d6c7a7b9ba57d1cbb5
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_34_proper_scores.tex,538,2026-12-10 07:40:05,f31554c15643f5b0c1017832f7d467a2dee2e57c9111f5c4a86489b899dfa8e0
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_34b_quantile_scores_by_level.csv,669,2026-12-10 07:40:05,3fb1181851df4538bf88e0c88ed99d11ce320e4255854f3275089a33bb0ec002
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_35_proper_score_tests.csv,804,2026-12-10 07:40:05,2a7d395b6af8bda956dd07fc52e3c65d78908f275dc429cfe8846d7864700822
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_35_proper_score_tests.tex,967,2026-12-10 07:40:05,170885b44050809e8d0709e0e74812098e6471159c5b325a6f72011430aa8173
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_36_point_gain_business_terms.csv,682,2026-12-10 07:40:06,2cfa2c6c842d0692e1af7e6d341c45b5d5d9e7c464d310351fd16bffcd12cf15
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_36_point_gain_business_terms.tex,985,2026-12-10 07:40:06,c082f4dc831ab2c58928a9abd28af6691d8f5b6120bea66f57e6014595018ee8
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_37_drift_nnls_grid.csv,9720,2026-12-10 07:40:11,134e0ee64de993ea0cc582c0ec424d04dde4bbff4b38676351fdb2ad0ae15fe8
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_38_drift_nnls_budget.csv,422,2026-12-10 07:40:11,567a5ab6302137ee745fea01ede15e2b54ac78a3be87ba8cbe64ca6f65a0e405
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_38_drift_nnls_budget.tex,739,2026-12-10 07:40:11,9bd14c2ae4b02c156a3177d036a3f66b08b6a00f2fd20fc3ab579d167054074f
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_39_weekly_update_rule.csv,700,2026-12-10 07:42:52,a97557616553940e28bf88b0e1f18a60b50e90622cdc7aabd4ece20ca4b0df61
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_39_weekly_update_rule.tex,1041,2026-12-10 07:42:52,de1c2825eab5bc50306998749e013d3ecc89e483b2d8a3de7dee4feacc0ce5a5
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_40_m5_zero_inclusive.csv,3627,2026-12-10 07:42:57,c067c36f1d6758a8b39bdcd910178338b3366c707df6882e8330c1f04c64f5a9
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_40_m5_zero_inclusive.tex,2417,2026-12-10 07:42:57,b1b7d15c4c578ddf2dae8453d15ff2b9f17f189547364d633019f736f1731bce
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_40_uci_zero_inclusive.csv,3567,2026-12-10 07:42:52,55d86bd59e6cdaebea3a66c72e7fe240d2a42c8f2d09e13aafb4430238fdebe6
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_40_uci_zero_inclusive.tex,2309,2026-12-10 07:42:52,96b734442841d7e726e23f36fa3e77785b3c6d1a6fecfe9e0d917ff148c29321
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_41_m5_strata.csv,1228,2026-12-10 07:47:17,56e2f2d4345648057294a680bb6c72328320843f57bc9e498e14ec19c0262507
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_41_m5_strata.tex,1299,2026-12-10 07:47:17,79e9d3f19ed2f1e212cabf41bc7b3f8397a308ebde7d7caaa71bed207cb853b2
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_41_uci_strata.csv,1225,2026-12-10 07:42:57,c9a495b7ca785085650121e0fe9c492ab9d34552a2cedcaaf54e387fc68dc21d
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_41_uci_strata.tex,1298,2026-12-10 07:42:57,c9b9c80de8152882c79f5b201f93aa4a9e79b17d8255cc6bb652e2d190ea737d
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_42_full_path_cost.csv,1376,2026-12-10 07:47:17,74d08d011d7df24e38a78f8dfc3d54e48237c1629d4305ba2e1b8fbfbf8251a6
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_42_full_path_cost.tex,1514,2026-12-10 07:47:17,cd952147b06902afac532426c631f979bbc16a4dcf16d4da318650926dd2139b
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_43_features.csv,5956,2026-12-10 07:47:17,07082bc9f79f4eb6c479dcfecf3d83582d97cdc463af488285f546173eb7514e
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_43_features.tex,6718,2026-12-10 07:47:17,485d2587eb9b92be75aa746f38f7eb066a42dc83d09853568c21bfca01d991fb
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_44_row_filter.csv,394,2026-12-10 07:47:17,1e8cec026f316d7371090fbd18965a52e0e8afb6c0320cdd8db0897cd2887f4e
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_44_row_filter.tex,784,2026-12-10 07:47:17,9f898a1e3e167a44bb22b3d2d3b4143ef2d599d13db0a4c489dd4f42f4266502
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_45_rolling_mean.csv,214,2026-12-10 07:47:18,870e1f8269df1ff83115dfba48359d0b3a7c170f91d62fbdc3105fbb3f5e49d1
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_47_external_panel.csv,310,2026-12-10 07:47:21,7fa3fde9f60b568dd7dba9cb3d19722d7a64b1fcac3d1da9b8823760d13fb983
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_47_external_panel.tex,672,2026-12-10 07:47:21,1f0707090714a0cd6df06b64414ab07165d692a5851987cf87b6d55de9692435
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_48_external_point.csv,1124,2026-12-10 08:10:02,68a0f21060d068d44fce2ced16df2401ac4d629b4ce97c1e66284d15683c9dfb
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_48_external_point.tex,1104,2026-12-10 08:10:02,950454625c59b7d93e12497a25dd74a2505a1618702835f9de1ff49e5948f2a4
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_49_external_comparison.csv,5247,2026-12-10 08:10:02,73fd4c9124c0d6123a315e1413723bb81f0785e068e4c2d5377bd01168a95748
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_50_external_intervals.csv,156,2026-12-10 08:10:02,d5c2f401a6310e7ce9964db2038d9336c1aa7e384dcefcbe06b5bea4f87c7cc8
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_50_external_intervals.tex,415,2026-12-10 08:10:02,ff1f08dfca2450ed348f9b6b54e5928ba2a728b70d47cb7a066ffc92a9acdfdd
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_51_consistency_with_previous_run.csv,1715,2026-12-10 08:14:10,8bff1e54b43f13b5e6a8e9d7e0fe8939fc89f1f244d768491e5b24a88b3b577d
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_52_proper_scores_two_way.csv,1694,2026-12-10 08:14:10,fe53b97312bf874b2d39937fbb9b3cb9b29572147d60fda98ce4190a39fcac8b
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_52_proper_scores_two_way.tex,1944,2026-12-10 08:14:10,b294b8b054f0e8ca32c0ec8e2e9386165a4863b613428c892276736f35dff7d5
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_52_proper_scores_two_way_full.csv,2180,2026-12-10 08:14:10,3cb25f791779161dd882e556af048569c684c3b5c3e7e6f60bd64c55f4050f8d
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_53_quantile_scores_two_way.csv,2880,2026-12-10 08:14:10,906ba3bcc4221a837279ffb24e76defc9744e6911fe700ef018e6ee743a7715b
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_53_quantile_scores_two_way.tex,2383,2026-12-10 08:14:10,a0055a2ea62aee8ffae131ce0e70d8f2b0e5f1f65496411ff3bb86c5e21e4395
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_53_quantile_scores_two_way_full.csv,4891,2026-12-10 08:14:10,fb8d65840ff2e37fab1d3d521665c1370ae70e8199b5b016d1b2ae69fa3d6b2d
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_54_scale_coherence.csv,421,2026-12-10 08:15:50,80571b471609fee275a7bc66fddbac43c3373ceb631a75178e4a88ba7fd25612
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_54_scale_coherence.tex,920,2026-12-10 08:15:50,910d8f208a69546495440fb15cc1c7057ef225ce178108ce93f202109b97783f
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_55_recalibrated_conformal_scores.csv,1441,2026-12-10 08:21:21,b1e4623d2e87072390bbf535e33b0f46cd7bfd9587cffde317f241682a3fcc81
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_55_recalibrated_conformal_scores.tex,999,2026-12-10 08:21:21,1bb288fbea155be3783fdea57168de13ca55ea23e0314521a3190489da1f3ab2
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_56_recalibrated_conformal_tests.csv,2189,2026-12-10 08:21:21,4b543e9ce6f22f02f145a2860aeb3112892c3d0841fed3183c48ec701c0f7f50
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_56_recalibrated_conformal_tests.tex,2152,2026-12-10 08:21:21,2739bf050ea3c908ecef5dab50b4c02f5286267fe6db44859e4cc546e41e5c01
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_56_recalibrated_conformal_tests_full.csv,2854,2026-12-10 08:21:21,92bb7822a16fd5703052f1cedcf604970f73cb62e84283ea9682930025addfea
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_57_external_proper_scores.csv,1434,2026-12-10 08:31:56,5da6b251498d0a1440c29fe13fcfdfcfe35720d5785c7ed53f0560af5a4d31ef
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_57_external_proper_scores.tex,1007,2026-12-10 08:31:56,27b54cc4e4911438aadd6d7e3b80d28754530250bde390b28bd2b5b90fb7737b
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_58_external_proper_score_tests.csv,3530,2026-12-10 08:31:56,cbfa17f718c00bf1bd8eae79e6f76599b27c1b6bfe604448510f0332fa63240e
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_58_external_proper_score_tests.tex,3385,2026-12-10 08:31:56,fd0f59cd192c0672b7c5af76471d8a2f0da1b450e881f56d90bacf86b16882b2
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_58_external_proper_score_tests_full.csv,4631,2026-12-10 08:31:56,c92de3eb6e4484f93f489e70c9aa490fcdc7fa82dea6a14a76abbf707909a04d
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_59_external_decision_rules.csv,2996,2026-12-10 09:07:55,91d24807d277225fa2fc077f6d516a439b7d909ca18d9b629d5ec862c6736e9e
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_59_external_decision_rules.tex,2929,2026-12-10 09:07:55,ef104f98c28e39bfaeeb789dd1e28e58c649634e688aaf7ada6f05859b99081d
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_60_decision_rule_diagnostics.csv,2054,2026-12-10 08:31:57,7c3caa6affdbcb7b67d0c9702f87312bdf00d9468ce4f5ac934ec1cdc56d60c2
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_60_decision_rule_diagnostics.tex,1985,2026-12-10 08:31:57,9583b62dd877bd0dd2d7812050b4e41adc918c43a9b64f59133ddc65fb30b8a8
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_61_external_equivalence_bounds.csv,1185,2026-12-10 08:31:57,1da86a893b5fea4728491ce49368f556fa41c99998d4f773f1535045fb8612da
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_61_external_equivalence_bounds.tex,1439,2026-12-10 08:31:57,88a71141a382627d869555dfe6399632d49e05ecc63c84fb81f38f4b9f81af83
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_62_fault_grid_multiplicity.csv,415,2026-12-10 08:36:50,7f6d3c2b59d30009b83018f7e8d273b393b232c87936f59bba0fe581ed7d5115
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_62_fault_grid_multiplicity.tex,1027,2026-12-10 08:36:50,73c9afc43fa5ae00d76f0deb7df7096cf303f2294e27e095068b55143f911510
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_62_fault_grid_multiplicity_full.csv,14787,2026-12-10 08:36:50,6fbc31d33b4c8ddeba5ac40385cd8169d62ab4533f39065d2762b51b16caaff1
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_63_fault_grid_significant_two_way_holm.csv,255,2026-12-10 08:36:50,7059f7e032105b5b3edb7272cd40c21c904c0fc0c6f6f4b22fa91ff77af954fa
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_63_fault_grid_significant_two_way_holm.tex,702,2026-12-10 08:36:50,44a652fe9dc5090d78a2c986173d00062f581009a3c3dbeb0b8a232632abd6dd
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_64_temporal_aggregation_rank.csv,776,2026-12-10 09:02:09,e0953a3379b932847660b84c2eee7153e36cda4e84fa6b19665f9d9637d37f3a
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_64_temporal_aggregation_rank.tex,1212,2026-12-10 09:02:09,06ecc3576620c7fe7df58a0116df472fd41e7fe93c391ccc4d795967c0a03ada
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_65_temporal_aggregation_mechanisms.csv,1661,2026-12-10 09:02:09,3f08f300d2074c11756dbcf0e9591b4f5859a6e74f7cd18f7edc3a27ef7c24e7
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_65_temporal_aggregation_mechanisms.tex,1748,2026-12-10 09:02:09,1cbc1855b8514769a3a819bd5e7bd46fb961e18355946e3a5e829a817136b5c7
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_66_temporal_aggregation_board.csv,2194,2026-12-10 09:02:09,31cb71e3b5d4c53f7b561468c487ff90b688e7d81ba879885639decc25fcbcca
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_66_temporal_aggregation_board.tex,1795,2026-12-10 09:02:09,0bf410e4345c16b7d236d03504a19ca3e92809a26542720923a2258ba8b537e5
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_67_weekly_scored_rows.csv,363,2026-12-10 09:02:10,c0fc789312ea9121d241e8dd9ce8f459132ae96c7acb7c9c006995439e3c7ef2
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_67_weekly_scored_rows.tex,895,2026-12-10 09:02:10,29bdb6d882dd7ba946c8842d36f9b7b3a053f63dafd2aab3445d41d5785e87ce
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_68_m5_external_diagnostics.csv,1079,2026-12-10 09:02:10,fac939c8e9a31b02e63a17b023a1f8b3dd7b5ab766c1c95166c4b6addc2df62d
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_68_m5_external_diagnostics.tex,1321,2026-12-10 09:02:10,e33b0a1b8f9564c3ceb901b43cf5e496fc346fbf6374973674f591251d048d7e
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_69_holm_families.csv,492,2026-12-10 09:04:08,7b5cf7fa1e47ae61bcacdcabbd1b0fab3e599a273345075d287150e54b96a46c
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_69_holm_families.tex,983,2026-12-10 09:04:08,9454ef32ba7a7dfc33b25249f9b95bffcda2003da0eeb36f8db5de4146e84438
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_70_normal_approximation.csv,2878,2026-12-10 09:04:09,57eae90eeed8ff6f7a838b1597e687b3158385a038e1923dadc57f9ed5448240
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_70_normal_approximation.tex,2091,2026-12-10 09:04:09,cd07484b2904518a2975abc2adfb978600d37239e28f57c00a96ca786cdc6b67
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_70_tests_without_floor_full.csv,5607,2026-12-10 09:04:09,765d00e0844da0362c97814752214614c2a7e67eb0b7ee705397b2ce49e65175
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_71_cluster_test_variants.csv,1239,2026-12-10 09:04:09,cfa7b15ec31517e3dda90912a10d27fad150af2250d55f6395ae515fafedf217
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_71_cluster_test_variants.tex,1473,2026-12-10 09:04:09,4d041e6a6b90b2065ceceff5ebcb3debeb02715437b6125b271a91f892d14e07
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_72_unrounded_ablations.csv,965,2026-12-10 09:04:09,2a268290493f2a50f31fe334c7887427d26c66c89d337313e49328d8fca98cfe
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_72_unrounded_ablations.tex,1336,2026-12-10 09:04:09,7d659616a1e7407462ee40dece24982b873cc589a31f490e586efbb7d997a630
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_73_development_figures.csv,499,2026-12-10 09:04:09,d9ff717a0a7189d4b02060947c7e3fdd0a37fc1b38ed71179f038166bb6e0f57
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_73_development_figures.tex,919,2026-12-10 09:04:09,fbae4bdb047cb32d87434cd3897cee80ca2d62ad0c6888df3baf62431db6d4de
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_74_reduction_chain.csv,657,2026-12-10 09:04:09,46e73ba8a8d9202db6512f750b785d84c3566f2d68584e4e0e643d8d43024627
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_74_reduction_chain.tex,1213,2026-12-10 09:04:09,1ed934f9d955a4b0db6b902cdbbc1f5e80f7ac694911c02177ffaf8c8a32547e
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_75_macro_average_weights.csv,270,2026-12-10 09:04:09,af4786f59727aef5f16b3cb547d0ba90bb9b38fcb59648cc4f89cd0375f536ac
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_75_macro_average_weights.tex,572,2026-12-10 09:04:09,a9110e964af65fc97276b42136aa24a9f6767a7193fd1d68d56454ab7b73d5a5
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_76_freeze_records.csv,731,2026-12-10 09:08:04,9799067baade026e3008604d78200b828494aabc5d5b296ba7bdaa2ea2f0ffe1
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_77_selection_record.csv,393,2026-12-10 09:08:04,30824deaa9de61b5bb98174dcb856fa6d8cb119bc425660bd24e96d97b8f6429
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_77_selection_record.tex,1029,2026-12-10 09:08:04,2e17dee212910cd823476bbcdf8188d6a08386b6adab1c12e57376d35c92d78e
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_78_access_chronology.csv,1974,2026-12-10 09:08:04,e19d792746924f2a24151894f9c352896d01e8ba39d84c74e69a87cfafa86c30
+Result tables of the revision runs,Tables/NB06_ROB_20261210T072633Z/tab6_79_partF_findings.csv,2992,2026-12-10 09:08:04,c71eb0f9189677a59fbe35a47bdd7e8d5a391a897e98a038c3551c0f9927803f
+Figures of the revision runs,Figures/PNG/NB06_ROB_20261210T072633Z/fig6_10_quantile_scores_two_way.png,317903,2026-12-10 08:31:56,2b9e1aba69ba9d45932a7834b8a9ea9647543a40b896680d3e62e0f8b3e1db18
+Figures of the revision runs,Figures/PNG/NB06_ROB_20261210T072633Z/fig6_11_temporal_aggregation.png,155730,2026-12-10 09:02:10,9c0d10ad4673c0439ad32955e7b7b0afc67ddae81b68c4ab1852b59801854099
+Figures of the revision runs,Figures/PNG/NB06_ROB_20261210T072633Z/fig6_5_fault_response_difference.png,464967,2026-12-10 07:31:50,182fbb4c8bc97327de4d70c79d862f950d570642e8fe12be4619e07420ab1d2e
+Figures of the revision runs,Figures/PNG/NB06_ROB_20261210T072633Z/fig6_6_fault_grid.png,303974,2026-12-10 07:36:37,130f0916c3bb882201611d9cd0a69a7f7ed64ec75988997b1757114fb009f4b0
+Figures of the revision runs,Figures/PNG/NB06_ROB_20261210T072633Z/fig6_7_label_delay.png,482511,2026-12-10 07:38:20,71d25b281262b4cbfcf4646d623461d9bcb626fa7e8e81b2304f2c8765ee9bc4
+Figures of the revision runs,Figures/PNG/NB06_ROB_20261210T072633Z/fig6_8_quantile_scores.png,240336,2026-12-10 07:40:06,4fe2c4093ad28ab7a03b209a534cb195afff52d06cc291bc630c9b81b9ea52ec
+Figures of the revision runs,Figures/PNG/NB06_ROB_20261210T072633Z/fig6_9_external_forest.png,301360,2026-12-10 08:10:02,430e88a5d95ecc1ab43293a355515d47a29d025920e99b4c67386c3a10e7efff
+Figures of the revision runs,Figures/PDF/NB06_ROB_20261210T072633Z/fig6_10_quantile_scores_two_way.pdf,37225,2026-12-10 08:31:57,c8e0604f8f9edebebff3cd2c97c6e0e5b31e897dc4c4df53b28470b67defeb70
+Figures of the revision runs,Figures/PDF/NB06_ROB_20261210T072633Z/fig6_11_temporal_aggregation.pdf,29508,2026-12-10 09:02:10,32a53542aed66e8d72cb387798c9f52ff35ad45602ff51cea8cdb952cbb6442e
+Figures of the revision runs,Figures/PDF/NB06_ROB_20261210T072633Z/fig6_5_fault_response_difference.pdf,35576,2026-12-10 07:31:51,5dd6ee40f555d1ed054e417326334d0f27159a2d1cfa4a028c7b1a6870a1aa28
+Figures of the revision runs,Figures/PDF/NB06_ROB_20261210T072633Z/fig6_6_fault_grid.pdf,36462,2026-12-10 07:36:37,c1befa8630f7f58654bd61caf8a720f703e8e89c3eef1a7602c35d11fe5664d2
+Figures of the revision runs,Figures/PDF/NB06_ROB_20261210T072633Z/fig6_7_label_delay.pdf,37858,2026-12-10 07:38:20,6d5df862c02ba64a0607898df045e0c37b3854bee2f00831def6224b0724e85a
+Figures of the revision runs,Figures/PDF/NB06_ROB_20261210T072633Z/fig6_8_quantile_scores.pdf,33957,2026-12-10 07:40:06,a7e2e72dbf7afd8f77188dbc062b63332f5644ab78c184bbf962e575efcb73cf
+Figures of the revision runs,Figures/PDF/NB06_ROB_20261210T072633Z/fig6_9_external_forest.pdf,36863,2026-12-10 08:10:02,629f3447a039016cf3b6a0815753add56056b5172f6fdcabb1fed59285a3708c
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/fig6_10_quantile_scores_two_way_source.csv,4850,2026-12-10 10:00:35,ea64d7a4597a502baf2f5b4319c9534d231eb1787d65380ee222645fc77e7c3f
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/nb06_partD_findings.csv,3051,2026-12-10 09:30:57,c2359e24e6fa8e9fcfb75ffc28a6e305e06d75dfa6346c6dcde28df668e8707e
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_16_reproduction.csv,1104,2026-12-10 09:10:21,e718e7540dd470c568019b6d900c022df2dd6e0b9b8e1ab37cc1243673e4a93c
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_16_reproduction_numeric.csv,1172,2026-12-10 09:10:21,953a446e40f4c152eefe3a21782e8998ddf2e60345b5c033564d84a928085354
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_17_decision_rule_development.csv,2885,2026-12-10 09:10:25,2b9bb78fd2a4597228f4e75a5bc78147eba5e8774c523c65ddf7ec1e004d97fd
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_17_decision_rule_development.tex,2554,2026-12-10 09:10:25,0a7a3d265c7ae60fbbfea4ea94b9d572ffd03e0721f9e25f3693c5d7320e6bce
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_18_decision_rule_final.csv,2211,2026-12-10 09:10:26,fe8c38ea0d66aea8530809fc34f7b791208e8082203823e6cb1ebd5aca404488
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_18_decision_rule_final.tex,1720,2026-12-10 09:10:26,d8fcd8a36df6a5ad7adad773ed9aa6857fcd2bb08b1e391dea6b42ce6160d399
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_19_decision_rule_matched.csv,3181,2026-12-10 09:10:26,7e5dd60fa7f14f9840ead71fced36ce2a090b94455b22d129727598115250541
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_19_decision_rule_matched.tex,2670,2026-12-10 09:10:26,7e9611cded032928ecf4e1261d111aee939872c35e925e54ab6dad77221cff03
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_20_same_decision_rule.csv,2714,2026-12-10 09:10:28,105de426966d393e73bda8e6db0501a3dfda26fbed7729eba5545125cb4005e7
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_20_same_decision_rule.tex,2667,2026-12-10 09:10:28,245a92f0ca0371664743dd40ead95abb675b0858a990b64eb09964150afe7a6b
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_21_two_way_dependence.csv,3299,2026-12-10 09:10:28,e0368e9d4ac1d5aa968418841be62461c188128c8d35da6681f45c2cba1992f8
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_21_two_way_dependence.tex,2838,2026-12-10 09:10:28,c15309111e4f4ddd1c412fd9ef236d0dd1e745f9ea2bbf969239b8163d910e09
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_22_two_way_dependence_matched_rule.csv,2398,2026-12-10 09:10:29,42e808da4ee7122fc93be3a56732d844785468c6ce0af91112ba4115b7437433
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_22_two_way_dependence_matched_rule.tex,1998,2026-12-10 09:10:29,2e1607a06bb227170e556df58fc4a2acd0e72aa7e79f6061af0cd9236d9e278e
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_23_factorial_ablation.csv,1681,2026-12-10 09:10:58,24419de73d54e4a8ef781ec7c89a38dce9be04806e0faa895ec3c67383d19a72
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_23_factorial_ablation.tex,1414,2026-12-10 09:10:58,cffdf4b23805db97eadf7fbf853f6973252de0c106bfd5a72728b5fce043e7a7
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_24_factorial_interactions.csv,866,2026-12-10 09:10:58,8a95c23945a951176eb101205f0b39ee6ec83bb18e3d0a10b840f2e361bcebfc
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_24_factorial_interactions.tex,1083,2026-12-10 09:10:58,417010fc2ba9038e92f9c1f03628996bab52c8c27dfbfe22f9edecb968846a66
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_25_context_weights.csv,675,2026-12-10 09:11:04,ce6cb929c5743a53814a4e3cc77be9b7bff3201b431f277cfa1bcc3798f831b7
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_25_context_weights.tex,910,2026-12-10 09:11:04,209dfbf539108f13bb5e6f1da4b2d21c3acf86865c0d372d63618700961b4ee1
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_26_context_breakdown.csv,1138,2026-12-10 09:11:04,61a662b913892f8c990b5d5009899e6bbf368c8b29d53866c9e352e91d70dc52
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_26_context_breakdown.tex,1332,2026-12-10 09:11:04,3b76ee8e0c486cd908352ee3e401025039b7fea60adbcd915081f9e8c41d759d
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_27_admissibility.csv,840,2026-12-10 09:11:08,1b9b8e22c3b50c8677c5cbfec9d3dc60323b37d56b52ef90a69cc365fe4e5fe4
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_27_admissibility.tex,1288,2026-12-10 09:11:08,4197c181d8358b6d3582b767e51ff0c22aa07e567364c603e22f2ea347b97ed2
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_27b_admissibility_readings.csv,525,2026-12-10 09:15:26,a2d2db7c3bdaabbc20b46d0dfc0c6957027186607fefd923d9f2a605c11f4e7e
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_27b_admissibility_trials.csv,6454,2026-12-10 09:15:26,cf7129048367524df5a5d67c3ff63e579896acfd388cba7d8a745a6f967bf51d
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_28_gate_failures.csv,1615,2026-12-10 09:15:26,06a1874e52f5d9048fcb41264f47b8034cac3153e2019143c6459881299b4147
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_28_gate_failures.tex,1757,2026-12-10 09:15:26,37b59b80ba017938cf95a95fde947c99c38099084148995f91e94fb1fff688a8
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_29_fault_grid.csv,13690,2026-12-10 09:20:10,7d3ea95a67eb923a6f447194a0ef61b05815e015d32b912fe1db89755ad13fb3
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_29_fault_grid.tex,8305,2026-12-10 09:20:10,877259e658a8e4988be9d31409c4ea038e041ad683b9dc277299a4bc0008f7f8
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_30_delay_combination_layer.csv,1286,2026-12-10 09:21:05,6ab9979d37cad652df4dbacbee26813dbf4b85b7a1cb6aa8362c8a983a528a99
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_30_delay_combination_layer.tex,1213,2026-12-10 09:21:05,95b045cd07d902a9629cf3a5c1a585d55913040b92851a157ab4745a7c0ece43
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_31_delay_combination_layer_tests.csv,980,2026-12-10 09:21:05,e412771f11ba94b3b777fa4553f7cb80a5ece8cc0d63310379c83c854f20eb3b
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_31_delay_combination_layer_tests.tex,1112,2026-12-10 09:21:05,436b6e01f3cd34a1603be4b6b91fb4382466416673e7630f60bc240757cbfef6
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_32_delay_pipeline.csv,883,2026-12-10 09:21:53,2670e5d98f73e280b6561ca2eab07cb7a5d3d7f179f27f47eb68c5e8d63697c0
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_32_delay_pipeline.tex,1005,2026-12-10 09:21:53,145daaba4fc3a73e2fbc9aab935b3c8957d3008d153c05e8fb17c5e6b214315c
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_33_delay_pipeline_tests.csv,495,2026-12-10 09:21:54,2416dda99a69d9405cd529088e2080ee92cb6b8ad445ac348f1d81741a8b5fba
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_33_delay_pipeline_tests.tex,703,2026-12-10 09:21:54,2563866dcf140a39680518a58f561e9e50a93a19ca54345c72ecfbca61165b95
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_34_proper_scores.csv,707,2026-12-10 09:23:41,f40a16ed59169420f653aab8a0e70130d8345d0adf92a7d6c7a7b9ba57d1cbb5
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_34_proper_scores.tex,538,2026-12-10 09:23:41,f31554c15643f5b0c1017832f7d467a2dee2e57c9111f5c4a86489b899dfa8e0
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_34b_quantile_scores_by_level.csv,669,2026-12-10 09:23:41,3fb1181851df4538bf88e0c88ed99d11ce320e4255854f3275089a33bb0ec002
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_35_proper_score_tests.csv,804,2026-12-10 09:23:41,2a7d395b6af8bda956dd07fc52e3c65d78908f275dc429cfe8846d7864700822
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_35_proper_score_tests.tex,967,2026-12-10 09:23:41,170885b44050809e8d0709e0e74812098e6471159c5b325a6f72011430aa8173
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_36_point_gain_business_terms.csv,682,2026-12-10 09:23:41,2cfa2c6c842d0692e1af7e6d341c45b5d5d9e7c464d310351fd16bffcd12cf15
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_36_point_gain_business_terms.tex,985,2026-12-10 09:23:41,c082f4dc831ab2c58928a9abd28af6691d8f5b6120bea66f57e6014595018ee8
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_37_drift_nnls_grid.csv,9720,2026-12-10 09:23:46,134e0ee64de993ea0cc582c0ec424d04dde4bbff4b38676351fdb2ad0ae15fe8
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_38_drift_nnls_budget.csv,422,2026-12-10 09:23:46,567a5ab6302137ee745fea01ede15e2b54ac78a3be87ba8cbe64ca6f65a0e405
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_38_drift_nnls_budget.tex,739,2026-12-10 09:23:46,9bd14c2ae4b02c156a3177d036a3f66b08b6a00f2fd20fc3ab579d167054074f
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_39_weekly_update_rule.csv,700,2026-12-10 09:26:40,a97557616553940e28bf88b0e1f18a60b50e90622cdc7aabd4ece20ca4b0df61
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_39_weekly_update_rule.tex,1041,2026-12-10 09:26:40,de1c2825eab5bc50306998749e013d3ecc89e483b2d8a3de7dee4feacc0ce5a5
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_40_m5_zero_inclusive.csv,3627,2026-12-10 09:26:44,c067c36f1d6758a8b39bdcd910178338b3366c707df6882e8330c1f04c64f5a9
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_40_m5_zero_inclusive.tex,2417,2026-12-10 09:26:44,b1b7d15c4c578ddf2dae8453d15ff2b9f17f189547364d633019f736f1731bce
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_40_uci_zero_inclusive.csv,3567,2026-12-10 09:26:40,55d86bd59e6cdaebea3a66c72e7fe240d2a42c8f2d09e13aafb4430238fdebe6
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_40_uci_zero_inclusive.tex,2309,2026-12-10 09:26:40,96b734442841d7e726e23f36fa3e77785b3c6d1a6fecfe9e0d917ff148c29321
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_41_m5_strata.csv,1228,2026-12-10 09:30:56,56e2f2d4345648057294a680bb6c72328320843f57bc9e498e14ec19c0262507
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_41_m5_strata.tex,1299,2026-12-10 09:30:56,79e9d3f19ed2f1e212cabf41bc7b3f8397a308ebde7d7caaa71bed207cb853b2
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_41_uci_strata.csv,1225,2026-12-10 09:26:44,c9a495b7ca785085650121e0fe9c492ab9d34552a2cedcaaf54e387fc68dc21d
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_41_uci_strata.tex,1298,2026-12-10 09:26:44,c9b9c80de8152882c79f5b201f93aa4a9e79b17d8255cc6bb652e2d190ea737d
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_42_full_path_cost.csv,1376,2026-12-10 09:30:56,b0d7df7b844971e1462c2f881117235d280b0d4d479fdfbfe006fc83258e6889
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_42_full_path_cost.tex,1514,2026-12-10 09:30:56,26c61196c853dbff7f997f970776130e5ab92f1780ee41232c65e81280840a7f
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_43_features.csv,5956,2026-12-10 09:30:56,07082bc9f79f4eb6c479dcfecf3d83582d97cdc463af488285f546173eb7514e
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_43_features.tex,6718,2026-12-10 09:30:56,485d2587eb9b92be75aa746f38f7eb066a42dc83d09853568c21bfca01d991fb
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_44_row_filter.csv,394,2026-12-10 09:30:57,1e8cec026f316d7371090fbd18965a52e0e8afb6c0320cdd8db0897cd2887f4e
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_44_row_filter.tex,784,2026-12-10 09:30:57,9f898a1e3e167a44bb22b3d2d3b4143ef2d599d13db0a4c489dd4f42f4266502
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_45_rolling_mean.csv,214,2026-12-10 09:30:57,870e1f8269df1ff83115dfba48359d0b3a7c170f91d62fbdc3105fbb3f5e49d1
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_47_external_panel.csv,310,2026-12-10 09:31:00,7fa3fde9f60b568dd7dba9cb3d19722d7a64b1fcac3d1da9b8823760d13fb983
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_47_external_panel.tex,672,2026-12-10 09:31:00,1f0707090714a0cd6df06b64414ab07165d692a5851987cf87b6d55de9692435
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_48_external_point.csv,1126,2026-12-10 09:52:53,57b029d9a0c59fc04a9ad4e2273539fa76995be4553bbd780a98b9ee84a046ca
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_48_external_point.tex,1104,2026-12-10 09:52:53,950454625c59b7d93e12497a25dd74a2505a1618702835f9de1ff49e5948f2a4
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_49_external_comparison.csv,5251,2026-12-10 09:52:53,0164594a492bf45d8f095c70728264e5bba58ad2f9c5e9810ae1625328094ad4
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_50_external_intervals.csv,157,2026-12-10 09:52:53,2070110885ee343b3cae181cf8fe8e62eff2575608009aa6013e0cb3016fd77c
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_50_external_intervals.tex,415,2026-12-10 09:52:53,ff1f08dfca2450ed348f9b6b54e5928ba2a728b70d47cb7a066ffc92a9acdfdd
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_51_consistency_with_previous_run.csv,1696,2026-12-10 09:52:54,9092390e881b272af3ec822c6a20a92f167abe906512af61a4913b66339f0547
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_52_proper_scores_two_way.csv,1694,2026-12-10 09:52:54,fe53b97312bf874b2d39937fbb9b3cb9b29572147d60fda98ce4190a39fcac8b
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_52_proper_scores_two_way.tex,1944,2026-12-10 09:52:54,b294b8b054f0e8ca32c0ec8e2e9386165a4863b613428c892276736f35dff7d5
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_52_proper_scores_two_way_full.csv,2180,2026-12-10 09:52:54,3cb25f791779161dd882e556af048569c684c3b5c3e7e6f60bd64c55f4050f8d
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_53_quantile_scores_two_way.csv,2880,2026-12-10 09:52:55,906ba3bcc4221a837279ffb24e76defc9744e6911fe700ef018e6ee743a7715b
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_53_quantile_scores_two_way.tex,2383,2026-12-10 09:52:55,a0055a2ea62aee8ffae131ce0e70d8f2b0e5f1f65496411ff3bb86c5e21e4395
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_53_quantile_scores_two_way_full.csv,4891,2026-12-10 09:52:55,fb8d65840ff2e37fab1d3d521665c1370ae70e8199b5b016d1b2ae69fa3d6b2d
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_54_scale_coherence.csv,421,2026-12-10 09:54:33,80571b471609fee275a7bc66fddbac43c3373ceb631a75178e4a88ba7fd25612
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_54_scale_coherence.tex,920,2026-12-10 09:54:33,910d8f208a69546495440fb15cc1c7057ef225ce178108ce93f202109b97783f
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_55_recalibrated_conformal_scores.csv,1441,2026-12-10 10:00:17,b1e4623d2e87072390bbf535e33b0f46cd7bfd9587cffde317f241682a3fcc81
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_55_recalibrated_conformal_scores.tex,999,2026-12-10 10:00:17,1bb288fbea155be3783fdea57168de13ca55ea23e0314521a3190489da1f3ab2
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_56_recalibrated_conformal_tests.csv,2189,2026-12-10 10:00:17,4b543e9ce6f22f02f145a2860aeb3112892c3d0841fed3183c48ec701c0f7f50
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_56_recalibrated_conformal_tests.tex,2152,2026-12-10 10:00:17,2739bf050ea3c908ecef5dab50b4c02f5286267fe6db44859e4cc546e41e5c01
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_56_recalibrated_conformal_tests_full.csv,2854,2026-12-10 10:00:17,92bb7822a16fd5703052f1cedcf604970f73cb62e84283ea9682930025addfea
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_57_external_proper_scores.csv,1434,2026-12-10 10:00:34,44ed68a63f5a8217f93bec5bb6d84f2ff96fae3bfd321726a4c81020156f9607
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_57_external_proper_scores.tex,1007,2026-12-10 10:00:34,27b54cc4e4911438aadd6d7e3b80d28754530250bde390b28bd2b5b90fb7737b
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_58_external_proper_score_tests.csv,3547,2026-12-10 10:00:34,f0330441bce5f6878144fceac561ea28c7493944acafc769a876d2095f79ae16
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_58_external_proper_score_tests.tex,3385,2026-12-10 10:00:34,fd0f59cd192c0672b7c5af76471d8a2f0da1b450e881f56d90bacf86b16882b2
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_58_external_proper_score_tests_full.csv,4646,2026-12-10 10:00:34,9abf82e78580a4bb92d0a5d6b38759b8b970d59599d63409f5f4ba409aa57bc6
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_59_external_decision_rules.csv,2998,2026-12-10 10:00:35,49ba6fbc7bf3c085a34bb5a823370d00a84d4576ba0deae2aa9982bbf8cf1061
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_59_external_decision_rules.tex,2929,2026-12-10 10:00:35,ef104f98c28e39bfaeeb789dd1e28e58c649634e688aaf7ada6f05859b99081d
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_60_decision_rule_diagnostics.csv,2053,2026-12-10 10:00:35,ab7a72ea5c465a5c4defb9b0b818dfd55ac4c2541a2c6fd30eabb82f1197914a
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_60_decision_rule_diagnostics.tex,1985,2026-12-10 10:00:35,9583b62dd877bd0dd2d7812050b4e41adc918c43a9b64f59133ddc65fb30b8a8
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_61_external_equivalence_bounds.csv,1186,2026-12-10 10:00:35,b323c95a1318397ebe2fc7e1761edbb8b5c1f0b280bb06e6dccd3e32132eaaaa
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_61_external_equivalence_bounds.tex,1439,2026-12-10 10:00:35,88a71141a382627d869555dfe6399632d49e05ecc63c84fb81f38f4b9f81af83
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_62_fault_grid_multiplicity.csv,415,2026-12-10 10:05:39,7f6d3c2b59d30009b83018f7e8d273b393b232c87936f59bba0fe581ed7d5115
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_62_fault_grid_multiplicity.tex,1027,2026-12-10 10:05:39,73c9afc43fa5ae00d76f0deb7df7096cf303f2294e27e095068b55143f911510
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_62_fault_grid_multiplicity_full.csv,14787,2026-12-10 10:05:39,6fbc31d33b4c8ddeba5ac40385cd8169d62ab4533f39065d2762b51b16caaff1
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_63_fault_grid_significant_two_way_holm.csv,255,2026-12-10 10:05:39,7059f7e032105b5b3edb7272cd40c21c904c0fc0c6f6f4b22fa91ff77af954fa
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_63_fault_grid_significant_two_way_holm.tex,702,2026-12-10 10:05:39,44a652fe9dc5090d78a2c986173d00062f581009a3c3dbeb0b8a232632abd6dd
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_64_temporal_aggregation_rank.csv,778,2026-12-10 10:33:17,f9ef731db415fb0fb9be85193de99732f0c3e8f9caeb02689cd9a9e85fcb3966
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_64_temporal_aggregation_rank.tex,1212,2026-12-10 10:33:17,06ecc3576620c7fe7df58a0116df472fd41e7fe93c391ccc4d795967c0a03ada
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_65_temporal_aggregation_mechanisms.csv,1662,2026-12-10 10:33:17,9c27578b21eff224c27b373a9ba9c6c5a32d44bdfa6483d93a560a1e19d12ed1
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_65_temporal_aggregation_mechanisms.tex,1748,2026-12-10 10:33:17,1cbc1855b8514769a3a819bd5e7bd46fb961e18355946e3a5e829a817136b5c7
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_66_temporal_aggregation_board.csv,2199,2026-12-10 10:33:17,dc391fd08a38503a2ec1f7d7020e738af1d6de43e10d396df543a4226b84b8d2
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_66_temporal_aggregation_board.tex,1795,2026-12-10 10:33:17,0bf410e4345c16b7d236d03504a19ca3e92809a26542720923a2258ba8b537e5
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_67_weekly_scored_rows.csv,363,2026-12-10 10:33:18,c0fc789312ea9121d241e8dd9ce8f459132ae96c7acb7c9c006995439e3c7ef2
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_67_weekly_scored_rows.tex,895,2026-12-10 10:33:18,29bdb6d882dd7ba946c8842d36f9b7b3a053f63dafd2aab3445d41d5785e87ce
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_68_m5_external_diagnostics.csv,1079,2026-12-10 10:33:18,fac939c8e9a31b02e63a17b023a1f8b3dd7b5ab766c1c95166c4b6addc2df62d
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_68_m5_external_diagnostics.tex,1321,2026-12-10 10:33:18,e33b0a1b8f9564c3ceb901b43cf5e496fc346fbf6374973674f591251d048d7e
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_69_holm_families.csv,492,2026-12-10 10:33:18,7b5cf7fa1e47ae61bcacdcabbd1b0fab3e599a273345075d287150e54b96a46c
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_69_holm_families.tex,983,2026-12-10 10:33:18,9454ef32ba7a7dfc33b25249f9b95bffcda2003da0eeb36f8db5de4146e84438
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_70_normal_approximation.csv,2878,2026-12-10 10:33:18,57eae90eeed8ff6f7a838b1597e687b3158385a038e1923dadc57f9ed5448240
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_70_normal_approximation.tex,2091,2026-12-10 10:33:18,cd07484b2904518a2975abc2adfb978600d37239e28f57c00a96ca786cdc6b67
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_70_tests_without_floor_full.csv,5607,2026-12-10 10:33:18,765d00e0844da0362c97814752214614c2a7e67eb0b7ee705397b2ce49e65175
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_71_cluster_test_variants.csv,1239,2026-12-10 10:33:18,cfa7b15ec31517e3dda90912a10d27fad150af2250d55f6395ae515fafedf217
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_71_cluster_test_variants.tex,1473,2026-12-10 10:33:18,4d041e6a6b90b2065ceceff5ebcb3debeb02715437b6125b271a91f892d14e07
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_72_unrounded_ablations.csv,965,2026-12-10 10:33:18,2a268290493f2a50f31fe334c7887427d26c66c89d337313e49328d8fca98cfe
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_72_unrounded_ablations.tex,1336,2026-12-10 10:33:18,7d659616a1e7407462ee40dece24982b873cc589a31f490e586efbb7d997a630
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_73_development_figures.csv,499,2026-12-10 10:33:18,d9ff717a0a7189d4b02060947c7e3fdd0a37fc1b38ed71179f038166bb6e0f57
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_73_development_figures.tex,919,2026-12-10 10:33:18,fbae4bdb047cb32d87434cd3897cee80ca2d62ad0c6888df3baf62431db6d4de
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_74_reduction_chain.csv,657,2026-12-10 10:33:18,46e73ba8a8d9202db6512f750b785d84c3566f2d68584e4e0e643d8d43024627
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_74_reduction_chain.tex,1213,2026-12-10 10:33:18,1ed934f9d955a4b0db6b902cdbbc1f5e80f7ac694911c02177ffaf8c8a32547e
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_75_macro_average_weights.csv,270,2026-12-10 10:33:18,af4786f59727aef5f16b3cb547d0ba90bb9b38fcb59648cc4f89cd0375f536ac
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_75_macro_average_weights.tex,572,2026-12-10 10:33:18,a9110e964af65fc97276b42136aa24a9f6767a7193fd1d68d56454ab7b73d5a5
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_76_freeze_records.csv,731,2026-12-10 10:33:19,9799067baade026e3008604d78200b828494aabc5d5b296ba7bdaa2ea2f0ffe1
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_77_selection_record.csv,393,2026-12-10 10:33:19,30824deaa9de61b5bb98174dcb856fa6d8cb119bc425660bd24e96d97b8f6429
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_77_selection_record.tex,1029,2026-12-10 10:33:19,2e17dee212910cd823476bbcdf8188d6a08386b6adab1c12e57376d35c92d78e
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_78_access_chronology.csv,2088,2026-12-10 10:33:19,f40624feea92e9c829762ffb3cda58e1e5271d3182f496a3521d37966de6e77a
+Result tables of the revision runs,Tables/NB06_ROB_20261210T091013Z/tab6_79_partF_findings.csv,2986,2026-12-10 10:33:19,0e23444434cbadd1df4ac8a6f29f69be6f9bec2644e8ebedd3869996f5e21262
+Figures of the revision runs,Figures/PNG/NB06_ROB_20261210T091013Z/fig6_10_quantile_scores_two_way.png,317903,2026-12-10 10:00:35,2b9e1aba69ba9d45932a7834b8a9ea9647543a40b896680d3e62e0f8b3e1db18
+Figures of the revision runs,Figures/PNG/NB06_ROB_20261210T091013Z/fig6_11_temporal_aggregation.png,155730,2026-12-10 10:33:18,9c0d10ad4673c0439ad32955e7b7b0afc67ddae81b68c4ab1852b59801854099
+Figures of the revision runs,Figures/PNG/NB06_ROB_20261210T091013Z/fig6_5_fault_response_difference.png,464967,2026-12-10 09:15:26,182fbb4c8bc97327de4d70c79d862f950d570642e8fe12be4619e07420ab1d2e
+Figures of the revision runs,Figures/PNG/NB06_ROB_20261210T091013Z/fig6_6_fault_grid.png,303974,2026-12-10 09:20:11,130f0916c3bb882201611d9cd0a69a7f7ed64ec75988997b1757114fb009f4b0
+Figures of the revision runs,Figures/PNG/NB06_ROB_20261210T091013Z/fig6_7_label_delay.png,482511,2026-12-10 09:21:54,71d25b281262b4cbfcf4646d623461d9bcb626fa7e8e81b2304f2c8765ee9bc4
+Figures of the revision runs,Figures/PNG/NB06_ROB_20261210T091013Z/fig6_8_quantile_scores.png,240336,2026-12-10 09:23:41,4fe2c4093ad28ab7a03b209a534cb195afff52d06cc291bc630c9b81b9ea52ec
+Figures of the revision runs,Figures/PNG/NB06_ROB_20261210T091013Z/fig6_9_external_forest.png,301360,2026-12-10 09:52:53,430e88a5d95ecc1ab43293a355515d47a29d025920e99b4c67386c3a10e7efff
+Figures of the revision runs,Figures/PDF/NB06_ROB_20261210T091013Z/fig6_10_quantile_scores_two_way.pdf,37225,2026-12-10 10:00:35,0121a68024ff745457f4cded2603eb8893dc462bed1f3f76c9ec1b5c1ae16ac8
+Figures of the revision runs,Figures/PDF/NB06_ROB_20261210T091013Z/fig6_11_temporal_aggregation.pdf,29508,2026-12-10 10:33:18,085b60e728e4b6079a3e4a4be621df12ecd42188bba58037b07c97de4e36761c
+Figures of the revision runs,Figures/PDF/NB06_ROB_20261210T091013Z/fig6_5_fault_response_difference.pdf,35576,2026-12-10 09:15:27,742237533d3d0626a4d92475088a2acff1c13ae7af1953f2d598859068541c6f
+Figures of the revision runs,Figures/PDF/NB06_ROB_20261210T091013Z/fig6_6_fault_grid.pdf,36462,2026-12-10 09:20:11,d732ae848c271574c3cbe566d0b15a5265e9fad6800016cb7ba10240d64e8a76
+Figures of the revision runs,Figures/PDF/NB06_ROB_20261210T091013Z/fig6_7_label_delay.pdf,37858,2026-12-10 09:21:54,19e2e7c717ef5e9f3377af3f1eb46d1bde29e7f62b2323248ffe05808f830190
+Figures of the revision runs,Figures/PDF/NB06_ROB_20261210T091013Z/fig6_8_quantile_scores.pdf,33957,2026-12-10 09:23:41,75dc033bcf4c9c8e68458949abff1d27887f6957bc56cfaaafaac30971261c37
+Figures of the revision runs,Figures/PDF/NB06_ROB_20261210T091013Z/fig6_9_external_forest.pdf,36863,2026-12-10 09:52:54,a000de558d7e7731ec6238bfa857bdcbb25475b76f5ce8a8d60aa29acd3b5565
+Result tables of the revision runs,Tables/NB06_ROB_20261216T104521Z/tab6_80_arm_b_provenance.csv,762,2026-12-16 10:45:22,1e8095ba33979fe01836b9b6605df2b3a5d565579da8f0dca4098859226e2e98
+Result tables of the revision runs,Tables/NB06_ROB_20261216T104521Z/tab6_80_arm_b_provenance.tex,1409,2026-12-16 10:45:22,b93a9c72d4e567fdd9f49a3640f31cb64dd6b097c97dcd7d762d10e82d98e712
+Result tables of the revision runs,Tables/NB06_ROB_20261216T104521Z/tab6_81_arm_b_reproduction.csv,977,2026-12-16 10:49:20,f0ff1cace8a9d55fa22317b5a84b81532f1bd319aef7409128d854453f999a04
+Result tables of the revision runs,Tables/NB06_ROB_20261216T104521Z/tab6_81_arm_b_reproduction.tex,1187,2026-12-16 10:49:20,5778a6098baf0bac7c19666dc35b186745d764a4dac6f13144f76c4166648680
+Result tables of the revision runs,Tables/NB06_ROB_20261216T104521Z/tab6_82_arm_b_zero_demand.csv,902,2026-12-16 10:51:31,54d3cd65b27f6abc052fdbdc1cbf5a41f9234ee4fcea6997fce56d29e7cae952
+Result tables of the revision runs,Tables/NB06_ROB_20261216T104521Z/tab6_82_arm_b_zero_demand.tex,1487,2026-12-16 10:51:31,e555dea378262c00b091ea4853b014e72213a9b65923b8052cc319ec57af3c99
+Result tables of the revision runs,Tables/NB06_ROB_20261216T104521Z/tab6_83_arm_b_weights.csv,1482,2026-12-16 10:51:32,31f3c41aff23421da37d94d0ef76b52e9e01f65ce022fb7e94410cdd0c0d1966
+Result tables of the revision runs,Tables/NB06_ROB_20261216T104521Z/tab6_83_arm_b_weights.tex,1280,2026-12-16 10:51:32,b7b76e8ec4acce3618d3f823177ee8c6c39a26ba139ae54f44f56f16b6bfcdfa
+Result tables of the revision runs,Tables/NB06_ROB_20261216T104521Z/tab6_84_partG_findings.csv,1000,2026-12-16 10:51:32,866de37710d1867458db32bd4311ffe754c99a54634ff097b4b36368b7c6378f
+Result tables of the revision runs,Tables/NB06_ROB_20261216T104521Z/tab6_84_partG_findings.tex,1335,2026-12-16 10:51:32,c6c58d71a189aa6f2f72862ac95d464078a975a1048d76ebf3ca6746921d5df1
+Figures of the revision runs,Figures/PNG/NB06_ROB_20261216T104521Z/fig6_12_arm_b_criterion_and_weights.png,347683,2026-12-16 10:51:32,cfe2f67bb319f9854e8cbcbf62e40d3364ff46b32c4673e256e5cf492d8c419e
+Figures of the revision runs,Figures/PDF/NB06_ROB_20261216T104521Z/fig6_12_arm_b_criterion_and_weights.pdf,35798,2026-12-16 10:51:32,e8d27aa6dffc71ac6f80340218e11a72ebd1ca1ebd93be1fe2f8280d71e3ad55

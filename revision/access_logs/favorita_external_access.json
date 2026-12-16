@@ -1,0 +1,39 @@
+{
+  "dataset": "Corporaci\u00f3n Favorita store sales (daily)",
+  "file_sha256": "67cb55451afdec909198a04a529f2d153db23e1dfcdee92d9423628ce5e4cf6b",
+  "test_window": [
+    "2017-05-16",
+    "2017-08-15"
+  ],
+  "first_numeric_use_utc": "2026-12-03T18:33:11.427326+00:00",
+  "run_id": "NB06_ROB_20261203T175558Z",
+  "nb05_run": "NB05_20261102T110827106009Z",
+  "engine_sha256": "a773fbac4b520e2023664fe49b9301cc93619768bf141a8695372bffbf728b62",
+  "reason": "single external validation of the frozen ABMA and comparators (NB06 Part E); no setting tuned on this panel",
+  "technical_re_executions": [
+    {
+      "run_id": "NB06_ROB_20261203T185743Z",
+      "utc": "2026-12-03T19:18:29.133900+00:00"
+    },
+    {
+      "run_id": "NB06_ROB_20261210T072633Z",
+      "utc": "2026-12-10T07:47:21.551230+00:00"
+    },
+    {
+      "run_id": "NB06_ROB_20261210T091013Z",
+      "utc": "2026-12-10T09:31:00.248795+00:00"
+    }
+  ],
+  "post_evaluation_analyses": [
+    {
+      "run_id": "NB06_ROB_20261210T072633Z",
+      "utc": "2026-12-10T08:14:10.020904+00:00",
+      "reason": "probabilistic scores, decision-rule diagnostics and temporal aggregation on the already read test window (NB06 Part F); no setting changed"
+    },
+    {
+      "run_id": "NB06_ROB_20261210T091013Z",
+      "utc": "2026-12-10T09:52:54.508664+00:00",
+      "reason": "probabilistic scores, decision-rule diagnostics and temporal aggregation on the already read test window (NB06 Part F); no setting changed"
+    }
+  ]
+}

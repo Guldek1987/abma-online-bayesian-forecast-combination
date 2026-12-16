@@ -1,0 +1,22 @@
+\begin{table}
+\caption{Table 6.42. Wall-clock cost of the complete forecasting path of every method on one laptop (Apple M1 Pro): history features rebuilt at each of the five origins (5 s per build, Section D.9), agent refits with forecasts at the five origins, and the combination rule on the full stream; final-period RMSPE for reference. Daily operation of ABMA adds 7.0 ms per day for 1,003 stores; prediction of the 75,997 final rows took 1.0--11.5 s per LightGBM variant.}
+\label{tab:tab6_42_full_path_cost}
+\begin{tabular}{lrrrrrr}
+\toprule
+Method & Agents & Agents at five origins (min) & Combination, full stream (s) & Total (min) & Combination share of total (\%) & RMSPE final \\
+\midrule
+LightGBM & 1 & 11.2 & 0.00 & 11.7 & 0.00 & 0.10225 \\
+Best single agent & 1 & 11.2 & 0.00 & 11.6 & 0.00 & 0.10227 \\
+Mean of three best agents & 3 & 33.2 & 0.00 & 33.7 & 0.00 & 0.10143 \\
+Mean of three boosters & 3 & 24.0 & 0.00 & 24.4 & 0.00 & 0.10139 \\
+Mean of all agents & 14 & 113.4 & 0.00 & 113.9 & 0.00 & 0.10160 \\
+Rolling NNLS & 12 & 103.3 & 0.11 & 103.8 & 0.00 & 0.10118 \\
+Nonlinear stacking & 12 & 103.3 & 18.26 & 104.1 & 0.29 & 0.10199 \\
+Dynamic model averaging & 14 & 113.4 & 1.49 & 113.9 & 0.02 & 0.10127 \\
+Fixed share & 14 & 113.4 & 0.20 & 113.9 & 0.00 & 0.10083 \\
+Dynamic weighted majority & 14 & 113.4 & 0.23 & 113.9 & 0.00 & 0.10131 \\
+Drift-reset NNLS & 12 & 103.3 & 0.10 & 103.8 & 0.00 & 0.10084 \\
+ABMA & 14 & 113.4 & 3.33 & 113.9 & 0.05 & 0.09998 \\
+\bottomrule
+\end{tabular}
+\end{table}

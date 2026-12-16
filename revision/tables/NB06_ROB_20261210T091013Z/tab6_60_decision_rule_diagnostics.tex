@@ -1,0 +1,18 @@
+\begin{table}
+\caption{Table 6.60. Why the lognormal rules transfer imperfectly: for four forecasts on each daily panel, the mean m and variance s² of the log residual log(y/p) on the scored rows, the multiplier exp(m $-$ 1.5 s²) that Proposition 1 implies for a lognormal residual with these moments, the constant multiplier that minimises the squared percentage error on the same rows (descriptive, uses the outcomes), the mean multipliers actually applied by the two lognormal rules, and the resulting RMSPE.}
+\label{tab:tab6_60_decision_rule_diagnostics}
+\begin{tabular}{llrrrrrrrrr}
+\toprule
+Model & Panel & Mean log residual & Variance of log residual & Lognormal multiplier exp(m $-$ 1.5 s²) & Optimal constant multiplier & Mean multiplier, residual variance & Mean multiplier, ensemble spread & RMSPE, reported & RMSPE, optimal multiplier & RMSPE, residual variance \\
+\midrule
+Fixed share & Rossmann, final period & 0.0004 & 0.0094 & 0.9864 & 0.9857 & 0.9831 & 0.9982 & 0.10083 & 0.09980 & 0.09991 \\
+Fixed share & Favorita, test window & 0.0081 & 0.0145 & 0.9864 & 0.9886 & 0.9734 & 0.9973 & 0.11273 & 0.11214 & 0.11383 \\
+Dynamic model averaging & Rossmann, final period & 0.0001 & 0.0095 & 0.9860 & 0.9854 & 0.9831 & 0.9982 & 0.10127 & 0.10018 & 0.10028 \\
+Dynamic model averaging & Favorita, test window & 0.0089 & 0.0145 & 0.9873 & 0.9894 & 0.9733 & 0.9973 & 0.11263 & 0.11213 & 0.11387 \\
+Mean of all agents & Rossmann, final period & 0.0011 & 0.0095 & 0.9870 & 0.9862 & 0.9828 & 0.9982 & 0.10160 & 0.10064 & 0.10079 \\
+Mean of all agents & Favorita, test window & 0.0069 & 0.0145 & 0.9853 & 0.9875 & 0.9735 & 0.9973 & 0.11279 & 0.11209 & 0.11350 \\
+ABMA weights, median action & Rossmann, final period & 0.0001 & 0.0094 & 0.9861 & 0.9854 & 0.9832 & 0.9982 & 0.10085 & 0.09977 & 0.09987 \\
+ABMA weights, median action & Favorita, test window & 0.0083 & 0.0144 & 0.9868 & 0.9890 & 0.9734 & 0.9973 & 0.11236 & 0.11181 & 0.11345 \\
+\bottomrule
+\end{tabular}
+\end{table}

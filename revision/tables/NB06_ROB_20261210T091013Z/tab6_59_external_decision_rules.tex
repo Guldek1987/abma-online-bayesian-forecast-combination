@@ -1,0 +1,25 @@
+\begin{table}
+\caption{Table 6.59. External test window (Corporación Favorita): RMSPE of every comparator and of the ABMA weights with the median action under the five causal decision rules, as obtained; the rule of each model was selected on the Rossmann development blocks (Table 6.17), and the last column is descriptive. ABMA with its Bayes action: 0.11361, which differs from the median action of the same weights by +0.00126 [$-$0.00354, 0.00563] (95% two-way interval).}
+\label{tab:tab6_59_external_decision_rules}
+\begin{tabular}{lrrrrrll}
+\toprule
+Model & Reported forecast & Context multiplier & Empirical store multiplier & Lognormal action, residual variance & Lognormal action, ensemble spread & Rule selected on Rossmann & Lowest on this panel (not used) \\
+\midrule
+Fixed share & 0.11273 & 0.14676 & 0.14352 & 0.11383 & 0.11241 & Lognormal action, residual variance & Lognormal action, ensemble spread \\
+Drift-reset NNLS & 0.11720 & 0.15127 & 0.14834 & 0.12516 & 0.11742 & Lognormal action, ensemble spread & Reported forecast \\
+Rolling NNLS & 0.12685 & 0.15535 & 0.15364 & 0.13788 & 0.12731 & Lognormal action, ensemble spread & Reported forecast \\
+Dynamic model averaging & 0.11263 & 0.14808 & 0.14512 & 0.11387 & 0.11234 & Lognormal action, residual variance & Lognormal action, ensemble spread \\
+Dynamic weighted majority & 0.11397 & 0.14769 & 0.14440 & 0.11449 & 0.11357 & Lognormal action, residual variance & Lognormal action, ensemble spread \\
+Mean of three boosters & 0.11323 & 0.15044 & 0.14737 & 0.11482 & 0.11299 & Lognormal action, residual variance & Lognormal action, ensemble spread \\
+Mean of three best agents & 0.11549 & 0.14772 & 0.14641 & 0.11718 & 0.11537 & Lognormal action, residual variance & Lognormal action, ensemble spread \\
+Mean of all agents & 0.11279 & 0.14781 & 0.14453 & 0.11350 & 0.11240 & Lognormal action, residual variance & Lognormal action, ensemble spread \\
+Best single agent & 0.12057 & 0.15232 & 0.15135 & 0.12500 & 0.12074 & Lognormal action, residual variance & Reported forecast \\
+LightGBM & 0.11768 & 0.14681 & 0.14778 & 0.11849 & 0.11737 & Lognormal action, residual variance & Lognormal action, ensemble spread \\
+XGBoost & 0.11655 & 0.15255 & 0.14890 & 0.11738 & 0.11614 & Lognormal action, residual variance & Lognormal action, ensemble spread \\
+CatBoost & 0.11653 & 0.16213 & 0.15473 & 0.12007 & 0.11644 & Lognormal action, residual variance & Lognormal action, ensemble spread \\
+Random forest & 0.12991 & 0.15599 & 0.15158 & 0.12554 & 0.12859 & Lognormal action, residual variance & Lognormal action, residual variance \\
+Ridge & 0.13938 & 0.15930 & 0.15616 & 0.13585 & 0.13812 & Lognormal action, residual variance & Lognormal action, residual variance \\
+ABMA weights, median action & 0.11236 & 0.14785 & 0.14460 & 0.11345 & 0.11203 & Lognormal action, residual variance & Lognormal action, ensemble spread \\
+\bottomrule
+\end{tabular}
+\end{table}

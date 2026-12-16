@@ -1,0 +1,27 @@
+\begin{table}
+\caption{Table 6.22. As Table 6.21, with every comparator under its development-selected decision rule of Table 6.19.}
+\label{tab:tab6_22_two_way_dependence_matched_rule}
+\begin{tabular}{lrrrrrrr}
+\toprule
+Model & $\Delta$RMSPE (ABMA $-$ model) & CI low, two-way & CI high, two-way & Holm p two-way bootstrap & Holm p two-way cluster test & Holm p day-level test & Stores won by ABMA (\%) \\
+\midrule
+Fixed share & +0.00007 & $-$0.00087 & +0.00074 & > 0.999 & > 0.999 & > 0.999 & 36.0 \\
+Drift-reset NNLS & $-$0.00040 & $-$0.00184 & +0.00101 & > 0.999 & > 0.999 & > 0.999 & 49.9 \\
+Rolling NNLS & $-$0.00081 & $-$0.00298 & +0.00110 & > 0.999 & > 0.999 & > 0.999 & 65.3 \\
+Dynamic model averaging & $-$0.00030 & $-$0.00109 & +0.00031 & > 0.999 & > 0.999 & > 0.999 & 52.2 \\
+Dynamic weighted majority & $-$0.00039 & $-$0.00185 & +0.00050 & > 0.999 & > 0.999 & > 0.999 & 42.7 \\
+Mean of three boosters & $-$0.00030 & $-$0.00106 & +0.00038 & > 0.999 & > 0.999 & > 0.999 & 59.2 \\
+Mean of three best agents & $-$0.00039 & $-$0.00141 & +0.00077 & > 0.999 & > 0.999 & 0.719 & 59.7 \\
+Mean of all agents & $-$0.00081 & $-$0.00279 & +0.00043 & > 0.999 & > 0.999 & > 0.999 & 39.7 \\
+Nonlinear stacking & $-$0.00133 & $-$0.00276 & +0.00030 & 0.871 & 0.211 & > 0.999 & 79.0 \\
+LightGBM & $-$0.00120 & $-$0.00234 & $-$0.00022 & 0.176 & 0.079 & > 0.999 & 68.8 \\
+Best single agent & $-$0.00213 & $-$0.00358 & $-$0.00059 & 0.158 & < 0.001 & > 0.999 & 81.3 \\
+XGBoost & $-$0.00179 & $-$0.00269 & $-$0.00090 & 0.010 & < 0.001 & 0.719 & 76.0 \\
+CatBoost & $-$0.00301 & $-$0.00541 & $-$0.00053 & 0.224 & 0.132 & > 0.999 & 86.9 \\
+ResNet & $-$0.00948 & $-$0.01337 & $-$0.00607 & 0.007 & < 0.001 & > 0.999 & 93.5 \\
+Random forest & $-$0.01160 & $-$0.01936 & $-$0.00691 & 0.007 & < 0.001 & > 0.999 & 92.3 \\
+MLP & $-$0.01789 & $-$0.02479 & $-$0.01221 & 0.007 & < 0.001 & 0.635 & 94.7 \\
+Ridge & $-$0.02354 & $-$0.03272 & $-$0.01584 & 0.007 & < 0.001 & 0.538 & 97.6 \\
+\bottomrule
+\end{tabular}
+\end{table}

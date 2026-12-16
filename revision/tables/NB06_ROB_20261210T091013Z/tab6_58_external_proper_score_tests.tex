@@ -1,0 +1,29 @@
+\begin{table}
+\caption{Table 6.58. External test window: differences in mean score between the ABMA mixture and each competitor ($\Delta$ = ABMA $-$ competitor in units, negative values favour ABMA) with 95% intervals from the store-cluster bootstrap (10,000 replicates) and the two-way bootstrap (5,000 replicates, the draws of Table 6.49), the two-way cluster-robust test and the exact block randomisation test (14 blocks of seven dates); Holm adjustment over the 19 comparisons.}
+\label{tab:tab6_58_external_proper_score_tests}
+\begin{tabular}{llrrrrrrrrr}
+\toprule
+Competitor & Score & $\Delta$ & CI low, stores & CI high, stores & Holm p stores & CI low, two-way & CI high, two-way & Holm p two-way & Holm p cluster test & Holm p block randomisation \\
+\midrule
+ABMA mixture without the reliability gate & WIS & $-$1.4 & $-$2.8 & $-$0.3 & 0.110 & $-$3.4 & +0.1 & 0.970 & 0.549 & 0.214 \\
+ABMA mixture without the reliability gate & Interval score 90\% & $-$21.6 & $-$39.5 & $-$6.1 & 0.057 & $-$47.1 & +1.8 & 0.915 & 0.480 & 0.273 \\
+ABMA mixture without the reliability gate & CRPS & $-$1.6 & $-$3.8 & 0.0 & 0.455 & $-$4.3 & +0.4 & > 0.999 & > 0.999 & 0.234 \\
+Dynamic model averaging mixture & WIS & $-$25.9 & $-$35.3 & $-$17.6 & 0.004 & $-$37.7 & $-$15.3 & 0.008 & < 0.001 & 0.002 \\
+Dynamic model averaging mixture & Interval score 90\% & $-$466.0 & $-$657.2 & $-$293.6 & 0.004 & $-$702.7 & $-$238.3 & 0.014 & < 0.001 & 0.002 \\
+Dynamic model averaging mixture & CRPS & $-$21.8 & $-$29.9 & $-$14.7 & 0.004 & $-$32.3 & $-$12.8 & 0.008 & < 0.001 & 0.006 \\
+Dynamic model averaging mixture, recalibrated & WIS & $-$6.9 & $-$10.1 & $-$4.3 & 0.004 & $-$11.8 & $-$2.6 & 0.038 & 0.020 & 0.047 \\
+Dynamic model averaging mixture, recalibrated & Interval score 90\% & $-$103.0 & $-$157.8 & $-$54.4 & 0.004 & $-$176.5 & $-$26.2 & 0.134 & 0.030 & 0.047 \\
+Dynamic model averaging mixture, recalibrated & CRPS & $-$6.8 & $-$10.2 & $-$4.0 & 0.004 & $-$12.4 & $-$2.0 & 0.096 & 0.085 & 0.140 \\
+Equal-weight linear pool, recalibrated & WIS & +1.3 & $-$0.6 & +3.3 & > 0.999 & $-$4.5 & +6.8 & > 0.999 & > 0.999 & > 0.999 \\
+Equal-weight linear pool, recalibrated & Interval score 90\% & +10.7 & $-$31.1 & +50.9 & > 0.999 & $-$64.1 & +79.2 & > 0.999 & > 0.999 & > 0.999 \\
+Equal-weight linear pool, recalibrated & CRPS & +1.1 & $-$0.9 & +3.2 & > 0.999 & $-$6.2 & +8.0 & > 0.999 & > 0.999 & > 0.999 \\
+Fixed share with empirical residual quantiles & WIS & $-$3.3 & $-$10.1 & +4.1 & > 0.999 & $-$17.6 & +10.8 & > 0.999 & > 0.999 & > 0.999 \\
+Fixed share with empirical residual quantiles & Interval score 90\% & $-$79.1 & $-$232.3 & +73.1 & > 0.999 & $-$350.1 & +194.1 & > 0.999 & > 0.999 & > 0.999 \\
+Fixed share with empirical residual quantiles & CRPS & $-$5.8 & $-$14.5 & +3.3 & > 0.999 & $-$26.1 & +13.1 & > 0.999 & > 0.999 & > 0.999 \\
+Quantile LightGBM & WIS & $-$8.2 & $-$25.3 & +9.4 & > 0.999 & $-$35.1 & +19.0 & > 0.999 & > 0.999 & > 0.999 \\
+Quantile LightGBM & Interval score 90\% & $-$313.5 & $-$712.2 & +65.0 & > 0.999 & $-$927.4 & +277.2 & > 0.999 & > 0.999 & > 0.999 \\
+Quantile LightGBM, conformalised & WIS & +2.0 & $-$10.8 & +17.2 & > 0.999 & $-$18.9 & +23.7 & > 0.999 & > 0.999 & > 0.999 \\
+Quantile LightGBM, conformalised & Interval score 90\% & $-$22.0 & $-$250.2 & +223.3 & > 0.999 & $-$454.5 & +431.4 & > 0.999 & > 0.999 & > 0.999 \\
+\bottomrule
+\end{tabular}
+\end{table}

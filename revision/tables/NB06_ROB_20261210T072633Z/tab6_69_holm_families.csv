@@ -1,0 +1,6 @@
+Comparison,Comparisons in the Holm family,Bootstrap replicates,Smallest raw p,Smallest Holm p,Comparisons at the smallest Holm p
+Development blocks (Table 3 of the manuscript),27,5000,0.0004,0.0108,23
+Final period (Tables 4 and 5),27,10000,0.0002,0.0054,22
+External stores (Table 8),13,10000,0.0002,0.0026,6
+"Final period, 17 comparators (Tables 6.19 and 6.21), store bootstrap",17,10000,0.0002,0.0034,17
+"Final period, 17 comparators (Table 6.21), two-way bootstrap",17,5000,0.0004,0.0068,4

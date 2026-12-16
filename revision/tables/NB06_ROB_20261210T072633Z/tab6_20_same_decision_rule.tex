@@ -1,0 +1,26 @@
+\begin{table}
+\caption{Table 6.20. Final period: the weights of ABMA against the weights of the three strongest adaptive comparators when both use the same decision rule. ABMA weights with the median action is the ablation 'No Bayes action' of Table 5; the Bayes action of the own predictive mixture exists only for ABMA and dynamic model averaging, which both combine predictive densities. Negative differences favour the ABMA weights; store-cluster bootstrap as in Table 6.19, Holm adjustment over the 16 comparisons.}
+\label{tab:tab6_20_same_decision_rule}
+\begin{tabular}{llrrrrrr}
+\toprule
+Decision rule & Comparator & RMSPE, ABMA weights & RMSPE, comparator & $\Delta$RMSPE (ABMA weights $-$ comparator) & CI low & CI high & Holm p \\
+\midrule
+Reported forecast & Fixed share & 0.10085 & 0.10083 & +0.00002 & $-$0.00034 & +0.00030 & > 0.999 \\
+Reported forecast & Drift-reset NNLS & 0.10085 & 0.10084 & 0.00000 & $-$0.00051 & +0.00044 & > 0.999 \\
+Reported forecast & Dynamic model averaging & 0.10085 & 0.10127 & $-$0.00042 & $-$0.00067 & $-$0.00023 & 0.003 \\
+Context multiplier & Fixed share & 0.10055 & 0.10057 & $-$0.00002 & $-$0.00037 & +0.00026 & > 0.999 \\
+Context multiplier & Drift-reset NNLS & 0.10055 & 0.10167 & $-$0.00112 & $-$0.00163 & $-$0.00068 & 0.003 \\
+Context multiplier & Dynamic model averaging & 0.10055 & 0.10081 & $-$0.00026 & $-$0.00050 & $-$0.00007 & 0.051 \\
+Empirical store multiplier & Fixed share & 0.10278 & 0.10285 & $-$0.00007 & $-$0.00042 & +0.00023 & > 0.999 \\
+Empirical store multiplier & Drift-reset NNLS & 0.10278 & 0.10392 & $-$0.00113 & $-$0.00169 & $-$0.00064 & 0.003 \\
+Empirical store multiplier & Dynamic model averaging & 0.10278 & 0.10318 & $-$0.00040 & $-$0.00065 & $-$0.00019 & 0.003 \\
+Lognormal action, residual variance & Fixed share & 0.09987 & 0.09991 & $-$0.00004 & $-$0.00038 & +0.00023 & > 0.999 \\
+Lognormal action, residual variance & Drift-reset NNLS & 0.09987 & 0.10145 & $-$0.00158 & $-$0.00206 & $-$0.00117 & 0.003 \\
+Lognormal action, residual variance & Dynamic model averaging & 0.09987 & 0.10028 & $-$0.00041 & $-$0.00065 & $-$0.00022 & 0.003 \\
+Lognormal action, ensemble spread & Fixed share & 0.10042 & 0.10048 & $-$0.00005 & $-$0.00035 & +0.00017 & > 0.999 \\
+Lognormal action, ensemble spread & Drift-reset NNLS & 0.10042 & 0.10038 & +0.00004 & $-$0.00034 & +0.00037 & > 0.999 \\
+Lognormal action, ensemble spread & Dynamic model averaging & 0.10042 & 0.10086 & $-$0.00043 & $-$0.00064 & $-$0.00027 & 0.003 \\
+Bayes action of the own predictive mixture & Dynamic model averaging & 0.09998 & 0.10067 & $-$0.00069 & $-$0.00103 & $-$0.00045 & 0.003 \\
+\bottomrule
+\end{tabular}
+\end{table}

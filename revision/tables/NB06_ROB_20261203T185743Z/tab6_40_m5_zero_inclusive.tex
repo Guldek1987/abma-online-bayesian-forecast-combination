@@ -1,0 +1,35 @@
+\begin{table}
+\caption{Table 6.40 (M5). Test weeks of the M5 core panel (329,292 series-weeks, of which 16.8% are zero): RMSPE on positive weeks and error measures that include the zero weeks. RMSSE and MASE average the per-series ratios over the 27,433 series with a non-zero history scale. Sorted by RMSSE.}
+\label{tab:tab6_40_m5_zero_inclusive}
+\begin{tabular}{lrrrrrrr}
+\toprule
+Model & RMSPE (positive weeks) & RMSE & MAE & MAE on zero weeks & Zero weeks forecast $\ge$ 0.5 (\%) & RMSSE & MASE \\
+\midrule
+ResNet & 0.9953 & 11.772 & 4.072 & 1.801 & 91.3 & 0.841 & 1.061 \\
+Random forest & 0.9257 & 9.765 & 3.772 & 1.649 & 77.0 & 0.841 & 1.045 \\
+Poisson GLM & 1.7139 & 8.666 & 3.679 & 2.696 & 99.9 & 0.848 & 1.092 \\
+Ridge & 1.2962 & 9.135 & 3.686 & 1.679 & 73.1 & 0.851 & 1.065 \\
+Historical mean & 1.6351 & 8.764 & 3.679 & 1.912 & 64.4 & 0.856 & 1.062 \\
+MLP & 0.9340 & 12.275 & 4.210 & 1.565 & 69.9 & 0.870 & 1.088 \\
+Croston-SBA & 1.0538 & 11.436 & 4.787 & 2.328 & 71.8 & 0.988 & 1.257 \\
+Lag 2 & 1.6269 & 9.775 & 4.217 & 1.572 & 45.2 & 1.016 & 1.229 \\
+ABMA, arm B & 0.6977 & 13.063 & 5.189 & 1.687 & 100.0 & 1.047 & 1.353 \\
+ABMA, arm A & 0.7146 & 13.548 & 5.341 & 1.660 & 100.0 & 1.059 & 1.373 \\
+ABMA without gate & 0.6142 & 19.613 & 6.347 & 1.574 & 100.0 & 1.096 & 1.433 \\
+Fixed share & 0.6533 & 17.883 & 6.380 & 0.973 & 60.9 & 1.104 & 1.415 \\
+Dynamic weighted majority & 0.6515 & 18.158 & 6.468 & 0.939 & 59.7 & 1.110 & 1.421 \\
+Rolling NNLS & 0.6157 & 19.204 & 6.867 & 1.393 & 100.0 & 1.127 & 1.482 \\
+Drift-reset NNLS & 0.6157 & 19.204 & 6.867 & 1.393 & 100.0 & 1.127 & 1.482 \\
+Dynamic model averaging & 0.6779 & 16.200 & 6.265 & 0.841 & 46.8 & 1.146 & 1.463 \\
+Mean of three boosters & 0.6480 & 21.526 & 7.403 & 0.959 & 69.2 & 1.147 & 1.500 \\
+Mean of three best agents & 0.6480 & 21.526 & 7.403 & 0.959 & 69.2 & 1.147 & 1.500 \\
+Nonlinear stacking & 0.6484 & 20.199 & 7.000 & 0.743 & 49.9 & 1.153 & 1.490 \\
+Mean of all agents & 0.7145 & 16.979 & 6.644 & 0.876 & 53.2 & 1.183 & 1.524 \\
+Positive-history action & 0.6462 & 22.335 & 8.004 & 1.685 & 100.0 & 1.249 & 1.688 \\
+Best single agent & 0.6462 & 22.335 & 8.004 & 1.685 & 100.0 & 1.249 & 1.688 \\
+LightGBM & 0.7010 & 21.934 & 8.065 & 0.584 & 48.8 & 1.292 & 1.699 \\
+XGBoost & 0.7046 & 22.435 & 8.243 & 0.587 & 49.6 & 1.304 & 1.716 \\
+CatBoost & 0.7192 & 22.607 & 8.442 & 0.561 & 48.0 & 1.331 & 1.757 \\
+\bottomrule
+\end{tabular}
+\end{table}

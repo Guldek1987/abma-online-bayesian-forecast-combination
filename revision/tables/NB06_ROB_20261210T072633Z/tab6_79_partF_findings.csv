@@ -1,0 +1,28 @@
+Section,Finding,Result
+F.1,Tables of the earlier robustness run reproduced,39 of 40 identical; cost table differs by 0.007 min (measured time)
+F.2,"WIS, ABMA − dynamic model averaging mixture (EUR, two-way)","−6.4 [−8.6, −3.9], Holm p 0.003"
+F.2,"WIS, ABMA − fixed share with residual quantiles (EUR, two-way)","−5.1 [−8.2, −2.3], Holm p 0.003"
+F.2,"WIS, ABMA − quantile LightGBM (EUR, two-way)","−12.2 [−19.5, −6.0], Holm p 0.003"
+F.2,"CRPS, ABMA − fixed share with residual quantiles (EUR, two-way)","−5.5 [−9.1, −2.1], Holm p 0.003"
+F.2,Quantile-score differences significant under the two-way bootstrap with Holm adjustment,8 of 21 (all 21 favour ABMA)
+F.3,"RMSPE of the Bayes action, interval scale against action scale",0.09992 against 0.09998
+F.3,WIS of the mixture with the action scale (EUR),302.3 against 300.8 with the interval scale
+F.4,"WIS, ABMA − recalibrated dynamic model averaging mixture (EUR, two-way)","−1.8 [−3.3, −0.2], Holm p 0.268"
+F.4,"WIS, ABMA − recalibrated equal-weight linear pool (EUR, two-way)","−1.2 [−3.2, 0.7], Holm p > 0.999"
+F.4,"WIS, ABMA − conformalised quantile LightGBM (EUR, two-way)","−4.0 [−8.3, −0.1], Holm p 0.336"
+F.4,"WIS, ABMA − ABMA without the gate (EUR, two-way)","0.00 [−0.09, 0.10], Holm p > 0.999"
+F.5,Favorita: WIS of ABMA and its rank among the eight distributions,"727.1 units, rank 3"
+F.5,"Favorita: WIS, ABMA − recalibrated equal-weight linear pool (units, two-way)","+1.3 [−4.5, 6.8], Holm p > 0.999"
+F.5,"Favorita: WIS, ABMA − dynamic model averaging mixture (units, two-way)","−25.9 [−37.7, −15.3], Holm p 0.008"
+F.6,"Favorita: Bayes action of ABMA against the median action of the same weights (ΔRMSPE, two-way)","+0.00126 [−0.00354, 0.00563]"
+F.6,"Favorita: smallest equivalence margins, reported and Rossmann-selected rules (% of RMSPE)",3.9–4.2 and 1.1–1.1
+F.7,Fault scenarios significant one at a time (gate lowers / raises RMSPE),20 / 22 of 72
+F.7,Fault scenarios significant under the two-way bootstrap with Holm adjustment,2 / 0 of 72
+F.8,"Rank of ABMA among 15 methods, Rossmann daily / weekly and Favorita daily / weekly",1 / 7 / 5 / 1
+F.8,"Effect of the gate at weekly frequency on Rossmann (ΔRMSPE without − with, two-way)","−0.00007 [−0.00047, 0.00004]"
+F.9,"Rows scored by RMSPE, core test weeks (UCI / M5)","6,581 / 273,856"
+F.9,M5 external series: share of the squared error of ABMA from one-unit weeks,74.5% from 13.3% of the rows
+F.10,Comparators with a significant two-way difference: cluster test / corrected / block randomisation,"8 / 8 / 4 of 17, no combiner"
+F.10,"ABMA without the gate − ABMA (ΔRMSPE, two-way)","+0.00003 [−0.00002, 0.00010]"
+F.11,Days between the public commit of the frozen settings and the first read of the independent panel,31
+F.11,Recovery share of the selected configuration in the trial table of the selection run,0.960 (condition: above 0.9 from 1 December 2014 to the end of development)

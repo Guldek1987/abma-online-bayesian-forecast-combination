@@ -1,0 +1,8 @@
+Criterion,Gate lowers RMSPE,Gate raises RMSPE,Not significant
+Store interval of each scenario excludes zero (Table 6.29),20,22,30
+"Store-cluster bootstrap, unadjusted p < 0.05",20,22,30
+"Store-cluster bootstrap, Benjamini–Hochberg",17,18,37
+"Store-cluster bootstrap, Holm",15,10,47
+"Two-way bootstrap, unadjusted p < 0.05",10,9,53
+"Two-way bootstrap, Benjamini–Hochberg",5,3,64
+"Two-way bootstrap, Holm",2,0,70

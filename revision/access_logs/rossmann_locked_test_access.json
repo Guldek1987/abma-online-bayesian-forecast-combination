@@ -1,0 +1,142 @@
+{
+  "experiment_id": "EXP_20261027T211143193747Z",
+  "frozen_config_sha256": "b825d9e96aca17636b488df22db5f76e8c81240eaa9208bb45de2c4d36efc247",
+  "frozen_bundle_sha256": "40c9a19280b706b49a1f45ed4d93a2c7c8fcf13dfa3e765f6f723c3abc77a501",
+  "first_opened_utc": "2026-10-29T00:34:19.120386+00:00",
+  "replays": [
+    {
+      "run_id": "NB06_20261029T184905694347Z",
+      "utc": "2026-10-29T18:52:53.759449+00:00",
+      "reason": "same frozen evaluation recovery/reproduction"
+    }
+  ],
+  "transfer_first_opened_utc": "2026-10-29T01:42:04.496837+00:00",
+  "transfer_bundle_sha256": "2701dd72bcad08a4f0618dd0322a29f66dea06409d23426739e236e3b47ce055",
+  "abma_evaluations": [
+    {
+      "run_id": "NB06_20261031T160333651289Z",
+      "utc": "2026-10-31T16:03:35.167502+00:00",
+      "reason": "single evaluation of frozen ABMA",
+      "engine_sha256": "f633c0e57575a38acd90d3803cc39502262274f410face2ff48e61c51cb5ff0e",
+      "nb05_run": "NB05_20261031T150931740226Z",
+      "replay_of_same_freeze": false,
+      "note": "Run failed at code cell 5 (network definitions) before any May-July 2015 outcome was scored; cells 6-13 were then attempted in the same kernel as a debug pass and hung on the OpenMP conflict before scoring. No metric of the final period was computed in this run."
+    },
+    {
+      "run_id": "NB06_20261031T171101590764Z",
+      "utc": "2026-10-31T17:11:02.857295+00:00",
+      "reason": "single evaluation of frozen ABMA",
+      "engine_sha256": "f633c0e57575a38acd90d3803cc39502262274f410face2ff48e61c51cb5ff0e",
+      "nb05_run": "NB05_20261031T150931740226Z",
+      "replay_of_same_freeze": true
+    },
+    {
+      "run_id": "NB06_20261031T174824818366Z",
+      "utc": "2026-10-31T17:48:26.001235+00:00",
+      "reason": "single evaluation of frozen ABMA",
+      "engine_sha256": "f633c0e57575a38acd90d3803cc39502262274f410face2ff48e61c51cb5ff0e",
+      "nb05_run": "NB05_20261031T150931740226Z",
+      "replay_of_same_freeze": true
+    },
+    {
+      "run_id": "NB06_20261101T014316434238Z",
+      "utc": "2026-11-01T02:41:10.686647+00:00",
+      "reason": "disclosed evaluation of frozen ABMA on the exposed period",
+      "engine_sha256": "7486d0da374466ce73afaf8d0041b80e9510a86b42a0879457808e13d52f9c57",
+      "nb05_run": "NB05_20261101T013154805400Z",
+      "features_sha256": "826431f0b71e763e4d1f6c2f1268083574c01ee1e5d1d2890647b212d7a3bb79",
+      "replay_of_same_freeze": false
+    },
+    {
+      "run_id": "NB06_20261101T122913719475Z",
+      "utc": "2026-11-01T13:44:24.528928+00:00",
+      "reason": "disclosed evaluation of frozen ABMA on the exposed period",
+      "engine_sha256": "7486d0da374466ce73afaf8d0041b80e9510a86b42a0879457808e13d52f9c57",
+      "nb05_run": "NB05_20261101T113301077214Z",
+      "features_sha256": "826431f0b71e763e4d1f6c2f1268083574c01ee1e5d1d2890647b212d7a3bb79",
+      "replay_of_same_freeze": false
+    },
+    {
+      "run_id": "NB06_20261101T144730549405Z",
+      "utc": "2026-11-01T15:55:42.672651+00:00",
+      "reason": "disclosed evaluation of frozen ABMA on the exposed period",
+      "engine_sha256": "7486d0da374466ce73afaf8d0041b80e9510a86b42a0879457808e13d52f9c57",
+      "nb05_run": "NB05_20261101T143007332031Z",
+      "features_sha256": "826431f0b71e763e4d1f6c2f1268083574c01ee1e5d1d2890647b212d7a3bb79",
+      "model_sha256": "3422b599738b7f2f6043361fc398645ea559ac6a154b35812c80f5f91cffe4c2",
+      "replay_of_same_freeze": false,
+      "note": "replay of the model frozen in NB05_20261101T113301077214Z: model_sha256 of Configs/abma_frozen.json (NB05_20261101T143007332031Z) equals that of the archived freeze (3422b599738b7f2f...); the flag replay_of_same_freeze compares NB05 run ids and is therefore False; added streaming controls and scalability study only; ABMA RMSPE 0.1001185 against 0.1001082 in NB06_20261101T122913719475Z (tree and linear agents identical, the three network agents differ: MPS training is not bitwise deterministic)"
+    },
+    {
+      "run_id": "NB06_20261101T211549970684Z",
+      "utc": "2026-11-01T22:45:21.901704+00:00",
+      "reason": "disclosed evaluation of frozen ABMA on the exposed period",
+      "engine_sha256": "a773fbac4b520e2023664fe49b9301cc93619768bf141a8695372bffbf728b62",
+      "nb05_run": "NB05_20261101T205714299158Z",
+      "features_sha256": "826431f0b71e763e4d1f6c2f1268083574c01ee1e5d1d2890647b212d7a3bb79",
+      "model_sha256": "056cbd1eab101672cd991c1f83c7320be91c7663e4efaa59c9756a12e082df91",
+      "replay_of_same_freeze": false,
+      "note": "Visible run in JupyterLab (sixth scoring): the kernel completed all 14 cells and wrote Tables/Artifacts, but the browser frontend lost the cell outputs after a websocket drop; the notebook record is the headless control run NB06_20261101T225859393869Z of the same frozen model.",
+      "note_added_utc": "2026-11-02T00:45:00+00:00"
+    },
+    {
+      "run_id": "NB06_20261101T225859393869Z",
+      "utc": "2026-11-02T00:28:14.463136+00:00",
+      "reason": "disclosed evaluation of frozen ABMA on the exposed period",
+      "engine_sha256": "a773fbac4b520e2023664fe49b9301cc93619768bf141a8695372bffbf728b62",
+      "nb05_run": "NB05_20261101T205714299158Z",
+      "features_sha256": "826431f0b71e763e4d1f6c2f1268083574c01ee1e5d1d2890647b212d7a3bb79",
+      "model_sha256": "056cbd1eab101672cd991c1f83c7320be91c7663e4efaa59c9756a12e082df91",
+      "replay_of_same_freeze": true,
+      "note": "Headless control run (jupyter nbconvert --execute, kernel ai-pytorch-mps-omp) of the same frozen model as NB06_20261101T211549970684Z, under engine hash a773fbac (count law added; lognormal path unchanged); this run holds the saved outputs (seventh scoring).",
+      "note_added_utc": "2026-11-02T00:45:00+00:00"
+    },
+    {
+      "run_id": "NB06_20261102T125419408264Z",
+      "utc": "2026-11-02T13:49:53.356144+00:00",
+      "reason": "disclosed evaluation of frozen ABMA on the exposed period",
+      "engine_sha256": "a773fbac4b520e2023664fe49b9301cc93619768bf141a8695372bffbf728b62",
+      "nb05_run": "NB05_20261102T110827106009Z",
+      "features_sha256": "826431f0b71e763e4d1f6c2f1268083574c01ee1e5d1d2890647b212d7a3bb79",
+      "model_sha256": "2df58873b2e9ca389edce00edd547cfc51b8d93c91f1ffd46a0b8bbbc0fd1224",
+      "replay_of_same_freeze": false
+    }
+  ],
+  "robustness_analyses": [
+    {
+      "run_id": "NB06_ROB_20261203T144911Z",
+      "utc": "2026-12-03T15:07:55.310659+00:00",
+      "nb05_run": "NB05_20261102T110827106009Z",
+      "engine_sha256": "a773fbac4b520e2023664fe49b9301cc93619768bf141a8695372bffbf728b62",
+      "reason": "post-evaluation robustness and sensitivity analyses of the frozen model (NB06 Part D); no setting changed"
+    },
+    {
+      "run_id": "NB06_ROB_20261203T175558Z",
+      "utc": "2026-12-03T17:56:07.915041+00:00",
+      "nb05_run": "NB05_20261102T110827106009Z",
+      "engine_sha256": "a773fbac4b520e2023664fe49b9301cc93619768bf141a8695372bffbf728b62",
+      "reason": "post-evaluation robustness and sensitivity analyses of the frozen model (NB06 Part D); no setting changed"
+    },
+    {
+      "run_id": "NB06_ROB_20261203T185743Z",
+      "utc": "2026-12-03T18:57:52.088844+00:00",
+      "nb05_run": "NB05_20261102T110827106009Z",
+      "engine_sha256": "a773fbac4b520e2023664fe49b9301cc93619768bf141a8695372bffbf728b62",
+      "reason": "post-evaluation robustness and sensitivity analyses of the frozen model (NB06 Part D); no setting changed"
+    },
+    {
+      "run_id": "NB06_ROB_20261210T072633Z",
+      "utc": "2026-12-10T07:26:42.460929+00:00",
+      "nb05_run": "NB05_20261102T110827106009Z",
+      "engine_sha256": "a773fbac4b520e2023664fe49b9301cc93619768bf141a8695372bffbf728b62",
+      "reason": "post-evaluation robustness and sensitivity analyses of the frozen model (NB06 Part D); no setting changed"
+    },
+    {
+      "run_id": "NB06_ROB_20261210T091013Z",
+      "utc": "2026-12-10T09:10:21.752119+00:00",
+      "nb05_run": "NB05_20261102T110827106009Z",
+      "engine_sha256": "a773fbac4b520e2023664fe49b9301cc93619768bf141a8695372bffbf728b62",
+      "reason": "post-evaluation robustness and sensitivity analyses of the frozen model (NB06 Part D); no setting changed"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+\begin{table}
+\caption{Table 6.66. Matched temporal aggregation: RMSPE of the 15 methods at daily and weekly frequency, and of the daily forecasts summed over each store-week (13,032 and 663 store-weeks; for Rossmann the weekly target is the total per planned open day, whose percentage error equals that of the total).}
+\label{tab:tab6_66_temporal_aggregation_board}
+\begin{tabular}{lrrrrrr}
+\toprule
+Method & Rossmann, daily & Rossmann, weekly & Rossmann, daily forecasts summed to weeks & Favorita, daily & Favorita, weekly & Favorita, daily forecasts summed to weeks \\
+\midrule
+ABMA & 0.09991 & 0.05720 & 0.05616 & 0.11356 & 0.08072 & 0.07902 \\
+Fixed share & 0.10087 & 0.05695 & 0.05380 & 0.11288 & 0.08084 & 0.06983 \\
+Drift-reset NNLS & 0.10045 & 0.05644 & 0.05468 & 0.11688 & 0.08565 & 0.08281 \\
+Rolling NNLS & 0.10051 & 0.05644 & 0.05431 & 0.12626 & 0.08565 & 0.09781 \\
+Dynamic model averaging & 0.10077 & 0.05704 & 0.05379 & 0.11278 & 0.08115 & 0.07100 \\
+Dynamic weighted majority & 0.10099 & 0.05696 & 0.05396 & 0.11414 & 0.08074 & 0.07034 \\
+Mean of all agents & 0.10171 & 0.05708 & 0.05411 & 0.11297 & 0.08108 & 0.07062 \\
+Best single agent & 0.10195 & 0.05860 & 0.05549 & 0.12074 & 0.08289 & 0.07848 \\
+LightGBM & 0.10192 & 0.05923 & 0.05444 & 0.11783 & 0.08433 & 0.07527 \\
+Mean of three boosters & 0.10114 & 0.05808 & 0.05411 & 0.11341 & 0.08180 & 0.07181 \\
+Mean of three best agents & 0.10117 & 0.05783 & 0.05444 & 0.11565 & 0.08172 & 0.07308 \\
+XGBoost & 0.10273 & 0.05932 & 0.05398 & 0.11673 & 0.08571 & 0.07272 \\
+CatBoost & 0.10387 & 0.06190 & 0.05700 & 0.11678 & 0.08548 & 0.07308 \\
+Random forest & 0.11144 & 0.06172 & 0.06008 & 0.13022 & 0.09759 & 0.07753 \\
+Ridge & 0.12587 & 0.07407 & 0.06863 & 0.13981 & 0.10082 & 0.09594 \\
+\bottomrule
+\end{tabular}
+\end{table}

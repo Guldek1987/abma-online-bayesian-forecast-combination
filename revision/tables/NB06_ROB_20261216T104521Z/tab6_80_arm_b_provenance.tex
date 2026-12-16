@@ -1,0 +1,16 @@
+\begin{table}
+\caption{Table 6.80. Provenance of the arm B implementation: hashes and settings recorded when arm B was frozen (2 November 2026) against the values recomputed from the code cells of this notebook. Hashes are shown by their first twelve characters. The text file of the amendment was last modified at 2026-11-02 14:18 UTC, after the sealed read, so its present hash differs from the recorded one; the code and the settings, which define the computation, are unchanged.}
+\label{tab:tab6_80_arm_b_provenance}
+\begin{tabular}{llll}
+\toprule
+Record & Recorded at the freeze & Present value & Equal \\
+\midrule
+Engine of arm A (functions abma\_run and mixture\_quantile), SHA-256 & a773fbac4b52 & a773fbac4b52 & yes \\
+Engine of arm B (functions abma\_run\_b and mixture\_quantile), SHA-256 & 8159a6932a4c & 8159a6932a4c & yes \\
+Engine of arm B in the access ledger entry of the sealed read (2026-11-02 13:51 UTC) & 8159a6932a4c & 8159a6932a4c & yes \\
+Settings of arm B that differ from arm A, frozen file against ledger entry & \{"disc\_w": 0.95, "score": "gibbs", "eta\_g": 10.0\} & \{"disc\_w": 0.95, "score": "gibbs", "eta\_g": 10.0\} & yes \\
+Frozen configuration of arm B written before the sealed read (UTC) & 2026-11-02 13:20 & read at 2026-11-02 13:51 & yes \\
+Text of the amendment that announced arm B, SHA-256 & fc90999a4a05 & 7b4b49c73c4a & no \\
+\bottomrule
+\end{tabular}
+\end{table}

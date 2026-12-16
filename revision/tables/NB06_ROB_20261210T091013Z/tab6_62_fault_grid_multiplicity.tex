@@ -1,0 +1,17 @@
+\begin{table}
+\caption{Table 6.62. The 72 final-period fault scenarios of Table 6.29 under seven significance criteria: number of scenarios in which the reliability gate significantly lowers or raises RMSPE on the affected store-days. Bootstrap p-values from 10,000 replicates; Holm and Benjamini--Hochberg adjustments over the 72 scenarios; two-way: affected stores and dates of the evaluation window in circular blocks of seven.}
+\label{tab:tab6_62_fault_grid_multiplicity}
+\begin{tabular}{lrrr}
+\toprule
+Criterion & Gate lowers RMSPE & Gate raises RMSPE & Not significant \\
+\midrule
+Store interval of each scenario excludes zero (Table 6.29) & 20 & 22 & 30 \\
+Store-cluster bootstrap, unadjusted p < 0.05 & 20 & 22 & 30 \\
+Store-cluster bootstrap, Benjamini--Hochberg & 17 & 18 & 37 \\
+Store-cluster bootstrap, Holm & 15 & 10 & 47 \\
+Two-way bootstrap, unadjusted p < 0.05 & 10 & 9 & 53 \\
+Two-way bootstrap, Benjamini--Hochberg & 5 & 3 & 64 \\
+Two-way bootstrap, Holm & 2 & 0 & 70 \\
+\bottomrule
+\end{tabular}
+\end{table}

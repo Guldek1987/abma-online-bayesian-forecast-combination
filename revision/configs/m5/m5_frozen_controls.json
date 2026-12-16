@@ -1,0 +1,160 @@
+{
+  "nb05_m5_run": "NB05_M5_20261102T124317735607Z",
+  "frozen_sha256": "bebfcd17feb5fc5d626afc3e234e2a7e6f32f0e87be9639a0b9880de59943fdd",
+  "engine_sha256": "a773fbac4b520e2023664fe49b9301cc93619768bf141a8695372bffbf728b62",
+  "abma_cfg": {
+    "eta": 0.5,
+    "disc_w": 0.99,
+    "disc_var": 0.995,
+    "gate_loss": "relative",
+    "sig_scale": 0.9,
+    "theta0": 0.5,
+    "gate_p": 0.9,
+    "disc_beta": 0.9,
+    "kappa": 0.0,
+    "lag": 14,
+    "nctx": 1,
+    "law": "count",
+    "n_res": 257,
+    "disc_res": 0.98,
+    "smooth": 0.5
+  },
+  "agents": [
+    "Lag 2",
+    "Historical mean",
+    "Positive-history action",
+    "Croston-SBA",
+    "Ridge",
+    "Poisson GLM",
+    "Random forest",
+    "LightGBM",
+    "XGBoost",
+    "CatBoost",
+    "MLP",
+    "ResNet"
+  ],
+  "net_names": [
+    "MLP",
+    "ResNet"
+  ],
+  "nnls": {
+    "window": 4,
+    "lam": 1000.0,
+    "pool": "all"
+  },
+  "drift_nnls": {
+    "delta": 0.001,
+    "lam_ph": 0.02
+  },
+  "dma": {
+    "disc_w": 0.999,
+    "eta": 1.0
+  },
+  "fixed_share": {
+    "eta": 1.0,
+    "alpha": 0.2,
+    "scope": "chain"
+  },
+  "dwm": {
+    "beta": 0.9,
+    "theta": 0.01,
+    "eps": 0.05,
+    "period": 4
+  },
+  "stack": {
+    "n_estimators": 300.0,
+    "learning_rate": 0.01,
+    "num_leaves": 31.0,
+    "min_child_samples": 200.0,
+    "colsample_bytree": 0.7,
+    "reg_lambda": 1.0,
+    "weight": 1.0,
+    "pool": "all"
+  },
+  "corrected": {
+    "C: Best single agent": false,
+    "C: Uniform average (all agents)": true,
+    "C: Uniform average (three best agents)": true,
+    "C: Three boosters average": true,
+    "C: Rolling NNLS": false,
+    "C: Nonlinear stacking": false,
+    "C: Dynamic model averaging": true,
+    "C: Fixed-share exponential weighting": true,
+    "C: Dynamic weighted majority": true,
+    "C: Drift-reset NNLS (Page-Hinkley)": false
+  },
+  "top3": [
+    "XGBoost",
+    "LightGBM",
+    "CatBoost"
+  ],
+  "best_single": "Positive-history action",
+  "pi_scale": 0.95,
+  "blocks": {
+    "W": [
+      245,
+      248
+    ],
+    "F2": [
+      249,
+      251
+    ],
+    "D": [
+      253,
+      263
+    ]
+  },
+  "scored_blocks": [
+    "F2",
+    "D"
+  ],
+  "development_pooled_rmspe": {
+    "ABMA": 0.684875555746704,
+    "A: No Bayes action (posterior mean of log forecast)": 1.037733301823424,
+    "A: Uniform weights over active agents": 0.693323147723983,
+    "A: No persistent gate": 0.6251516144599623,
+    "A: No reactivation": 0.7261144050088184,
+    "A: Added instantaneous gate (kappa 2.5)": 0.8391442034319418,
+    "A: Added product bias tracker": 0.6847088881449662,
+    "A: Single agent (Positive-history action) with count-law action": 0.6906526561554842,
+    "C: Best single agent": 0.651120025683606,
+    "C: Uniform average (all agents)": 0.7281994797026563,
+    "C: Uniform average (three best agents)": 0.6574674160875461,
+    "C: Three boosters average": 0.6574674160875461,
+    "C: Rolling NNLS": 0.6294998381726687,
+    "C: Nonlinear stacking": 0.6811012322083146,
+    "C: Dynamic model averaging": 0.7210682287392911,
+    "C: Fixed-share exponential weighting": 0.6742022023566691,
+    "C: Dynamic weighted majority": 0.669165462668567,
+    "C: Drift-reset NNLS (Page-Hinkley)": 0.6294998381726687,
+    "B: Lag 2": 1.7860561530560353,
+    "B: Historical mean": 1.5678509007437456,
+    "B: Positive-history action": 0.651120025683606,
+    "B: Croston-SBA": 1.0983830337533318,
+    "B: Ridge": 1.1657181569776192,
+    "B: Poisson GLM": 1.513609847770044,
+    "B: Random forest": 0.969793786143276,
+    "B: LightGBM": 0.7204733007022677,
+    "B: XGBoost": 0.7209744129537653,
+    "B: CatBoost": 0.7316368043734698,
+    "B: MLP": 0.9600154380007441,
+    "B: ResNet": 0.950243099855752
+  },
+  "gate_fired_in_development": true,
+  "stack_features": [
+    "Lag 2",
+    "Historical mean",
+    "Positive-history action",
+    "Croston-SBA",
+    "Ridge",
+    "Poisson GLM",
+    "Random forest",
+    "LightGBM",
+    "XGBoost",
+    "CatBoost",
+    "MLP",
+    "ResNet",
+    "dispersion",
+    "history_zero"
+  ]
+}

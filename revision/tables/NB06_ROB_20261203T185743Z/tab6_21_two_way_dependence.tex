@@ -1,0 +1,27 @@
+\begin{table}
+\caption{Table 6.21. Final period (Rossmann): ABMA against the 17 comparators of Table 4 under tests that account for dependence across stores, across dates, or both. Two-way: stores resampled with replacement and dates in circular moving blocks of seven days (5,000 replicates); two-way cluster test: store- and date-clustered variance with seven Newey--West lags; store bootstrap: Part A; day-level test: Diebold--Mariano on daily means with seven Newey--West lags (Part A); sign test on the 1,003 store-level RMSPE comparisons. All p-values are Holm-adjusted over the 17 comparators (Table 4 adjusts over 27 comparisons, so its store p-values differ).}
+\label{tab:tab6_21_two_way_dependence}
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+Model & $\Delta$RMSPE (ABMA $-$ model) & CI low, two-way & CI high, two-way & Holm p two-way bootstrap & Holm p two-way cluster test & Holm p store bootstrap & Holm p day-level test & Stores won by ABMA (\%) & Holm p sign test \\
+\midrule
+Fixed share & $-$0.00085 & $-$0.00250 & +0.00092 & 0.820 & 0.767 & 0.003 & > 0.999 & 55.5 & 0.002 \\
+Drift-reset NNLS & $-$0.00087 & $-$0.00290 & +0.00091 & 0.820 & 0.767 & 0.003 & > 0.999 & 48.0 & 0.207 \\
+Rolling NNLS & $-$0.00120 & $-$0.00349 & +0.00090 & 0.820 & 0.767 & 0.003 & > 0.999 & 65.9 & < 0.001 \\
+Dynamic model averaging & $-$0.00129 & $-$0.00275 & +0.00026 & 0.688 & 0.383 & 0.003 & > 0.999 & 63.7 & < 0.001 \\
+Dynamic weighted majority & $-$0.00133 & $-$0.00331 & +0.00058 & 0.688 & 0.383 & 0.003 & > 0.999 & 58.3 & < 0.001 \\
+Mean of three boosters & $-$0.00141 & $-$0.00289 & +0.00016 & 0.688 & 0.383 & 0.003 & > 0.999 & 66.9 & < 0.001 \\
+Mean of three best agents & $-$0.00145 & $-$0.00317 & +0.00027 & 0.688 & 0.383 & 0.003 & > 0.999 & 66.4 & < 0.001 \\
+Mean of all agents & $-$0.00162 & $-$0.00362 & +0.00027 & 0.688 & 0.309 & 0.003 & > 0.999 & 53.4 & 0.063 \\
+Nonlinear stacking & $-$0.00201 & $-$0.00411 & +0.00020 & 0.684 & 0.309 & 0.003 & > 0.999 & 78.8 & < 0.001 \\
+LightGBM & $-$0.00227 & $-$0.00401 & $-$0.00042 & 0.163 & 0.025 & 0.003 & > 0.999 & 71.8 & < 0.001 \\
+Best single agent & $-$0.00229 & $-$0.00407 & $-$0.00050 & 0.163 & 0.019 & 0.003 & > 0.999 & 77.3 & < 0.001 \\
+XGBoost & $-$0.00309 & $-$0.00473 & $-$0.00134 & 0.026 & 0.002 & 0.003 & > 0.999 & 77.3 & < 0.001 \\
+CatBoost & $-$0.00402 & $-$0.00661 & $-$0.00126 & 0.091 & 0.023 & 0.003 & > 0.999 & 86.2 & < 0.001 \\
+ResNet & $-$0.01071 & $-$0.01550 & $-$0.00614 & 0.007 & < 0.001 & 0.003 & > 0.999 & 94.5 & < 0.001 \\
+Random forest & $-$0.01222 & $-$0.02026 & $-$0.00738 & 0.007 & < 0.001 & 0.003 & > 0.999 & 92.1 & < 0.001 \\
+MLP & $-$0.01825 & $-$0.02504 & $-$0.01357 & 0.007 & < 0.001 & 0.003 & 0.846 & 94.5 & < 0.001 \\
+Ridge & $-$0.02654 & $-$0.03680 & $-$0.01821 & 0.007 & < 0.001 & 0.003 & 0.714 & 98.3 & < 0.001 \\
+\bottomrule
+\end{tabular}
+\end{table}
