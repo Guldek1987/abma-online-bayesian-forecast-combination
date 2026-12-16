@@ -307,6 +307,8 @@ jupyter nbconvert --to notebook --execute --inplace 01_dataset_analysis_and_rese
 
 The folder `revision/` holds the materials of the external validation on the Corporación Favorita store panel and of the three revision rounds of the study: notebook 06 as executed (robustness analyses, external validation, second-round analyses, and the specification and reproduction of the weight update of M5 arm B), the script that downloads the external panel, the dated configuration files, the pre-registration text with its amendment, the access logs of all four panels with every recorded read of test outcomes, and the result tables and figures of every revision run. `revision/MANIFEST.csv` lists every file with its SHA-256 hash; see `revision/README.md`.
 
+The same folder holds the record of a clean-copy run: the repository was cloned into an empty folder, the raw data were downloaded and verified, and the six notebooks were executed for the three panels without changing a cell (238 code cells, no error). The published numbers and figures of the UCI and M5 panels are reproduced exactly. For Rossmann the tree and linear agents and the selected configuration are reproduced to numerical precision, whereas the two network agents, trained on the graphics processor, vary from run to run with a fixed seed (RMSPE of ABMA 0.10001 instead of 0.09998 in the final period); the comparison is Part H of the notebook in `revision/notebooks/` and is summarised in `revision/README.md`.
+
 ## Data sources
 
 Rossmann Store Sales (Kaggle competition), UCI Sales Transactions Weekly (Tan, 2014, UCI Machine Learning Repository,

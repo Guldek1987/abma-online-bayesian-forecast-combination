@@ -1,0 +1,55 @@
+Comparator,Period,"Holm p, published run","Holm p, clean copy",Same decision at 0.05
+A: Added hierarchical store-context weights,development,0.1996,0.0108,False
+A: Added instantaneous gate (kappa 2.5),development,0.1284,0.1448,True
+A: Added store bias tracker,development,0.0108,0.0108,True
+A: Global store variance,development,0.1284,0.0992,True
+A: No Bayes action (posterior mean of log forecast),development,0.0108,0.0108,True
+A: No persistent gate,development,0.0108,0.0108,True
+A: No reactivation,development,0.0108,0.0108,True
+A: Pool without the ratio views,development,0.0108,0.0108,True
+A: Single agent (LGB relative) with Bayes action,development,0.0108,0.0108,True
+A: Uniform weights over active agents,development,0.0108,0.0108,True
+B: CatBoost,development,0.0108,0.0108,True
+B: LightGBM,development,0.0108,0.0108,True
+B: MLP,development,0.0108,0.0108,True
+B: Random forest,development,0.0108,0.0108,True
+B: ResNet,development,0.0108,0.0108,True
+B: Ridge,development,0.0108,0.0108,True
+B: XGBoost,development,0.0108,0.0108,True
+C: Best single agent,development,0.0108,0.0108,True
+C: Drift-reset NNLS (Page-Hinkley),development,0.104,0.09,True
+C: Dynamic model averaging,development,0.0108,0.0108,True
+C: Dynamic weighted majority,development,0.0108,0.0108,True
+C: Fixed-share exponential weighting,development,0.0108,0.0108,True
+C: Nonlinear stacking,development,0.0108,0.0108,True
+C: Rolling NNLS,development,0.0108,0.0108,True
+C: Three boosters average,development,0.0108,0.0108,True
+C: Uniform average (all agents),development,0.0108,0.0108,True
+C: Uniform average (three best agents),development,0.0108,0.0108,True
+A: Added hierarchical store-context weights,final period,0.8968,1.0,True
+A: Added instantaneous gate (kappa 2.5),final period,0.0592,0.0224,False
+A: Added store bias tracker,final period,0.0054,0.0054,True
+A: Global store variance,final period,0.7168,1.0,True
+A: No Bayes action,final period,0.0054,0.0054,True
+A: No persistent gate,final period,0.3354,1.0,True
+A: No reactivation,final period,0.0054,0.0054,True
+A: Pool without the ratio views,final period,0.0054,0.0054,True
+A: Single agent (LGB relative) with Bayes action,final period,0.0054,0.0054,True
+A: Uniform weights,final period,0.0054,0.0054,True
+B: CatBoost,final period,0.0054,0.0054,True
+B: LightGBM,final period,0.0054,0.0054,True
+B: MLP,final period,0.0054,0.0054,True
+B: Random forest,final period,0.0054,0.0054,True
+B: ResNet,final period,0.0054,0.0054,True
+B: Ridge,final period,0.0054,0.0054,True
+B: XGBoost,final period,0.0054,0.0054,True
+C: Best single agent,final period,0.0054,0.0054,True
+C: Drift-reset NNLS (Page-Hinkley),final period,0.013,0.016,True
+C: Dynamic model averaging,final period,0.0054,0.0054,True
+C: Dynamic weighted majority,final period,0.0054,0.0054,True
+C: Fixed-share exponential weighting,final period,0.0054,0.0054,True
+C: Nonlinear stacking,final period,0.0054,0.0054,True
+C: Rolling NNLS,final period,0.0054,0.0054,True
+C: Three boosters average,final period,0.0054,0.0054,True
+C: Uniform average (all agents),final period,0.0054,0.0054,True
+C: Uniform average (three best agents),final period,0.0054,0.0054,True

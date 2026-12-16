@@ -1,0 +1,91 @@
+{
+  "repository": "https://github.com/Guldek1987/abma-online-bayesian-forecast-combination.git",
+  "commit": "882905eff9dcfaf9cc59c838d0c3640c1de3515c",
+  "tag": "revision-2026-12-16",
+  "commit_utc": "2026-12-16T10:57:41Z",
+  "cloned_utc": "2026-12-16T13:46:01Z",
+  "working_tree_before_the_run": "clean (git status reported no change; the raw data files are ignored by .gitignore)",
+  "notebooks_sha256": {
+    "01_dataset_analysis_and_research_design.ipynb": "e6f69e51fe4625acda3c33a72b9f630f049cb3f06013a2bd8ffedad903430b3a",
+    "02_feature_analysis_and_leakage_safe_preprocessing.ipynb": "5048fa77c24a15782257792e57b66e8e8ff710a6ae8c5dbc6eaf5ee9dc43d0d1",
+    "03_baseline_models_and_error_diagnostics.ipynb": "b36ccd0b979dbaf2f35a39d6a67456ec981f319716a905d5f10c9e527ca810fa",
+    "04_modern_models_and_comparative_diagnostics.ipynb": "bca488a8fed679439d9cba3a89d3f40dc2b2387614c16d6f3130aea3f0cd3d7f",
+    "05_proposed_model_development_and_ablations.ipynb": "612a7a4af004ac823c3d019e6251920e6609903eab41b83c30c5221bd6349c62",
+    "06_frozen_evaluation_and_statistical_tests.ipynb": "674fdba3a15c6ce66c7051834fce3be9eec8ee2b4c7ed1f93a0bf42955e41c1a"
+  },
+  "raw_data": {
+    "dataset/raw/UCI_SalesTransactionsWeekly/source.zip": {
+      "bytes": 317571,
+      "sha256": "dededa20f199af8f2bb96184bb1696befda902849a700bde283fe763afc90ba9"
+    },
+    "dataset/raw/m5/m5-forecasting-accuracy.zip": {
+      "bytes": 48009163,
+      "sha256": "0349ba38a2efd30d0f5acc6394c1110e140e1a990c650d7b5ca44c5b25dd12f5"
+    },
+    "dataset/raw/rossmann/store.csv": {
+      "bytes": 45010,
+      "sha256": "f56bd124a2849489e6bbb5c000f5fc9640204355e316475c918ae4d089afb344"
+    },
+    "dataset/raw/rossmann/train.csv": {
+      "bytes": 38057952,
+      "sha256": "f6e4597c142d7d909a13d53b68a8e85c00b9a4c7b5ff40adbb37d6829cc1f4cc"
+    }
+  },
+  "raw_data_check": "dataset/download_data.py reported every file as present with the expected SHA-256",
+  "execution": {
+    "tool": "jupyter nbconvert --execute, one process per notebook part, no time limit",
+    "kernel": "ai-pytorch-mps-omp (the environment of the original runs with one OpenMP runtime)",
+    "order": "Rossmann parts of notebooks 01-06 in sequence; in parallel the UCI parts 01-04 and the M5 parts 01-04; the UCI and M5 parts of notebooks 05 and 06 after the Rossmann part of notebook 05 had written the frozen configuration",
+    "note": "The first start of the UCI part of notebook 05 was made before the Rossmann part of notebook 05 had finished and stopped after 5 s at the missing frozen configuration; it was started again in the published order and is the execution reported. No cell was changed.",
+    "repetition": "cr_06_A_repeat: cells 1-8 of the Rossmann part of notebook 06 (refit of all agents at the development and final origins) executed a second time in the same clean copy"
+  },
+  "machine": {
+    "processor": "Apple M1 Pro, 10 cores, 16 GB memory",
+    "system": "macOS 27.2.1",
+    "python": "3.11.15",
+    "packages": {
+      "numpy": "2.4.4",
+      "pandas": "2.3.3",
+      "scipy": "1.16.3",
+      "scikit-learn": "1.8.0",
+      "lightgbm": "4.7.0",
+      "xgboost": "3.2.0",
+      "catboost": "1.2.10",
+      "torch": "2.11.0",
+      "statsmodels": "0.15.0",
+      "matplotlib": "3.10.9",
+      "nbconvert": "7.17.1"
+    }
+  },
+  "stored_runs": {
+    "Rossmann": "EXP_20261031T223018159390Z",
+    "UCI": {
+      "NB03": "NB03_UCI_20261030T074227690989Z",
+      "NB04": "NB04_UCI_20261102T101557997471Z",
+      "NB05": "NB05_UCI_20261102T135834548133Z",
+      "NB06": "NB06_UCI_20261102T135929551270Z"
+    },
+    "M5": {
+      "NB03": "NB03_M5_20261102T003640100809Z",
+      "NB04": "NB04_M5_20261102T091016729090Z",
+      "NB05": "NB05_M5_20261102T124317735607Z",
+      "NB06": "NB06_M5_20261102T132030008751Z"
+    }
+  },
+  "clean_runs": {
+    "Rossmann": "EXP_20261216T134638580342Z",
+    "UCI": {
+      "NB03": "NB03_UCI_20261216T134634749355Z",
+      "NB04": "NB04_UCI_20261216T134928310025Z",
+      "NB05": "NB05_UCI_20261216T204354472711Z",
+      "NB06": "NB06_UCI_20261216T204501926538Z"
+    },
+    "M5": {
+      "NB03": "NB03_M5_20261216T140022704463Z",
+      "NB04": "NB04_M5_20261216T161803191271Z",
+      "NB05": "NB05_M5_20261216T204714484750Z",
+      "NB06": "NB06_M5_20261216T212312021789Z"
+    }
+  },
+  "executed_parts": "executed_parts.zip: the executed parts as written by nbconvert, with the warning streams removed"
+}

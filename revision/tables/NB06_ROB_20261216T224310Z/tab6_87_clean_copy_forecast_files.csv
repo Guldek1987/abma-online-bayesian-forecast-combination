@@ -1,0 +1,17 @@
+Panel,Stage,Forecasts,Files,Values,Identical (%),Within 10^−9 (%),Mean relative difference,Largest relative difference
+Rossmann,Notebook 05 (development),Tree and linear agents (12),2,5012722,95.12791652918315,100.0,9.580339965308649e-17,8.851379557387304e-15
+Rossmann,Notebook 05 (development),"Network agents (MLP, ResNet)",2,1179464,0.0020348225973832183,0.0020348225973832183,0.02110472445298283,0.614833174992846
+Rossmann,Notebook 05 (development),ABMA and the combiners that use all agents,1,1769196,2.463774505481586,3.089425931326998,0.0017742261138231493,0.18250831572819876
+Rossmann,Notebook 05 (development),Combiners that do not use the network agents,1,1474330,65.56978424097726,100.0,5.169719308015102e-16,7.85215429518615e-14
+Rossmann,Notebook 06 (final period),ABMA and the combiners that use all agents,1,1139955,3.398642928887544,3.8218175278848725,0.0012078130450426789,0.347015120715319
+Rossmann,Notebook 06 (final period),Combiners that do not use the network agents,1,455982,70.84490177243839,100.0,3.287166845470566e-16,2.9183986294320164e-14
+Rossmann,Notebook 06 (final period),Tree and linear agents (12),1,379985,91.18307301604011,100.0,1.7386438279197542e-16,7.186696064664371e-15
+Rossmann,Notebook 06 (final period),"Network agents (MLP, ResNet)",1,151994,0.0013158414147926892,0.0013158414147926892,0.022497068002036862,0.3297040308308659
+UCI,Notebook 03 (baseline agents),All agents and combiners,3,895941,97.18441281289728,100.0,9.758902806256583e-18,1.8948132363394297e-15
+UCI,Notebook 04 (network agents),All agents and combiners,3,228906,100.0,100.0,0.0,0.0
+UCI,Notebook 05 (development),All agents and combiners,2,551124,99.59047328731828,100.0,1.8018207446204846e-18,1.764478320689266e-15
+UCI,Notebook 06 (sealed weeks),All agents and combiners,4,834630,94.07042641649593,100.0,2.8193371867006496e-17,2.4827908128396535e-13
+M5,Notebook 03 (baseline agents),All agents and combiners,2,11689866,99.58415263271624,100.0,1.7434533064245532e-18,2.7283019183935595e-15
+M5,Notebook 04 (network agents),All agents and combiners,2,2579454,100.0,100.0,0.0,0.0
+M5,Notebook 05 (development),All agents and combiners,3,24696900,99.80316557948568,100.0,8.252345650409551e-19,2.7283019183935595e-15
+M5,Notebook 06 (sealed weeks),All agents and combiners,4,37636856,100.0,100.0,0.0,0.0

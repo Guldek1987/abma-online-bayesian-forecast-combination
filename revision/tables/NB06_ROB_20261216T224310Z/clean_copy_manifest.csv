@@ -1,0 +1,19 @@
+Category,File,Bytes,Modified (UTC),SHA-256
+Source code,Notebooks/06_frozen_evaluation_statistics_and_publication_results.ipynb,12201389,2026-12-16 22:42:35,recorded after the final save of this notebook
+Record of the clean-copy run,Artifacts/CleanCopy_20261216/run_record.json,4413,2026-12-16 22:37:19,1b67c813bd39390768fbcb7cfc36849bde4f3067e3e401e51460c8b6d437653e
+Record of the clean-copy run,Artifacts/CleanCopy_20261216/run_log.csv,1120,2026-12-16 22:37:19,656e16491a66e28ca4ee9dcd299f19738aa5bb7d2bcce7fa1a9dc773cd1fb516
+Record of the clean-copy run,Artifacts/CleanCopy_20261216/forecast_files.csv,6299,2026-12-16 22:37:19,52e2c3eef2c3d83e8ffed8e633275d2feef320bc075cdc820d4fb02e85369faa
+Record of the clean-copy run,Artifacts/CleanCopy_20261216/executed_parts.zip,23384378,2026-12-16 22:37:19,7f1d1c94a33821826d7416805678cb8fb1a01119d52b19c84ece5fcb77ac737e
+Record of the clean-copy run,Artifacts/CleanCopy_20261216/outputs/configs/abma_frozen.json,4876,2026-12-16 20:43:37,5fa4113ae401479702ec74c089875a363a657c4b3324934f95f3caab5ad83edf
+Result tables of the clean-copy comparison,Tables/NB06_ROB_20261216T224310Z/clean_copy_holm_decisions.csv,3144,2026-12-16 22:43:28,8050fea8d4578b89db7d749253bab0c43cc5bedc62801c2aebaf720a7b734e04
+Result tables of the clean-copy comparison,Tables/NB06_ROB_20261216T224310Z/clean_copy_output_differences.csv,127901,2026-12-16 22:43:17,acc6f4c90ca89aed51df5b8447aeafbeb6b31cb9b840bdb9295b051f2c0ded2c
+Result tables of the clean-copy comparison,Tables/NB06_ROB_20261216T224310Z/tab6_86_clean_copy_outputs.csv,1088,2026-12-16 22:43:17,75ec7fc25fde7b5b8b3f459c0f5afdb878ded6b8adaa7a9fa8f34060910d32cb
+Result tables of the clean-copy comparison,Tables/NB06_ROB_20261216T224310Z/tab6_86_clean_copy_outputs.tex,2044,2026-12-16 22:43:18,054ea2dad32d86d83063183a0e012836f1cb1c3885585f3a782e118efe56b35d
+Result tables of the clean-copy comparison,Tables/NB06_ROB_20261216T224310Z/tab6_87_clean_copy_forecast_files.csv,2308,2026-12-16 22:43:28,9aeb5ccb9885712cddd6dcd85f640556f1c3c2ca933fc64f520dc330123648ee
+Result tables of the clean-copy comparison,Tables/NB06_ROB_20261216T224310Z/tab6_87_clean_copy_forecast_files.tex,2775,2026-12-16 22:43:28,91203dbfcb2826d629908bf42df87a877506bc466ed95d9f286b6c6c3c136ee5
+Result tables of the clean-copy comparison,Tables/NB06_ROB_20261216T224310Z/tab6_88_clean_copy_rossmann_accuracy.csv,3436,2026-12-16 22:43:28,4beb91df55573944b62aa8a48f2a053394805316bf65efb8dfd17c4d04749c98
+Result tables of the clean-copy comparison,Tables/NB06_ROB_20261216T224310Z/tab6_88_clean_copy_rossmann_accuracy.tex,2787,2026-12-16 22:43:28,eee40f1a33a3f269ebc323c3500c344cd05f58709f9b20d700eb5dac58420f22
+Result tables of the clean-copy comparison,Tables/NB06_ROB_20261216T224310Z/tab6_89_clean_copy_network_training.csv,422,2026-12-16 22:43:28,5630e5896760db2ff62d788dc335d4d28ff1247809b0a78923452758faabb7e6
+Result tables of the clean-copy comparison,Tables/NB06_ROB_20261216T224310Z/tab6_89_clean_copy_network_training.tex,1017,2026-12-16 22:43:28,a4a9d50c516d07ec4c9628986ee29fd59e34334e37275884fdd6289cbebd94e0
+Result tables of the clean-copy comparison,Tables/NB06_ROB_20261216T224310Z/tab6_90_partH_findings.csv,1964,2026-12-16 22:43:28,bb21550c06ff16e0fdc1c3201a69f424552ebfb923a293f534875471301cfc34
+Result tables of the clean-copy comparison,Tables/NB06_ROB_20261216T224310Z/tab6_90_partH_findings.tex,2345,2026-12-16 22:43:28,a17558edd39235575e90aa63c8df8cc1fa11ed14b2639883e5ce54c96110a80e

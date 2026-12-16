@@ -1,0 +1,14 @@
+\begin{table}
+\caption{Table 6.89. Training of the two network agents of the Rossmann panel in three executions of the same cells of the public notebook 06 with the same seed, data and settings: the epoch selected by early stopping on the inner window and the RMSPE on that window. The tree and linear agents of the repetition were refitted as well; their fit is deterministic (Table 6.87).}
+\label{tab:tab6_89_clean_copy_network_training}
+\begin{tabular}{llrrrrrr}
+\toprule
+Agent & Fit labels to & Selected epoch, published run & Selected epoch, clean copy & Selected epoch, repetition in the clean copy & Inner-window RMSPE, published run & Inner-window RMSPE, clean copy & Inner-window RMSPE, repetition in the clean copy \\
+\midrule
+MLP & 2014-12-25 & 7 & 7 & 1 & 0.2089 & 0.2071 & 0.2227 \\
+MLP & 2015-04-24 & 3 & 1 & 3 & 0.1373 & 0.1381 & 0.1376 \\
+ResNet & 2014-12-25 & 6 & 6 & 6 & 0.1876 & 0.1897 & 0.1897 \\
+ResNet & 2015-04-24 & 7 & 7 & 4 & 0.1199 & 0.1187 & 0.1229 \\
+\bottomrule
+\end{tabular}
+\end{table}
